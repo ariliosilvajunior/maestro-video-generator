@@ -17,3 +17,15 @@ abertura (só no fim do episódio) · a abertura termina com a frase "A Rua de P
 | 9 | Frase: A RUA DE PEDRA. | — | montagem |
 
 Logo Recursos Cognitivos: só no fim do episódio. Música: Suno, depois.
+
+## Versão ÁGUA → AREIA (dono, 28/11/2026) — com os 4 vídeos que sobraram
+Câmera em tudo: olho de peixe, um pouco acima dos telhados, girando da borda para o centro, nunca de cima.
+1. **E960 (NOVO, manual)** — Início CE99-FA (cidade inteira debaixo do mar) → Fim CE99-FB (cidade fora da água, molhada).
+2. **E951 (PRONTO)** — a rua sobe do mar e seca.
+3. **E922 (PRONTO)** — a rua com as árvores surgindo.
+4. **E961 (NOVO, manual)** — Início CE99-FB → Fim CE99-FC (o centro com a árvore de galhos).
+5. **E923 (PRONTO)** — a árvore de galhos nasce no anel (reforço do centro).
+6. **E962 (NOVO, manual)** — Início CE99-FC → Fim CE99-FD (a areia sobe e enterra).
+7. **E952 AO CONTRÁRIO (PRONTO)** — a rua afunda nas dunas.
+8. **E953 AO CONTRÁRIO + E930 AO CONTRÁRIO (PRONTOS)** — as ruas somem, sobra o anel e a luz no deserto → título "A RUA DE PEDRA".
+Montagem: vídeos novos desacelerados 2x; emendas pelo último quadro (fusão curta só na troca água → areia).
