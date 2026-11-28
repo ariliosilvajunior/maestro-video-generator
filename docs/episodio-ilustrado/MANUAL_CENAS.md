@@ -193,6 +193,14 @@
   nunca junta "caricature" com cor de pele. A cor de pele vem da ficha anexada; o texto diz só cabelo, roupa e
   acessório, e o estilo é "Handmade stop-motion film still". O Conferidor do Painel barra a cena que juntar os dois.
 
+- **R49 (dono, 28/11/2026 — "este muro só de um ângulo já está me incomodando… é o que dá vida ao vídeo e à câmera"):**
+  - **Lugar grande tem 3–4 ângulos no Kit e as cenas se revezam entre eles** (nunca o mesmo ângulo em cenas seguidas):
+    sala de aula CE06-N (do fundo, de frente para o quadro) / CE06-NF (da frente, rostos) / CE06-NL (das janelas);
+    sala de recursos CE08 / CE08-G / CE08-H / CE08-I / CE08-J; pátio por DENTRO da quadra CE02-QA / CE02-QB / CE02-QC
+    (o CE02-M, do muro, só para a cena de chegada).
+  - **Sala de aula:** carteiras em fileiras (≈ 20), TODAS de frente para o quadro; aluno nunca de costas para o quadro, nunca
+    sentado de lado na carteira (só se o dono pedir); todas as crianças do mesmo tamanho.
+
 ## 5. Arquivos e nomes
 - **R55** **Códigos por categoria** (dono, 02/11: "um cód para cada coisa ... fica fácil de saber quando está em um
   lugar errado"). Nome do arquivo = código, igual no Drive e no Flow da conta: `AV01…` avatar (00-avatar-narrador),
