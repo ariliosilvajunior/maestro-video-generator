@@ -29,3 +29,6 @@ Câmera em tudo: olho de peixe, um pouco acima dos telhados, girando da borda pa
 7. **E952 AO CONTRÁRIO (PRONTO)** — a rua afunda nas dunas.
 8. **E953 AO CONTRÁRIO + E930 AO CONTRÁRIO (PRONTOS)** — as ruas somem, sobra o anel e a luz no deserto → título "A RUA DE PEDRA".
 Montagem: vídeos novos desacelerados 2x; emendas pelo último quadro (fusão curta só na troca água → areia).
+- **Montagem (dono, 28/11/2026):** "muitos zooms e câmera estilo terra-sol, tudo MUITO LENTO, principalmente saindo da areia e
+  da água" — E960 e E951 (saindo da água) e E952/E953 ao contrário (areia) desacelerados 3x com interpolação de quadros;
+  aproximações lentas só de escala (sem girar a imagem 2D — o giro vem do próprio vídeo, o dono reprovou o giro falso em 24/11).
