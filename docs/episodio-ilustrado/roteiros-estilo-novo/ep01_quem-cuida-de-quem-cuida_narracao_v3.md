@@ -173,7 +173,7 @@
 
 [whispers] Um menino. Do lado de fora. Segurando a grade com as duas mãos. Olhando a festa. Ninguém tinha chamado ele para brincar. Ninguém nunca chamava.
 
-[mysterious] Quando a Helena chegou perto, ele disse uma coisa que ela nunca mais esqueceu.
+[mysterious] Quando a Helena chegou perto, ele fez uma pergunta… sem dizer uma única palavra. E ela nunca mais esqueceu.
 
 [MÚSICA M8 para — silêncio]
 
