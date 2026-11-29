@@ -98,7 +98,7 @@ def juntar(final):
     ab = baixar(EP['abertura']['arquivo_drive'], D + 'abertura_1080.mp4')
     norm = lambda i, o: run(['ffmpeg', '-v', 'error', '-y', '-i', i, '-vf', f'scale={M.W}:{M.H},fps={M.FPS},format=yuv420p', '-c:v', 'libx264', '-crf', '20',
                              '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k', o])
-    run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-0.2', '-i', final, '-frames:v', '1', D + 'ultimo.png'])
+    run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-1.5', '-i', final, '-update', '1', '-q:v', '2', D + 'ultimo.png'])
     norm(ab, D + 'j_ab.mp4')
     run(['ffmpeg', '-v', 'error', '-y', '-i', final, '-t', f'{corte:.2f}', '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j1.mp4'])
     run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{corte:.2f}', '-i', final, '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j2.mp4'])
@@ -121,6 +121,8 @@ if __name__ == '__main__':
     musicas()
     if etapa in ('tudo', 'audio'):
         M.audio(EP)
+    if etapa == 'juntar':
+        print('PRONTO', juntar(D + EP['chave'] + ' - 720p.mp4'), flush=True)
     if etapa in ('tudo', 'video'):
         M.video(EP)
         final = D + EP['chave'] + ' - 720p.mp4'
