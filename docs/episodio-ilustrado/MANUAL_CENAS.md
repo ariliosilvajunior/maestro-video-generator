@@ -278,3 +278,9 @@ feito a partir de maquete (CE27 → CE39, CE02) passa a maquete para TODAS as ce
   barra o que não tiver;
 - proibidos como base: CE02 (use CE02-QA), CE27, CE39 (use CE39-R), CE02-M/CE02-Mbase (muro), CE35-M;
 - toda rodada de imagens passa pela folha de revisão (contato de todas as cenas) antes de virar vídeo.
+
+## R52 — Mapa fixo do pátio (dono, 29/11/2026)
+"Cada cena a rede do gol está em um lugar diferente." Toda cena e todo ângulo do pátio (CE02-Q*) levam o bloco
+"FIXED LAYOUT OF THIS COURTYARD": casa baixa com varal à esquerda, UM bebedouro verde na parede dela, o gol encostado na
+mesma parede logo à ESQUERDA do bebedouro; à direita a árvore com banco redondo na frente do prédio com duas portas azuis.
+O Conferidor barra cena no pátio sem o bloco.
