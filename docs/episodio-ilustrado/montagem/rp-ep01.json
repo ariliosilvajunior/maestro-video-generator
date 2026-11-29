@@ -1690,9 +1690,7 @@
   "",
   "Até o próximo episódio."
  ],
- "cenas_lixeira": {
-  "E011": "1kh9RHAneL0mAeyzYRWXZPeSacxAX38Ph"
- },
+ "cenas_lixeira": {},
  "transicoes": {
   "E005": "fadeblack",
   "E030": "fadeblack",
