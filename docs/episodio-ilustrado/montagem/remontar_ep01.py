@@ -94,14 +94,28 @@ def teaser(out):
 
 def juntar(final):
     """história (começo) → abertura → resto → créditos → próximo episódio."""
-    TL = json.load(open(D + 'timeline.json')); corte = TL['blocos'][EP['abertura']['depois_do_bloco'] + 1]['ini'] - 0.3
+    # 30/11/2026, dono: "a abertura está cortada no lugar errado — quando volta, volta num pedaço da outra cena; corte seco
+    # onde falo 'por anos'; tem que ter uma pausa antes da abertura". Agora: o corte cai na troca de cena (nunca no meio da
+    # fusão), a história escurece devagar com o som baixando, 0,8 s de pausa, abertura, e a volta abre devagar já na
+    # cena nova limpa.
+    TL = json.load(open(D + 'timeline.json')); ts = json.load(open(D + 'tempos.json'))['cenas']
+    plano = M.baixar_cenas(EP); idx = {p['codigo']: k for k, p in enumerate(plano)}
+    prox = EP['blocos'][EP['abertura']['depois_do_bloco'] + 1]['cenas'][0]; k = idx[prox]
+    corte = ts[k]; X = M.XF
     ab = baixar(EP['abertura']['arquivo_drive'], D + 'abertura_1080.mp4')
-    norm = lambda i, o: run(['ffmpeg', '-v', 'error', '-y', '-i', i, '-vf', f'scale={M.W}:{M.H},fps={M.FPS},format=yuv420p', '-c:v', 'libx264', '-crf', '20',
-                             '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k', o])
+    norm = lambda i, o, extra='': run(['ffmpeg', '-v', 'error', '-y', '-i', i, '-vf', f'scale={M.W}:{M.H},fps={M.FPS},format=yuv420p{extra}', '-c:v', 'libx264', '-crf', '20',
+                                       '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k', o])
     run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-1.5', '-i', final, '-update', '1', '-q:v', '2', D + 'ultimo.png'])
-    norm(ab, D + 'j_ab.mp4')
-    run(['ffmpeg', '-v', 'error', '-y', '-i', final, '-t', f'{corte:.2f}', '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j1.mp4'])
-    run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{corte:.2f}', '-i', final, '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j2.mp4'])
+    dab = dur(ab)
+    run(['ffmpeg', '-v', 'error', '-y', '-i', ab, '-filter_complex',
+         f"[0:v]scale={M.W}:{M.H},fps={M.FPS},format=yuv420p,tpad=start_duration=0.8:start_mode=add:color=black,fade=t=in:st=0.8:d=0.8[v];"
+         f"[0:a]adelay=800|800,afade=t=in:st=0.8:d=0.6,afade=t=out:st={dab+0.8-1.2:.2f}:d=1.2[a]",
+         '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k', D + 'j_ab.mp4'])
+    run(['ffmpeg', '-v', 'error', '-y', '-i', final, '-t', f'{corte:.3f}', '-vf', f'fade=t=out:st={corte-1.0:.3f}:d=1.0',
+         '-af', f'afade=t=out:st={corte-1.2:.3f}:d=1.2', '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j1.mp4'])
+    run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{corte:.3f}', '-i', final, '-filter_complex',
+         f"[0:v]trim=start={X:.3f},setpts=PTS-STARTPTS,tpad=start_duration={X:.3f}:start_mode=clone,fade=t=in:d=1.0[v];[0:a]afade=t=in:d=0.6[a]",
+         '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j2.mp4'])
     creditos(D + 'cred_v.mp4')
     m1 = os.path.join(M.AQUI, 'musica', 'M1.mp3'); dc = dur(D + 'cred_v.mp4')
     run(['ffmpeg', '-v', 'error', '-y', '-i', D + 'cred_v.mp4', '-i', m1, '-filter_complex', f'[1:a]atrim=0:{dc:.2f},afade=t=in:d=1.5,afade=t=out:st={dc-2:.2f}:d=2,volume=0.7[a]',

@@ -130,7 +130,9 @@ def mixar(ep):
                   f"afade=t=in:d=1,afade=t=out:st={max(d-1.5,0):.2f}:d=1.5,volume={m['vol']},adelay={ms}|{ms}[f{i}]")
     af.append(''.join(vozes) + f"amix=inputs={len(vozes)}:normalize=0,asplit=2[voz][voz_sc]")
     af.append(''.join(camas) + f"amix=inputs={len(camas)}:normalize=0[camas]")
-    af.append("[camas][voz_sc]sidechaincompress=threshold=0.02:ratio=8:attack=30:release=600:makeup=1[camas_d]")
+    # 30/11/2026, dono: "quando estou narrando ficaria legal uma música no fundo" — a música só abaixa um pouco com a voz
+    # (antes abaixava tanto, ratio 8, que sumia durante a narração)
+    af.append("[camas][voz_sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=60:release=900:makeup=1[camas_d]")
     af.append(''.join(efx) + f"amix=inputs={len(efx)}:normalize=0[efx]")
     af.append(f"[voz][camas_d][efx]amix=inputs=3:normalize=0,atrim=0:{FIM:.2f},afade=t=out:st={FIM-2:.2f}:d=2,loudnorm=I=-16:TP=-1.5[a]")
     run(['ffmpeg', '-v', 'error', '-y'] + ain + ['-filter_complex', ';'.join(af), '-map', '[a]', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', D + 'audio.m4a'])
@@ -172,13 +174,15 @@ def motion(ep):
     D = trabalho(ep) + 'mg/'
 
     def particulas():
-        random.seed(7); ps = [(random.uniform(0, 960), random.uniform(0, 540), random.uniform(0.6, 2.4), random.uniform(-6, 6), random.uniform(-10, -3), random.uniform(0, 6.28)) for _ in range(70)]
+        # 30/11/2026, dono: "colocar as bolinhas de luz em TODAS as cenas, sensação de o vídeo estar sempre em movimento" —
+        # mais bolinhas, maiores e com brilho desfocado (bokeh), por cima do episódio inteiro
+        random.seed(7); ps = [(random.uniform(0, 960), random.uniform(0, 540), random.uniform(1.2, 4.5), random.uniform(-7, 7), random.uniform(-12, -3), random.uniform(0, 6.28)) for _ in range(95)]
         for i in range(10 * FPS):
             t = i / FPS; im = Image.new('RGB', (960, 540)); d = ImageDraw.Draw(im)
             for x, y, r, vx, vy, ph in ps:
                 px = (x + vx * t + 8 * math.sin(t * 0.7 + ph)) % 960; py = (y + vy * t) % 540; a = int(110 + 90 * math.sin(t * 1.3 + ph))
                 d.ellipse([px - r, py - r, px + r, py + r], fill=(a, int(a * 0.85), int(a * 0.55)))
-            yield im.filter(ImageFilter.GaussianBlur(0.8)).resize((W, H))
+            yield im.filter(ImageFilter.GaussianBlur(1.6)).resize((W, H))
 
     def luz():
         for i in range(3 * FPS):
@@ -315,7 +319,7 @@ def video(ep):
             for j, k in enumerate(range(b0 + 1, b1), 1):
                 # 29/11/2026 (montagem de cinema): troca de capítulo = escurece (fadeblack); o resto = fusão suave; nada de
                 # deslizar a tela de lado (cara de apresentação de slides)
-                tr = ep.get('transicoes', {}).get(plano[k]['codigo'], 'dissolve' if k % 2 else 'fade')
+                tr = ep.get('transicoes', {}).get(plano[k]['codigo'], 'fade')  # 30/11: 'dissolve' fazia pontinhos brancos
                 fc.append(f"{last}[{j}:v]xfade=transition={tr}:duration={XF}:offset={ts[k]-ts[b0]:.3f}[x{j}]"); last = f'[x{j}]'
             if fc:
                 run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(fc), '-map', last, '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', out])
@@ -376,7 +380,7 @@ def camadas(D, base, cam, luzes, FIM, partes=None):
         minhas = [t0 for t0 in luzes if t0 < z and t0 + 3 > a]
         ins = ['-ss', f'{a:.3f}', '-t', f'{d:.3f}', '-i', base, '-stream_loop', '-1', '-i', M + 'particulas.mp4']
         fc = [f"[1:v]trim=start={a % 10:.3f}:duration={d:.3f},setpts=PTS-STARTPTS,format=gbrp[p]", "[0:v]setpts=PTS-STARTPTS,format=gbrp[b0]",
-              "[b0][p]blend=all_mode=screen:all_opacity=0.35,format=yuv420p[v0]"]; cur = '[v0]'; k = 2
+              "[b0][p]blend=all_mode=screen:all_opacity=0.5,format=yuv420p[v0]"]; cur = '[v0]'; k = 2
         for j, (f, t0) in enumerate(meus):
             ins += ['-i', f]; rel = t0 - a
             fc.append(f"[{k}:v]trim=start={max(0, -rel):.3f},setpts=PTS-STARTPTS+{max(0, rel):.3f}/TB[o{j}]")

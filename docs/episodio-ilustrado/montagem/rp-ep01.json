@@ -1273,15 +1273,6 @@
    "filtro": ",lowpass=f=1500"
   },
   {
-   "arquivo": "mus:M2.wav",
-   "de": {
-    "bloco": 10,
-    "pos": 0.0
-   },
-   "ate": "fim-34",
-   "vol": 0.26
-  },
-  {
    "arquivo": "mus:M1.wav",
    "de": "fim-34",
    "ate": "fim",
@@ -1442,6 +1433,120 @@
    },
    "vol": 0.35,
    "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "mus:M2.wav",
+   "de": {
+    "bloco": 10,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 23,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M7.wav",
+   "de": {
+    "bloco": 23,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 29,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M4.wav",
+   "de": {
+    "bloco": 29,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 46,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M5.wav",
+   "de": {
+    "bloco": 46,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 56,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M6.wav",
+   "de": {
+    "bloco": 56,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 73,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M5.wav",
+   "de": {
+    "bloco": 73,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 88,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M6.wav",
+   "de": {
+    "bloco": 88,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 107,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M7.wav",
+   "de": {
+    "bloco": 107,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 119,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M8.wav",
+   "de": {
+    "bloco": 119,
+    "pos": 0.0
+   },
+   "ate": "fim-34",
+   "vol": 0.24,
+   "cama_fundo": true
   }
  ],
  "titulo_card": {
