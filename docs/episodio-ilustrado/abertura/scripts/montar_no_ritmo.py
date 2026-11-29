@@ -12,7 +12,7 @@ SEG=[(0.0,perto(62)),(perto(150),perto(180)),(perto(195),214.0)]; XF=1.5
 fil=''; ins=[]
 for i,(a,b) in enumerate(SEG):
     fil+=f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS[s{i}];'
-fil+=f'[s0][s1]acrossfade=d={XF}[x1];[x1][s2]acrossfade=d={XF},afade=t=out:st=0:d=0.01[a]'
+fil+=f'[s0][s1]acrossfade=d={XF}[x1];[x1][s2]acrossfade=d={XF}[a]'
 subprocess.run(['ffmpeg','-y','-v','error','-i',O+'musica.wav','-filter_complex',fil,'-map','[a]',O+'musica_corte.wav'],check=True)
 TM=dur(O+'musica_corte.wav'); L1=SEG[0][1]-SEG[0][0]; L2=SEG[1][1]-SEG[1][0]-XF
 print('música', round(TM,1), 'blocos', round(L1,1), round(L1+L2,1))
