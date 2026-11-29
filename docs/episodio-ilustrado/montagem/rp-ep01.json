@@ -85,6 +85,54 @@
   "noite_rua": {
    "texto": "Quiet cobblestone street at night: crickets, a distant dog, soft wind",
    "seg": 4
+  },
+  "choro_crianca": {
+   "texto": "A small child crying loudly and sobbing, muffled in a small room",
+   "seg": 3
+  },
+  "coracao": {
+   "texto": "Slow heavy heartbeat, tense, close and muffled",
+   "seg": 3
+  },
+  "suspiro": {
+   "texto": "A tired woman sighs deeply, soft and close",
+   "seg": 1.6
+  },
+  "risada_onibus": {
+   "texto": "Several adults laughing warmly inside a moving old bus",
+   "seg": 3
+  },
+  "grilos": {
+   "texto": "Night crickets outside a small house window, very calm",
+   "seg": 6
+  },
+  "risada_mulher": {
+   "texto": "A woman laughs softly with relief, warm",
+   "seg": 2
+  },
+  "portao": {
+   "texto": "An old iron school gate closing with a metallic clank",
+   "seg": 2
+  },
+  "tictac": {
+   "texto": "A kitchen wall clock ticking slowly in total silence",
+   "seg": 4
+  },
+  "motor": {
+   "texto": "A small old car engine turning off, then silence",
+   "seg": 2.5
+  },
+  "choro_contido": {
+   "texto": "A woman holding back tears, a soft trembling breath",
+   "seg": 2.5
+  },
+  "risada_casal": {
+   "texto": "A man and a woman laughing together on a park bench, birds",
+   "seg": 3
+  },
+  "criancas_correndo": {
+   "texto": "Kids running and laughing in a house, footsteps on wooden floor",
+   "seg": 4
   }
  },
  "blocos": [
@@ -1238,6 +1286,162 @@
    "de": "fim-34",
    "ate": "fim",
    "vol": 0.45
+  },
+  {
+   "arquivo": "sfx:choro_crianca",
+   "de": {
+    "bloco": 19,
+    "pos": 0.2
+   },
+   "ate": {
+    "bloco": 19,
+    "pos": 0.9
+   },
+   "vol": 0.35,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:coracao",
+   "de": {
+    "bloco": 21,
+    "pos": 0.1
+   },
+   "ate": {
+    "bloco": 21,
+    "pos": 1.0
+   },
+   "vol": 0.5,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:suspiro",
+   "de": {
+    "bloco": 31,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 31,
+    "pos": 1.0
+   },
+   "vol": 0.6,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:risada_onibus",
+   "de": {
+    "bloco": 42,
+    "pos": 0.4
+   },
+   "ate": {
+    "bloco": 42,
+    "pos": 1.0
+   },
+   "vol": 0.4,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:grilos",
+   "de": {
+    "bloco": 47,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 47,
+    "pos": 1.0
+   },
+   "vol": 0.25,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:risada_mulher",
+   "de": {
+    "bloco": 52,
+    "pos": 0.05
+   },
+   "ate": {
+    "bloco": 52,
+    "pos": 0.4
+   },
+   "vol": 0.5,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:portao",
+   "de": {
+    "bloco": 68,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 68,
+    "pos": 0.4
+   },
+   "vol": 0.5,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:tictac",
+   "de": {
+    "bloco": 76,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 76,
+    "pos": 1.0
+   },
+   "vol": 0.45,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:motor",
+   "de": {
+    "bloco": 82,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 82,
+    "pos": 0.4
+   },
+   "vol": 0.45,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:choro_contido",
+   "de": {
+    "bloco": 95,
+    "pos": 0.2
+   },
+   "ate": {
+    "bloco": 95,
+    "pos": 0.7
+   },
+   "vol": 0.45,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:risada_casal",
+   "de": {
+    "bloco": 104,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 104,
+    "pos": 0.6
+   },
+   "vol": 0.45,
+   "tipo_efeito": "emocao"
+  },
+  {
+   "arquivo": "sfx:criancas_correndo",
+   "de": {
+    "bloco": 110,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 110,
+    "pos": 0.8
+   },
+   "vol": 0.35,
+   "tipo_efeito": "emocao"
   }
  ],
  "titulo_card": {
@@ -1437,5 +1641,58 @@
    ],
    4.5
   ]
+ },
+ "abertura": {
+  "depois_do_bloco": 4,
+  "arquivo_drive": "1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC"
+ },
+ "teaser_proximo": {
+  "episodio": "rp-ep02",
+  "cenas": [
+   "E003",
+   "E004",
+   "E011",
+   "E012c",
+   "E016",
+   "E019"
+  ],
+  "pasta": "14u7_TeN4g7mtF6jq6MYnVK8PxI42qGyE"
+ },
+ "creditos": [
+  "A RUA DE PEDRA",
+  "Episódio 1 — Quem cuida de quem cuida",
+  "",
+  "Criado e narrado por",
+  "ARILIO",
+  "",
+  "Uma produção",
+  "RECURSOS COGNITIVOS",
+  "",
+  "Personagens",
+  "Davi",
+  "Marta",
+  "Rogério",
+  "Caio",
+  "Prof.ª Helena",
+  "Dona Benedita",
+  "Dr. Aurélio",
+  "A Diretora",
+  "Ícaro, Kenji, Alice, Téo e Clara",
+  "",
+  "Música original",
+  "Trilhas da Rua de Pedra",
+  "",
+  "Imagens e animação",
+  "Bonecos de feltro em stop-motion digital",
+  "",
+  "Montagem",
+  "Recursos Cognitivos",
+  "",
+  "Até o próximo episódio."
+ ],
+ "cenas_lixeira": {
+  "E011": "1kh9RHAneL0mAeyzYRWXZPeSacxAX38Ph",
+  "E014": "1KAgmIMzL9gK0FhMv_VaDiHHcCg6KOYW7",
+  "E022": "11fiGDvg9Df6mIYmLK3TqkdWmJGSuA6vq"
  }
 }

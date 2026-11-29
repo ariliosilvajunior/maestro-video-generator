@@ -25,6 +25,8 @@ FB, FR = os.path.join(AQUI, 'fontes', 'Goodly-Bold.woff'), os.path.join(AQUI, 'f
 RES = int(os.environ.get('MONTAGEM_RES', '720'))
 W, H = (1280, 720) if RES == 720 else (1920, 1080)
 FPS, XF = 25, 0.5
+VOZ_BONECO = os.environ.get('VOZ_BONECO', "rubberband=pitch=1.06:formant=shifted,equalizer=f=220:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=-2,"
+                            "lowpass=f=9000,chorus=0.7:0.9:35:0.25:0.3:1.8,aecho=0.8:0.5:18:0.18")
 TR = ['fade', 'dissolve', 'fade', 'smoothleft', 'fade', 'fadeblack', 'dissolve', 'smoothright']
 run = lambda c: subprocess.run(c, check=True)
 dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).decode())
@@ -110,7 +112,11 @@ def mixar(ep):
         ms = int(b['ini'] * 1000)
         if b['tipo'] == 'N' or b['tipo'].startswith('P:'):
             i = add(D + f"a/c{b['i']:03d}.wav"); vozes.append(f'[v{i}]')
-            af.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume={'1.0' if b['tipo']=='N' else '1.05'}[v{i}]")
+            # 29/11/2026, dono: "falta algum efeito, não tão realista, que combine com os personagens — algo único, só nosso":
+            # as falas dos personagens ganham o "som de boneco de feltro" (um tom acima, timbre quente, um coro leve e a
+            # salinha de madeira em miniatura). O narrador fica natural.
+            fx = '' if b['tipo'] == 'N' else ',' + VOZ_BONECO
+            af.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo{fx},adelay={ms}|{ms},volume={'1.0' if b['tipo']=='N' else '1.05'}[v{i}]")
         elif b['tipo'].startswith('S:'):
             i = add(D + f"a/sfx_{b['sfx']}.mp3"); efx.append(f'[s{i}]')
             af.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{b['dur']+1.2:.2f},afade=t=in:d=0.15,afade=t=out:st={b['dur']+0.4:.2f}:d=0.8,adelay={ms}|{ms},volume=0.9[s{i}]")
@@ -249,6 +255,9 @@ def baixar_cenas(ep):
     plano = []
     for c in dict.fromkeys(c for b in ep['blocos'] for c in b['cenas']):
         n = ep['prefixo'] + c; f = arqs.get(n + '.mp4') or arqs.get(n + '.jpg')
+        # 29/11/2026, dono: cenas recusadas que ele mandou "deixar como está" estão na lixeira do Drive — usa a versão antiga
+        if not f and c in ep.get('cenas_lixeira', {}):
+            f = {'nome': n + '.mp4', 'id': ep['cenas_lixeira'][c]}
         if not f:
             raise SystemExit(f'falta a cena {n} no Drive')
         out = D + 'clipes/' + f['nome']
