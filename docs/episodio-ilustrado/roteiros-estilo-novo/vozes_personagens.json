@@ -1,32 +1,32 @@
 {
  "Marta": {
-  "voz": "Angela - Calm & Friendly",
-  "voice_id": "JgC47uWQV1gKpJtcT73r",
-  "biblioteca_id": "JgC47uWQV1gKpJtcT73r"
+  "voz": "Rua de Pedra - Marta (voz de personagem de desenho, criada na ElevenLabs e aprovada pelo dono 29/11/2026)",
+  "voice_id": "uOKReKfJiVYwhRy0zO3r",
+  "biblioteca_id": "uOKReKfJiVYwhRy0zO3r"
  },
  "Helena": {
-  "voz": "Maria",
-  "voice_id": "A9cobG3xDLsfb3wUEiin",
-  "biblioteca_id": "A9cobG3xDLsfb3wUEiin"
+  "voz": "Rua de Pedra - Helena (voz de personagem de desenho, criada na ElevenLabs e aprovada pelo dono 29/11/2026)",
+  "voice_id": "Ug80injc6ctzdBpNjYyw",
+  "biblioteca_id": "Ug80injc6ctzdBpNjYyw"
  },
  "Benedita": {
-  "voz": "Bianca - Raspy and Animated",
-  "voice_id": "HReOQZPV9tH5iTEnSbGo",
-  "biblioteca_id": "HReOQZPV9tH5iTEnSbGo"
+  "voz": "Rua de Pedra - Benedita (voz de personagem de desenho, criada na ElevenLabs e aprovada pelo dono 29/11/2026)",
+  "voice_id": "4edy0OUtfdMdqX8UGIn7",
+  "biblioteca_id": "4edy0OUtfdMdqX8UGIn7"
  },
  "Diretora": {
-  "voz": "Edna - Warm, Motherly and Calm (senhora, escolhida pelo dono 29/11)",
-  "voice_id": "FrCDCQwye0euHmliGxP9",
-  "biblioteca_id": "FrCDCQwye0euHmliGxP9"
+  "voz": "Rua de Pedra - Diretora (voz de personagem de desenho, criada na ElevenLabs e aprovada pelo dono 29/11/2026)",
+  "voice_id": "W6uqs03h3Y1ZuYsAPQ2A",
+  "biblioteca_id": "W6uqs03h3Y1ZuYsAPQ2A"
  },
  "Rogerio": {
-  "voz": "Luciano - Energetic & Dynamic",
-  "voice_id": "FOhTvAmqIK234DPck9zT",
-  "biblioteca_id": "FOhTvAmqIK234DPck9zT"
+  "voz": "Rua de Pedra - Rogerio (voz de personagem de desenho, criada na ElevenLabs e aprovada pelo dono 29/11/2026)",
+  "voice_id": "bORGu2HQ3jgpJeEQs1ip",
+  "biblioteca_id": "bORGu2HQ3jgpJeEQs1ip"
  },
  "Aurelio": {
-  "voz": "Noel Natal - Animated Santa Claus",
-  "voice_id": "oQL5kq26ctJzupM0mJot",
-  "biblioteca_id": "oQL5kq26ctJzupM0mJot"
+  "voz": "Rua de Pedra - Aurelio (voz de personagem de desenho, criada na ElevenLabs e aprovada pelo dono 29/11/2026)",
+  "voice_id": "qzFLvrq4htReJMZMSZME",
+  "biblioteca_id": "qzFLvrq4htReJMZMSZME"
  }
 }

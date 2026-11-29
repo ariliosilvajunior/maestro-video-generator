@@ -1694,5 +1694,14 @@
   "E011": "1kh9RHAneL0mAeyzYRWXZPeSacxAX38Ph",
   "E014": "1KAgmIMzL9gK0FhMv_VaDiHHcCg6KOYW7",
   "E022": "11fiGDvg9Df6mIYmLK3TqkdWmJGSuA6vq"
+ },
+ "transicoes": {
+  "E005": "fadeblack",
+  "E030": "fadeblack",
+  "E053": "fadeblack",
+  "E067": "fadeblack",
+  "E079": "fadeblack",
+  "E111": "fadeblack",
+  "E116": "fadeblack"
  }
 }

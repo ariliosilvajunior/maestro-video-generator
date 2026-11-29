@@ -25,7 +25,8 @@ FB, FR = os.path.join(AQUI, 'fontes', 'Goodly-Bold.woff'), os.path.join(AQUI, 'f
 RES = int(os.environ.get('MONTAGEM_RES', '720'))
 W, H = (1280, 720) if RES == 720 else (1920, 1080)
 FPS, XF = 25, 0.5
-VOZ_BONECO = os.environ.get('VOZ_BONECO', "rubberband=pitch=1.06:formant=shifted,equalizer=f=220:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=-2,"
+# 29/11/2026: o dono quis vozes de DESENHO (criadas na ElevenLabs) — o filtro de "boneco" ficou desligado (VOZ_BONECO=1 liga)
+VOZ_BONECO = None if not os.environ.get('VOZ_BONECO') else ("rubberband=pitch=1.06:formant=shifted,equalizer=f=220:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=-2,"
                             "lowpass=f=9000,chorus=0.7:0.9:35:0.25:0.3:1.8,aecho=0.8:0.5:18:0.18")
 TR = ['fade', 'dissolve', 'fade', 'smoothleft', 'fade', 'fadeblack', 'dissolve', 'smoothright']
 run = lambda c: subprocess.run(c, check=True)
@@ -115,7 +116,7 @@ def mixar(ep):
             # 29/11/2026, dono: "falta algum efeito, não tão realista, que combine com os personagens — algo único, só nosso":
             # as falas dos personagens ganham o "som de boneco de feltro" (um tom acima, timbre quente, um coro leve e a
             # salinha de madeira em miniatura). O narrador fica natural.
-            fx = '' if b['tipo'] == 'N' else ',' + VOZ_BONECO
+            fx = '' if b['tipo'] == 'N' or not VOZ_BONECO else ',' + VOZ_BONECO
             af.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo{fx},adelay={ms}|{ms},volume={'1.0' if b['tipo']=='N' else '1.05'}[v{i}]")
         elif b['tipo'].startswith('S:'):
             i = add(D + f"a/sfx_{b['sfx']}.mp3"); efx.append(f'[s{i}]')
@@ -312,7 +313,10 @@ def video(ep):
                 list(ex.map(seg, range(b0, b1)))
             ins = sum((['-i', D + f'seg/s{k:03d}.mp4'] for k in range(b0, b1)), []); fc = []; last = '[0:v]'
             for j, k in enumerate(range(b0 + 1, b1), 1):
-                fc.append(f"{last}[{j}:v]xfade=transition={TR[k % len(TR)]}:duration={XF}:offset={ts[k]-ts[b0]:.3f}[x{j}]"); last = f'[x{j}]'
+                # 29/11/2026 (montagem de cinema): troca de capítulo = escurece (fadeblack); o resto = fusão suave; nada de
+                # deslizar a tela de lado (cara de apresentação de slides)
+                tr = ep.get('transicoes', {}).get(plano[k]['codigo'], 'dissolve' if k % 2 else 'fade')
+                fc.append(f"{last}[{j}:v]xfade=transition={tr}:duration={XF}:offset={ts[k]-ts[b0]:.3f}[x{j}]"); last = f'[x{j}]'
             if fc:
                 run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(fc), '-map', last, '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', out])
             else:
