@@ -264,3 +264,8 @@
 | 0 | O episódio tem a frase da história? Cena nova/difícil passou pela grade 3×3? | R01b R13b |
 | 10b | Cena seguinte no mesmo lugar e ângulo mantém as mesmas pessoas (ou muda o plano)? | R49 |
 | 10 | No máximo 3 pessoas descritas, lados ditos de novo, emoção em corpo, sem letreiro, ninguém sai e volta? | R25 R36 R37 R38 R48 |
+
+## R50 — Pátio da escola SEM muro (dono, 29/11/2026)
+"Esta merda deste muro só está dando erro… retira de todas as cenas, fui claro." O pátio é ABERTO: as pedras do chão
+seguem até a rua, sem murinho, cerca, grade nem pilares. Base do pátio = CE02 (ou CE02-QA / CE02-QC). CE02-M e
+CE02-Mbase (com muro) estão proibidas no Conferidor. Tomé fica "na beira do pátio, do lado da rua".

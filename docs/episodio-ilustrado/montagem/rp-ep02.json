@@ -273,7 +273,7 @@
     "E007",
     "E008"
    ],
-   "texto": "[warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, encostado num muro, alguém olhava."
+   "texto": "[warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, atrás de uma árvore, alguém olhava."
   },
   {
    "tipo": "N",
@@ -311,13 +311,6 @@
    "texto": "[warm] Na sala, a professora Regina explicava a lição. Mas o Davi não tirava os olhos da janela. E a Regina, curiosa, seguiu o olhar dele… e viu o menino, lá fora, olhando para dentro."
   },
   {
-   "tipo": "N",
-   "cenas": [
-    "E010d"
-   ],
-   "texto": "[warm] Ah, e tinha uma novidade no pátio. Num sábado, os pais tinham trocado a grade velha de ferro por um murinho de pedra, igualzinho ao da rua. O Rogério ajudou. E contou piada ruim o dia inteiro."
-  },
-  {
    "tipo": "S:recreio:2.4",
    "cenas": [
     "E011",
@@ -336,7 +329,7 @@
     "E011d",
     "E011e"
    ],
-   "texto": "[cheerful] No recreio, a Alice e a Clara pulavam amarelinha. E o menino olhava tudo, por cima do murinho. Até que o Caio chutou a bola alto demais. A bola passou o muro… e parou bem nos pés dele."
+   "texto": "[cheerful] No recreio, a Alice e a Clara pulavam amarelinha. E o menino olhava tudo, lá da beira do pátio, do lado da rua. Até que o Caio chutou a bola forte demais. A bola atravessou o pátio inteiro… e parou bem nos pés dele."
   },
   {
    "tipo": "N",
@@ -371,7 +364,7 @@
     "E012c",
     "E012d"
    ],
-   "texto": "[warm] Mas, quando viu as mãos do Caio abertas, ele devolveu a bola por cima do murinho. Certinha. Nas mãos dele. As crianças se olharam, sem entender nada."
+   "texto": "[warm] Mas, quando viu as mãos do Caio abertas, ele devolveu a bola lá da beira do pátio. Certinha. Nas mãos dele. As crianças se olharam, sem entender nada."
   },
   {
    "tipo": "N",
@@ -387,7 +380,7 @@
     "E014",
     "E015"
    ],
-   "texto": "[softly] Foi o Davi quem foi até o murinho. Sem dizer nada, ele tirou do bolso um cartão desenhado: um menino com uma bola. E estendeu."
+   "texto": "[softly] Foi o Davi quem atravessou o pátio até ele. Sem dizer nada, ele tirou do bolso um cartão desenhado: um menino com uma bola. E estendeu."
   },
   {
    "tipo": "N",
@@ -417,7 +410,7 @@
     "E015b",
     "E015c"
    ],
-   "texto": "[sad] Tocou o sinal. Todo mundo correu para a sala. O Davi ainda olhou para trás. E o menino ficou sozinho no murinho, com o cartão apertado no peito."
+   "texto": "[sad] Tocou o sinal. Todo mundo correu para a sala. O Davi ainda olhou para trás. E o menino ficou sozinho lá fora, na frente da escola, com o cartão apertado no peito."
   },
   {
    "tipo": "N",
@@ -896,7 +889,7 @@
     "pos": 0.0
    },
    "ate": {
-    "bloco": 33,
+    "bloco": 32,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -905,11 +898,11 @@
   {
    "arquivo": "mus:M7.wav",
    "de": {
-    "bloco": 33,
+    "bloco": 32,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 55,
+    "bloco": 54,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -918,11 +911,11 @@
   {
    "arquivo": "mus:M6.wav",
    "de": {
-    "bloco": 55,
+    "bloco": 54,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 68,
+    "bloco": 67,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -931,11 +924,11 @@
   {
    "arquivo": "mus:M5.wav",
    "de": {
-    "bloco": 68,
+    "bloco": 67,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 79,
+    "bloco": 78,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -944,11 +937,11 @@
   {
    "arquivo": "mus:M1.wav",
    "de": {
-    "bloco": 79,
+    "bloco": 78,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 82,
+    "bloco": 81,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -957,7 +950,7 @@
   {
    "arquivo": "mus:M8.wav",
    "de": {
-    "bloco": 82,
+    "bloco": 81,
     "pos": 0.0
    },
    "ate": "fim",
@@ -1043,22 +1036,22 @@
   },
   {
    "arquivo": "frase_naoouve",
-   "bloco": 37,
+   "bloco": 36,
    "pos": 0.5
   },
   {
    "arquivo": "nome_Benedita",
-   "bloco": 46,
+   "bloco": 45,
    "pos": 0.3
   },
   {
    "arquivo": "nome_Tome",
-   "bloco": 48,
+   "bloco": 47,
    "pos": 0.0
   },
   {
    "arquivo": "frase_nome",
-   "bloco": 76,
+   "bloco": 75,
    "pos": 0.5
   }
  ],

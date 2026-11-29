@@ -49,7 +49,7 @@ N: [cheerful] De manhã, a rua de pedra acordou devagar. Na cozinha da Marta, as
 N: [amused] O Caio virou o copo de leite de uma vez só… e ficou com um bigode branco de orelha a orelha. A Marta nem comentou. Só passou o pano.
 
 @ E006d E007 E008
-N: [warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, encostado num muro, alguém olhava.
+N: [warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, atrás de uma árvore, alguém olhava.
 
 @ E009 E009b E009c
 N: [softly] O Davi viu. O Davi, que quase nunca olha para ninguém, viu o menino. E levantou o carrinho verde, bem alto, como quem diz oi.
@@ -59,12 +59,9 @@ G:0.8
 @ E010 E010b E010c
 N: [warm] Na sala, a professora Regina explicava a lição. Mas o Davi não tirava os olhos da janela. E a Regina, curiosa, seguiu o olhar dele… e viu o menino, lá fora, olhando para dentro.
 
-@ E010d
-N: [warm] Ah, e tinha uma novidade no pátio. Num sábado, os pais tinham trocado a grade velha de ferro por um murinho de pedra, igualzinho ao da rua. O Rogério ajudou. E contou piada ruim o dia inteiro.
-
 @ E011 E011b E011c E011d E011e
 S:recreio:2.4
-N: [cheerful] No recreio, a Alice e a Clara pulavam amarelinha. E o menino olhava tudo, por cima do murinho. Até que o Caio chutou a bola alto demais. A bola passou o muro… e parou bem nos pés dele.
+N: [cheerful] No recreio, a Alice e a Clara pulavam amarelinha. E o menino olhava tudo, lá da beira do pátio, do lado da rua. Até que o Caio chutou a bola forte demais. A bola atravessou o pátio inteiro… e parou bem nos pés dele.
 N: [softly] Ele pegou a bola. E ficou ali, segurando, sem saber o que fazer.
 
 @ E012 E012b
@@ -72,19 +69,19 @@ N: [excited] — Ei, menino! — gritou o Léo. — Joga aqui!
 N: [amused] Nada. O Kenji e o Téo puseram as mãos em volta da boca e gritaram junto. Ele não virou.
 
 @ E012c E012d
-N: [warm] Mas, quando viu as mãos do Caio abertas, ele devolveu a bola por cima do murinho. Certinha. Nas mãos dele. As crianças se olharam, sem entender nada.
+N: [warm] Mas, quando viu as mãos do Caio abertas, ele devolveu a bola lá da beira do pátio. Certinha. Nas mãos dele. As crianças se olharam, sem entender nada.
 
 @ E013 E013b
 N: [amused] O Léo deu de ombros: "Ele é esquisito." E o Caio ficou pensando, com a mão no queixo, como quem não concorda… mas também não sabe explicar por quê.
 
 @ E014 E015
-N: [softly] Foi o Davi quem foi até o murinho. Sem dizer nada, ele tirou do bolso um cartão desenhado: um menino com uma bola. E estendeu.
+N: [softly] Foi o Davi quem atravessou o pátio até ele. Sem dizer nada, ele tirou do bolso um cartão desenhado: um menino com uma bola. E estendeu.
 N: [warm] O menino pegou o cartão. E sorriu. Pela primeira vez.
 G:1.0
 
 @ E015b E015c
 S:sinal_escola:1.6
-N: [sad] Tocou o sinal. Todo mundo correu para a sala. O Davi ainda olhou para trás. E o menino ficou sozinho no murinho, com o cartão apertado no peito.
+N: [sad] Tocou o sinal. Todo mundo correu para a sala. O Davi ainda olhou para trás. E o menino ficou sozinho lá fora, na frente da escola, com o cartão apertado no peito.
 
 @ E016 E016b E016c
 MUSICA
