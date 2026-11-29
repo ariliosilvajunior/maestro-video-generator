@@ -195,7 +195,15 @@
     "E002",
     "E003"
    ],
-   "texto": "[mysterious] E aí, sem voz nenhuma, ele mexeu os lábios devagar, para ela ler: \"Eu também?\""
+   "texto": "[mysterious] No último episódio eu contei que ele disse uma coisa que a Helena nunca mais esqueceu. E disse mesmo. Só que não com a voz."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E002",
+    "E003"
+   ],
+   "texto": "[softly] Ele apontou para o próprio peito. Depois, para a festa. E mexeu os lábios devagar, sem som nenhum, para ela ler: \"Eu também?\""
   },
   {
    "tipo": "G:1.0",
@@ -875,7 +883,7 @@
     "pos": 0.0
    },
    "ate": {
-    "bloco": 12,
+    "bloco": 13,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -884,11 +892,11 @@
   {
    "arquivo": "mus:M2.wav",
    "de": {
-    "bloco": 12,
+    "bloco": 13,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 32,
+    "bloco": 33,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -897,11 +905,11 @@
   {
    "arquivo": "mus:M7.wav",
    "de": {
-    "bloco": 32,
+    "bloco": 33,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 54,
+    "bloco": 55,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -910,11 +918,11 @@
   {
    "arquivo": "mus:M6.wav",
    "de": {
-    "bloco": 54,
+    "bloco": 55,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 67,
+    "bloco": 68,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -923,11 +931,11 @@
   {
    "arquivo": "mus:M5.wav",
    "de": {
-    "bloco": 67,
+    "bloco": 68,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 78,
+    "bloco": 79,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -936,11 +944,11 @@
   {
    "arquivo": "mus:M1.wav",
    "de": {
-    "bloco": 78,
+    "bloco": 79,
     "pos": 0.0
    },
    "ate": {
-    "bloco": 81,
+    "bloco": 82,
     "pos": 0.0
    },
    "vol": 0.24,
@@ -949,7 +957,7 @@
   {
    "arquivo": "mus:M8.wav",
    "de": {
-    "bloco": 81,
+    "bloco": 82,
     "pos": 0.0
    },
    "ate": "fim",
@@ -1015,7 +1023,7 @@
  "motion": [
   {
    "arquivo": "titulo",
-   "bloco": 10,
+   "bloco": 11,
    "pos": 0.1
   },
   {
@@ -1030,57 +1038,57 @@
   },
   {
    "arquivo": "nome_Regina",
-   "bloco": 18,
+   "bloco": 19,
    "pos": 0.2
   },
   {
    "arquivo": "frase_naoouve",
-   "bloco": 36,
+   "bloco": 37,
    "pos": 0.5
   },
   {
    "arquivo": "nome_Benedita",
-   "bloco": 45,
+   "bloco": 46,
    "pos": 0.3
   },
   {
    "arquivo": "nome_Tome",
-   "bloco": 47,
+   "bloco": 48,
    "pos": 0.0
   },
   {
    "arquivo": "frase_nome",
-   "bloco": 75,
+   "bloco": 76,
    "pos": 0.5
   }
  ],
  "luz": [
   {
-   "bloco": 10,
+   "bloco": 11,
    "pos": 0.0
   },
   {
-   "bloco": 22,
+   "bloco": 23,
    "pos": 0.0
   },
   {
-   "bloco": 34,
+   "bloco": 35,
    "pos": 0.0
   },
   {
-   "bloco": 46,
+   "bloco": 47,
    "pos": 0.0
   },
   {
-   "bloco": 58,
+   "bloco": 59,
    "pos": 0.0
   },
   {
-   "bloco": 70,
+   "bloco": 71,
    "pos": 0.0
   },
   {
-   "bloco": 82,
+   "bloco": 83,
    "pos": 0.0
   }
  ],
@@ -1092,7 +1100,7 @@
   "E039c": "fadeblack"
  },
  "abertura": {
-  "depois_do_bloco": 9,
+  "depois_do_bloco": 10,
   "arquivo_drive": "1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC"
  },
  "teaser_proximo": {

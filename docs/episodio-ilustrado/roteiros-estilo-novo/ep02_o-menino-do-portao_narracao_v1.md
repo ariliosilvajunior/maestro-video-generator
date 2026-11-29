@@ -26,7 +26,8 @@ N: [warm] Lá dentro, o Davi alinhava os copinhos da festa, um do lado do outro,
 @ E002 E003
 N: [softly] Ela foi até lá. Se ajoelhou na poeira, do lado dele. E falou baixinho: "Quer entrar?"
 N: [whispers] O menino não respondeu. Ficou olhando a boca dela. Só a boca. Como quem tenta ler uma coisa escrita muito pequena.
-N: [mysterious] E aí, sem voz nenhuma, ele mexeu os lábios devagar, para ela ler: "Eu também?"
+N: [mysterious] No último episódio eu contei que ele disse uma coisa que a Helena nunca mais esqueceu. E disse mesmo. Só que não com a voz.
+N: [softly] Ele apontou para o próprio peito. Depois, para a festa. E mexeu os lábios devagar, sem som nenhum, para ela ler: "Eu também?"
 G:1.0
 
 @ E003b
