@@ -32,3 +32,8 @@ Montagem: vídeos novos desacelerados 2x; emendas pelo último quadro (fusão cu
 - **Montagem (dono, 28/11/2026):** "muitos zooms e câmera estilo terra-sol, tudo MUITO LENTO, principalmente saindo da areia e
   da água" — E960 e E951 (saindo da água) e E952/E953 ao contrário (areia) desacelerados 3x com interpolação de quadros;
   aproximações lentas só de escala (sem girar a imagem 2D — o giro vem do próprio vídeo, o dono reprovou o giro falso em 24/11).
+
+## ✅ APROVADA pelo dono em 29/11/2026
+Arquivo: Drive, pasta da conta M (raiz) → "ABERTURA A Rua de Pedra - APROVADA 29-11-2026 (1080p).mp4" (cópia também na
+pasta do Ep02). Música: Suno "A Rua de Pedra - Abertura" (recortada: 0:00–1:02 + 2:30–3:00 + 3:15–3:34). Montagem:
+`scripts/montar_no_ritmo.py`. Vale para TODOS os episódios — entra no começo de cada um na montagem.
