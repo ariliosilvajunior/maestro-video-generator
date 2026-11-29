@@ -49,3 +49,4 @@ __pycache__/
 # rascunhos locais da Bíblia (gerados a cada execução)
 docs/episodio-ilustrado/scripts/biblia_dry.json
 docs/episodio-ilustrado/scripts/eps_antes_biblia.json
+docs/episodio-ilustrado/montagem/musica/
