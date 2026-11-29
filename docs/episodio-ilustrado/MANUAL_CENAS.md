@@ -269,3 +269,12 @@
 "Esta merda deste muro só está dando erro… retira de todas as cenas, fui claro." O pátio é ABERTO: as pedras do chão
 seguem até a rua, sem murinho, cerca, grade nem pilares. Base do pátio = CE02-QA (ou CE02-QC) — CE02 é MAQUETE (bloco solto, nada em volta), proibida. CE02-M e
 CE02-Mbase (com muro) estão proibidas no Conferidor. Tomé fica "na beira do pátio, do lado da rua".
+
+## R51 — Nunca maquete: lugar sempre de verdade (dono, 29/11/2026)
+"Disse para não usar cenas com maquete… precisa ter casa em volta e não um nada… resolva na raiz." Raiz: um lugar do Kit
+feito a partir de maquete (CE27 → CE39, CE02) passa a maquete para TODAS as cenas que abrem nele. Regras:
+- todo lugar novo do Kit (CExx) leva no texto "A REAL place, never a model or maquette: … houses all around fill the
+  background edge to edge — no empty ground, no curved ground, no sky at ground level, no model base" — o Conferidor
+  barra o que não tiver;
+- proibidos como base: CE02 (use CE02-QA), CE27, CE39 (use CE39-R), CE02-M/CE02-Mbase (muro), CE35-M;
+- toda rodada de imagens passa pela folha de revisão (contato de todas as cenas) antes de virar vídeo.
