@@ -288,3 +288,10 @@ O Conferidor barra cena no pátio sem o bloco.
 ## R53 — Pátio SEM trave (dono, 30/11/2026)
 A trave mudava de lugar em toda imagem (rp2-E011b, várias vezes). A trave saiu do pátio: toda cena no pátio abre na
 CE02-QS (CE02-QC sem a trave) e o texto diz "NO football goal anywhere". Os ângulos com trave (CE02-QA…QG) não são base de cena.
+
+## R54 — Cor da pele e nariz comprido sempre escritos (dono, 30/11/2026)
+"O Flow gera o personagem moreno mais claro quando não está próximo… e faz nariz pequeno." Personagem moreno ou negro
+leva SEMPRE a cor da pele no texto (Léo, Regina, Sônia, a menina quieta = dark-brown; Helena, Tomé = medium-brown;
+Benedita = brown; Marta, Rogério, Padre Antônio = light-brown), e todo personagem leva o nariz COMPRIDO de argila caindo sobre
+a boca. O Painel acrescenta isso sozinho em todo texto de imagem e de vídeo (painel/aparencia_rp.py) e tira a palavra
+"caricature" (com cor de pele o Flow recusa — R48).
