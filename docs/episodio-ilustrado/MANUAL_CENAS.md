@@ -267,7 +267,7 @@
 
 ## R50 — Pátio da escola SEM muro (dono, 29/11/2026)
 "Esta merda deste muro só está dando erro… retira de todas as cenas, fui claro." O pátio é ABERTO: as pedras do chão
-seguem até a rua, sem murinho, cerca, grade nem pilares. Base do pátio = CE02-QA (ou CE02-QC) — CE02 é MAQUETE (bloco solto, nada em volta), proibida. CE02-M e
+seguem até a rua, sem murinho, cerca, grade nem pilares. Base do pátio = CE02-QC (a CE02-QA foi descartada em 30/11: gol solto no meio) — CE02 é MAQUETE (bloco solto, nada em volta), proibida. CE02-M e
 CE02-Mbase (com muro) estão proibidas no Conferidor. Tomé fica "na beira do pátio, do lado da rua".
 
 ## R51 — Nunca maquete: lugar sempre de verdade (dono, 29/11/2026)
