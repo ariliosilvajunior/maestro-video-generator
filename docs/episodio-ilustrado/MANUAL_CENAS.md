@@ -284,3 +284,7 @@ feito a partir de maquete (CE27 → CE39, CE02) passa a maquete para TODAS as ce
 "FIXED LAYOUT OF THIS COURTYARD": casa baixa com varal à esquerda, UM bebedouro verde na parede dela, o gol encostado na
 mesma parede logo à ESQUERDA do bebedouro; à direita a árvore com banco redondo na frente do prédio com duas portas azuis.
 O Conferidor barra cena no pátio sem o bloco.
+
+## R53 — Pátio SEM trave (dono, 30/11/2026)
+A trave mudava de lugar em toda imagem (rp2-E011b, várias vezes). A trave saiu do pátio: toda cena no pátio abre na
+CE02-QS (CE02-QC sem a trave) e o texto diz "NO football goal anywhere". Os ângulos com trave (CE02-QA…QG) não são base de cena.
