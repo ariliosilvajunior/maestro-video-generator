@@ -295,3 +295,10 @@ leva SEMPRE a cor da pele no texto (Léo, Regina, Sônia, a menina quieta = dark
 Benedita = brown; Marta, Rogério, Padre Antônio = light-brown), e todo personagem leva o nariz COMPRIDO de argila caindo sobre
 a boca. O Painel acrescenta isso sozinho em todo texto de imagem e de vídeo (painel/aparencia_rp.py) e tira a palavra
 "caricature" (com cor de pele o Flow recusa — R48).
+
+## R55 — Objeto repetido tem ficha no Kit (dono, 30/11/2026)
+"Se for usar um objeto em mais de uma cena tem que gerar uma imagem para o Kit — a bola já tem 4 modelos diferentes."
+Fichas OB01 bola vermelha · OB02 vassoura-rodo do Léo · OB03 carrinho verde do Davi · OB04 cartão desenhado do Davi ·
+OB05 carta do Rogério · OB06 bilhete · OB07 mala · OB08 caderno marrom da Helena (painel/objetos_rp.py). Toda cena que cita o
+objeto ANEXA a ficha e leva o bloco "OBJECT OBxx". O Conferidor barra cena sem a ficha. Objeto novo que vai se repetir: ficha
+no Kit ANTES da primeira cena.
