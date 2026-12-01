@@ -307,3 +307,8 @@ no Kit ANTES da primeira cena.
 Base da sala de aula = CE06-N (quadro verde na parede do fundo, carteiras viradas para ele). CE06-NF e CE06-NQ não mostram o
 quadro e os alunos saem de costas para ele — proibidas no Conferidor. Lugar novo do Kit: o Claude OLHA a imagem antes de
 mandar o dono aprovar.
+
+## R57 — Capa do episódio nas cores da marca (dono, 01/12/2026)
+Capa 1280x720: painel azul #2B4872 (degradê leve até #3E69B7) com borda diagonal e filete verde-água #56CAC9; título em
+Goodly Bold branco com a palavra-chave em verde-água; selo "A RUA DE PEDRA · EP N" em verde-água; logo horizontal para fundo azul
+embaixo; quadro forte do episódio à direita. Modelo: capas/capa_ep01.png.
