@@ -302,3 +302,8 @@ Fichas OB01 bola vermelha · OB02 vassoura-rodo do Léo · OB03 carrinho verde d
 OB05 carta do Rogério · OB06 bilhete · OB07 mala · OB08 caderno marrom da Helena (painel/objetos_rp.py). Toda cena que cita o
 objeto ANEXA a ficha e leva o bloco "OBJECT OBxx". O Conferidor barra cena sem a ficha. Objeto novo que vai se repetir: ficha
 no Kit ANTES da primeira cena.
+
+## R56 — Sala de aula: quadro visível, alunos de frente para ele (dono, 01/12/2026)
+Base da sala de aula = CE06-N (quadro verde na parede do fundo, carteiras viradas para ele). CE06-NF e CE06-NQ não mostram o
+quadro e os alunos saem de costas para ele — proibidas no Conferidor. Lugar novo do Kit: o Claude OLHA a imagem antes de
+mandar o dono aprovar.
