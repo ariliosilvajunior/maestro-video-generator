@@ -276,7 +276,7 @@ feito a partir de maquete (CE27 → CE39, CE02) passa a maquete para TODAS as ce
 - todo lugar novo do Kit (CExx) leva no texto "A REAL place, never a model or maquette: … houses all around fill the
   background edge to edge — no empty ground, no curved ground, no sky at ground level, no model base" — o Conferidor
   barra o que não tiver;
-- proibidos como base: CE02 (use CE02-QA), CE27, CE39 (use CE39-R), CE02-M/CE02-Mbase (muro), CE35-M;
+- proibidos como base: CE02 (use CE02-QS), CE27, CE02-M/CE02-Mbase (muro), CE35-M;
 - toda rodada de imagens passa pela folha de revisão (contato de todas as cenas) antes de virar vídeo.
 
 ## R52 — Mapa fixo do pátio (dono, 29/11/2026)
@@ -312,3 +312,8 @@ mandar o dono aprovar.
 Capa 1280x720: painel azul #2B4872 (degradê leve até #3E69B7) com borda diagonal e filete verde-água #56CAC9; título em
 Goodly Bold branco com a palavra-chave em verde-água; selo "A RUA DE PEDRA · EP N" em verde-água; logo horizontal para fundo azul
 embaixo; quadro forte do episódio à direita. Modelo: capas/capa_ep01.png.
+
+## R58 — A casa do Léo é a CE39 e nunca muda (dono, 01/12/2026)
+A casa amarela do Léo/Dona Sônia fica na CURVA da rua de pedra que SOBE o morro, com os degraus de pedra na porta, o banco
+ao lado e a janela da máquina de costura. Toda cena da casa abre na CE39 e leva o bloco "LÉO'S HOUSE". (A CE39-R, rua reta,
+foi um erro do Claude e foi apagada.)
