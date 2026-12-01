@@ -317,3 +317,19 @@ embaixo; quadro forte do episódio à direita. Modelo: capas/capa_ep01.png.
 A casa amarela do Léo/Dona Sônia fica na CURVA da rua de pedra que SOBE o morro, com os degraus de pedra na porta, o banco
 ao lado e a janela da máquina de costura. Toda cena da casa abre na CE39 e leva o bloco "LÉO'S HOUSE". (A CE39-R, rua reta,
 foi um erro do Claude e foi apagada.)
+
+## R59 — Montagem: frase × imagem conferida antes de entregar (dono, 01/12/2026)
+"Tem muitos erros… vc tem que fazer as coisas terem sentido… vc disse que tem um revisor, pelo jeito não tem."
+1. **Nenhuma cena congelada:** a montagem divide cada trecho da narração em pedaços de no máximo 6 s e alterna as cenas do
+   trecho; se alguma cena ficar mais de 8 s na tela a montagem PARA com erro (montar_episodio.py). Cena "sem vídeo" só para
+   lugar sem gente (abertura de cena).
+2. **Folha de conferência obrigatória:** toda montagem gera `folha/paginaNN.jpg` (cada frase + os quadros que tocam junto).
+   O Claude olha TODAS as páginas e roda o agente **revisor-montagem** com a folha e a narração. Só sobe para o Drive com o
+   revisor APROVADO — e a resposta ao dono diz que o revisor aprovou (ou lista o que ficou).
+3. **A imagem manda, não a descrição:** a narração é conferida contra o que a IMAGEM mostra (quem está, onde, objeto), nunca
+   contra o texto da cena. Imagem que não bate = refazer a imagem (grátis) antes de montar.
+4. **Mesmo momento = mesma imagem de partida:** cenas seguidas do mesmo momento (mesma sala, mesma conversa) abrem na imagem
+   APROVADA da cena anterior (ABRIR rp2-Exxx · EDITAR "mantenha tudo, mude só…") — a turma não muda de lugar, a avó não
+   vira outra pessoa, a árvore não some.
+5. **Personagem falando = o outro também aparece:** se a narração diz que duas pessoas conversam/estão juntas, as duas
+   aparecem; "do lado" = a pessoa do lado está na imagem.

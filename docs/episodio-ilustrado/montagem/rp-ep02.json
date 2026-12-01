@@ -270,7 +270,6 @@
    "tipo": "N",
    "cenas": [
     "E006d",
-    "E007",
     "E008"
    ],
    "texto": "[warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, atrás de uma árvore, alguém olhava."
@@ -776,15 +775,13 @@
   {
    "tipo": "N",
    "cenas": [
-    "E037",
-    "E037b"
+    "E037"
    ],
    "texto": "[emotional] O Tomé olhou aquilo. Riu. E chorou. Ao mesmo tempo. Oito anos… e era a primeira vez que ele \"ouvia\" o próprio nome."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E037",
     "E037b"
    ],
    "texto": "[softly] Do lado, o Davi sorriu de leve. E olhou as próprias mãos."
@@ -792,7 +789,6 @@
   {
    "tipo": "G:1.4",
    "cenas": [
-    "E037",
     "E037b"
    ]
   },

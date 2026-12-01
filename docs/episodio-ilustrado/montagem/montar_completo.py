@@ -31,7 +31,8 @@ def musicas():
 
 def ambiente():
     """Som que já vem nos vídeos do Flow, baixinho e no tempo de cada cena (dono: 'se tiver sentido pode usar')."""
-    ts = json.load(open(D + 'tempos.json'))['cenas']; plano = M.baixar_cenas(EP); ins, fc, lab = [], [], []
+    T = json.load(open(D + 'tempos.json')); ts = T['cenas']; arq = {p['codigo']: p['arq'] for p in M.baixar_cenas(EP)}
+    plano = [{'codigo': c, 'arq': arq[c]} for c in T['itens']]; ins, fc, lab = [], [], []
     for k, p in enumerate(plano):
         src = D + 'clipes/' + p['arq']
         if not src.endswith('.mp4') or b'audio' not in subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', src], capture_output=True).stdout:
@@ -94,15 +95,50 @@ def teaser(out):
          '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', out])
 
 
+def folha_roteiro():
+    """01/12/2026, dono ("vc tem que fazer as coisas terem sentido… disse que tinha um revisor"): antes de subir qualquer
+    versão, sai a FOLHA DE CONFERÊNCIA — cada frase da narração ao lado dos quadros que aparecem enquanto ela toca. O Claude
+    e o agente revisor-montagem conferem frase × imagem nessa folha; versão sem a folha conferida não vai para o Drive."""
+    from PIL import Image, ImageDraw, ImageFont
+    import textwrap
+    TL = json.load(open(D + 'timeline.json')); T = json.load(open(D + 'tempos.json')); ts = T['cenas']; itens = T['itens']
+    arq = {p['codigo']: p['arq'] for p in M.baixar_cenas(EP)}; pasta = D + 'folha/'; os.makedirs(pasta, exist_ok=True)
+    f, fb = ImageFont.truetype(M.FR, 15), ImageFont.truetype(M.FB, 15)
+    def quadro(c):
+        q = pasta + c + '.jpg'
+        if not os.path.exists(q):
+            src = D + 'clipes/' + arq[c]
+            if src.endswith('.mp4'):
+                run(['ffmpeg', '-v', 'error', '-y', '-ss', '1.5', '-i', src, '-frames:v', '1', '-vf', 'scale=280:-1', q])
+            else:
+                Image.open(src).convert('RGB').resize((280, 157)).save(q)
+        return Image.open(q)
+    linhas = []
+    for b, eb in zip(TL['blocos'], EP['blocos']):
+        mostra = [itens[k] for k in range(len(itens)) if ts[k] < b['ini'] + b['dur'] and ts[k + 1] > b['ini']]
+        linhas.append((b['ini'], eb.get('texto') or eb.get('tipo', ''), list(dict.fromkeys(mostra))))
+    for p0 in range(0, len(linhas), 10):
+        parte = linhas[p0:p0 + 10]; S = Image.new('RGB', (1800, 180 * len(parte)), 'white'); d = ImageDraw.Draw(S)
+        for r, (ini, txt, cs) in enumerate(parte):
+            y = r * 180; d.text((6, y + 4), f'{int(ini // 60)}:{int(ini % 60):02d}', font=fb, fill='black')
+            for j, l in enumerate(textwrap.wrap(txt, 60)[:8]):
+                d.text((6, y + 24 + j * 18), l, font=f, fill='black')
+            for k, c in enumerate(cs[:4]):
+                S.paste(quadro(c).resize((280, 157)), (540 + k * 310, y + 4)); d.text((540 + k * 310, y + 162), c, font=fb, fill='black')
+        S.save(pasta + f'pagina{p0 // 10:02d}.jpg', quality=75)
+    return pasta
+
+
 def juntar(final):
     """história (começo) → abertura → resto → créditos → próximo episódio."""
     # 30/11/2026, dono: "a abertura está cortada no lugar errado — quando volta, volta num pedaço da outra cena; corte seco
     # onde falo 'por anos'; tem que ter uma pausa antes da abertura". Agora: o corte cai na troca de cena (nunca no meio da
     # fusão), a história escurece devagar com o som baixando, 0,8 s de pausa, abertura, e a volta abre devagar já na
     # cena nova limpa.
-    TL = json.load(open(D + 'timeline.json')); ts = json.load(open(D + 'tempos.json'))['cenas']
-    plano = M.baixar_cenas(EP); idx = {p['codigo']: k for k, p in enumerate(plano)}
-    prox = EP['blocos'][EP['abertura']['depois_do_bloco'] + 1]['cenas'][0]; k = idx[prox]
+    TL = json.load(open(D + 'timeline.json')); T = json.load(open(D + 'tempos.json')); ts = T['cenas']
+    # o corte da abertura cai na troca para o 1º pedaço que começa no bloco seguinte
+    ini_prox = TL['blocos'][EP['abertura']['depois_do_bloco'] + 1]['ini']
+    k = min(range(len(T['itens'])), key=lambda i: abs(ts[i] - ini_prox))
     corte = ts[k]; X = M.XF
     ab = baixar(EP['abertura']['arquivo_drive'], D + 'abertura_1080.mp4')
     norm = lambda i, o, extra='': run(['ffmpeg', '-v', 'error', '-y', '-i', i, '-vf', f'scale={M.W}:{M.H},fps={M.FPS},format=yuv420p{extra}', '-c:v', 'libx264', '-crf', '20',
@@ -147,4 +183,5 @@ if __name__ == '__main__':
             run(['ffmpeg', '-v', 'error', '-y', '-i', final, '-i', amb, '-filter_complex', '[0:a][1:a]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]',
                  '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', D + 'com_ambiente.mp4'])
             os.replace(D + 'com_ambiente.mp4', final)
+        print('FOLHA DE CONFERÊNCIA', folha_roteiro(), flush=True)
         print('PRONTO', juntar(final), flush=True)

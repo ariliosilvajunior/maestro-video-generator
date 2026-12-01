@@ -48,7 +48,7 @@ N: [cheerful] De manhã, a rua de pedra acordou devagar. Na cozinha da Marta, as
 @ E006c
 N: [amused] O Caio virou o copo de leite de uma vez só… e ficou com um bigode branco de orelha a orelha. A Marta nem comentou. Só passou o pano.
 
-@ E006d E007 E008
+@ E006d E008
 N: [warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, atrás de uma árvore, alguém olhava.
 
 @ E009 E009b E009c
@@ -177,8 +177,9 @@ N: [laughs] Quem salvou foi o Ícaro. Fez o sinal perfeito. Ele já tinha aprend
 @ E036 E036b E036c
 N: [warm] E então a turma inventou uma coisa. O sinal do nome dele. Uma mão bagunçando o cabelo. Porque o cabelo do Tomé nunca, nunca ficava no lugar. A turma inteira bagunçou o próprio cabelo ao mesmo tempo. Até a professora Regina. Rindo.
 
-@ E037 E037b
+@ E037
 N: [emotional] O Tomé olhou aquilo. Riu. E chorou. Ao mesmo tempo. Oito anos… e era a primeira vez que ele "ouvia" o próprio nome.
+@ E037b
 N: [softly] Do lado, o Davi sorriu de leve. E olhou as próprias mãos.
 G:1.4
 

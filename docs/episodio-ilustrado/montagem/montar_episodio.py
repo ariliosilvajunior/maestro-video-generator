@@ -285,17 +285,34 @@ def _kb(d, k, z):
 
 def video(ep):
     D = trabalho(ep); TL = json.load(open(D + 'timeline.json')); B = TL['blocos']; FIM = TL['fim']
-    plano = baixar_cenas(ep); motion(ep); N = len(plano); idx = {p['codigo']: k for k, p in enumerate(plano)}
-    ini = {}
+    base = baixar_cenas(ep); motion(ep); arq = {p['codigo']: p['arq'] for p in base}
+    # 01/12/2026, dono ("mostra o garoto parado 30 s… vc deixou de usar vários vídeos e no lugar usou imagens paradas"):
+    # antes cada cena aparecia UMA vez e ficava na tela até a próxima frase que a citasse — vídeo de 4 s virava foto
+    # congelada por 10–30 s. Agora: as frases seguidas com as mesmas cenas formam um trecho; o trecho é dividido em
+    # pedaços de no máximo TETO s, e as cenas do trecho vão se alternando (cada volta com outro movimento de câmera).
+    TETO = 6.0
+    grupos = []
     for b, eb in zip(B, ep['blocos']):
-        n = len(eb['cenas'])
-        for j, c in enumerate(eb['cenas']):
-            ini.setdefault(idx[c], b['ini'] + b['dur'] * j / n)
-    ts = [ini[k] for k in range(N)]; ts[0] = 0.0
+        if grupos and grupos[-1]['cenas'] == eb['cenas']:
+            continue
+        grupos.append({'cenas': list(eb['cenas']), 'ini': b['ini']})
+    itens = []
+    for i, g in enumerate(grupos):
+        fim = grupos[i + 1]['ini'] if i + 1 < len(grupos) else FIM
+        span = max(fim - g['ini'], 0.5); n = max(len(g['cenas']), int(-(-span // TETO)))
+        for j in range(n):
+            itens.append((g['cenas'][j % len(g['cenas'])], g['ini'] + span * j / n))
+    plano = [{'codigo': c, 'arq': arq[c]} for c, _ in itens]; N = len(plano)
+    ts = [t for _, t in itens]; ts[0] = 0.0
     for k in range(1, N):
         ts[k] = max(ts[k], ts[k - 1] + 1.2)
     ts.append(FIM)
-    json.dump({'cenas': ts}, open(D + 'tempos.json', 'w'))
+    # trava: nenhuma cena fica mais de TETO+2 s na tela (vídeo congelado = erro, não sai)
+    longas = [(plano[k]['codigo'], round(ts[k + 1] - ts[k], 1)) for k in range(N) if ts[k + 1] - ts[k] > TETO + 2]
+    if longas:
+        raise SystemExit(f'cena tempo demais na tela (vira foto parada): {longas}')
+    json.dump({'cenas': ts, 'itens': [p['codigo'] for p in plano]}, open(D + 'tempos.json', 'w'))
+    vistos = set()
     blocos = []
     for b0 in range(0, N, 20):
         b1 = min(b0 + 20, N); out = D + f'bloco{b0:03d}.mp4'; blocos.append((b0, out))
@@ -325,7 +342,7 @@ def video(ep):
             for j, k in enumerate(range(b0 + 1, b1), 1):
                 # 29/11/2026 (montagem de cinema): troca de capítulo = escurece (fadeblack); o resto = fusão suave; nada de
                 # deslizar a tela de lado (cara de apresentação de slides)
-                tr = ep.get('transicoes', {}).get(plano[k]['codigo'], 'fade')  # 30/11: 'dissolve' fazia pontinhos brancos
+                tr = ep.get('transicoes', {}).get(plano[k]['codigo'], 'fade') if plano[k]['codigo'] not in [p['codigo'] for p in plano[:k]] else 'fade'  # 30/11: 'dissolve' fazia pontinhos brancos
                 fc.append(f"{last}[{j}:v]xfade=transition={tr}:duration={XF}:offset={ts[k]-ts[b0]:.3f}[x{j}]"); last = f'[x{j}]'
             if fc:
                 run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(fc), '-map', last, '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', out])
