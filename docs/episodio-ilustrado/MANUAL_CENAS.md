@@ -333,3 +333,14 @@ foi um erro do Claude e foi apagada.)
    vira outra pessoa, a árvore não some.
 5. **Personagem falando = o outro também aparece:** se a narração diz que duas pessoas conversam/estão juntas, as duas
    aparecem; "do lado" = a pessoa do lado está na imagem.
+
+## R60 — Sala de aula organizada: turma fixa + sala-mestre (dono, 02/12/2026)
+"Tem que ter ficha de todos os alunos que vão aparecer… a sala muda toda hora a quantidade de classes, os alunos sempre
+diferentes, roupa muda, aluno vira a cabeça para trás." Regras:
+- **Ficha da turma** (PE23 = turma do Davi): os 10 colegas, sempre os mesmos, mesma roupa no episódio inteiro.
+- **Sala-mestre** (CE06-T): 6 carteiras duplas em 3 fileiras, cada aluno SEMPRE no mesmo lugar (Davi na fileira do meio,
+  lado da janela, com o lugar do Tomé ao lado), Regina no quadro. Todo plano de sala = ABRIR CE06-T · EDITAR "mantenha tudo,
+  mude só…"; close = CRIAR com CE06-T anexado.
+- **Figurino da sala no Ep02:** Davi suéter mostarda, Tomé suéter listrado azul e branco, Regina cardigã verde-musgo.
+- **Vídeo de sala:** os outros alunos ficam parados olhando o quadro; ninguém vira a cabeça para trás.
+- Turma nova (Ep03, turma do Léo) = ficha de turma + sala-mestre próprias ANTES da primeira cena.
