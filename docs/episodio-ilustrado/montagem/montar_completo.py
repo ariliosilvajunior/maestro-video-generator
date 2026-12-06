@@ -168,8 +168,21 @@ def juntar(final):
     return out, out1080
 
 
+def tudo_gerado():
+    """06/12/2026, dono ("vc deveria ter visto isso antes de montar"): montagem só começa com o episódio COMPLETO — nenhuma
+    imagem ou vídeo na fila do robô. Para montar mesmo assim (prévia), passar 'previa' na linha de comando."""
+    import urllib.request as _u
+    raiz = M.PAINEL.split('/producao-videos')[0]
+    h = {'Authorization': 'Bearer ' + os.environ['CONTENT_FACTORY_API_TOKEN']}
+    falta = json.load(_u.urlopen(_u.Request(raiz + '/robo-flow/cenas?ep=' + EP['chave'], headers=h), timeout=120))
+    if falta:
+        raise SystemExit('NÃO MONTEI — ainda falta gerar no Flow: ' + ', '.join(f"{c['codigo']} ({c['tipo']})" for c in falta))
+
+
 if __name__ == '__main__':
-    etapa = next((a for a in sys.argv[1:] if not a.endswith('.json')), 'tudo')
+    etapa = next((a for a in sys.argv[1:] if not a.endswith('.json') and a != 'previa'), 'tudo')
+    if 'previa' not in sys.argv:
+        tudo_gerado()
     musicas()
     if etapa in ('tudo', 'audio'):
         M.audio(EP)
