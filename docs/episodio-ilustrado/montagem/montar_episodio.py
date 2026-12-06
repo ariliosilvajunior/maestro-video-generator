@@ -334,6 +334,8 @@ def video(ep):
             if os.path.exists(s):
                 return
             fechado = ['', f'crop=iw*0.68:ih*0.68:iw*0.16:ih*0.10,scale={W}:{H}:flags=lanczos,', f'crop=iw*0.6:ih*0.6:iw*0.30:ih*0.14,scale={W}:{H}:flags=lanczos,'][min(plano[k].get('var', 0), 2)]
+            if plano[k]['codigo'] in ep.get('recortes', {}):  # 06/12: plano fechado escolhido a dedo (só quem está na cena)
+                fechado = ep['recortes'][plano[k]['codigo']] + f',scale={W}:{H}:flags=lanczos,'
             if src.endswith('.jpg'):
                 run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{d:.3f}', '-i', src, '-vf', fechado + _kb(d, k, 0.20) + ',format=yuv420p', '-an', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', s])
             else:

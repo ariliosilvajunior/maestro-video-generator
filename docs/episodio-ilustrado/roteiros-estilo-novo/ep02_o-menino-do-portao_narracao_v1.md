@@ -22,9 +22,8 @@ N: [mysterious] No último episódio, enquanto todo mundo cantava parabéns, a H
 
 N: [warm] Lá dentro, o Davi alinhava os copinhos da festa, um do lado do outro, perfeitamente retos. E as crianças riam. Mas a Helena não olhava para os copinhos. Olhava para o portão.
 
-@ E002
+@ E002 E003
 N: [softly] Ela foi até lá. Se ajoelhou na poeira, do lado dele. E falou baixinho: "Quer entrar?"
-@ E003
 N: [whispers] O menino não respondeu. Ficou olhando a boca dela. Só a boca. Como quem tenta ler uma coisa escrita muito pequena.
 N: [mysterious] No último episódio eu contei que ele disse uma coisa que a Helena nunca mais esqueceu. E disse mesmo. Só que não com a voz.
 @ E003c
@@ -132,11 +131,12 @@ P:Helena: [warm] Ele aprende, sim, Dona Benedita. Ele só precisa que alguém fa
 N: [warm] A Helena anotou o nome da avó no caderno. E na despedida, o Tomé acenou com a mão inteira, até ela virar a esquina. Naquela noite, a janelinha da casa da Benedita ficou acesa até tarde.
 S:grilos:2.0
 
-@ E025f
+@ E025b
 MUSICA
 N: [amused] Na casa do Davi, no jantar, as ervilhas estavam em fila. Da menor para a maior.
-@ E025b E025c
+@ E025f
 P:Marta: [softly] Rogério… hoje eu vi a professora levando um menino pela mão. Aquele do portão.
+@ E025c
 P:Rogerio: [warm] O neto da Benedita? O povo diz que ele é esquisito.
 P:Marta: [softly] O povo dizia isso do Davi também.
 
@@ -148,7 +148,7 @@ G:1.0
 S:relogio:1.6
 N: [hopeful] Na secretaria da escola de todo mundo, a matrícula do Tomé. A Dona Benedita assinou o nome devagar, letra por letra, a língua no canto da boca. E o Tomé, na ponta dos pés, olhava o relógio grande da parede como quem olha o mar.
 
-@ E027 E027b E027c E027d
+@ E027 E027c E027d
 N: [warm] No primeiro dia, o Tomé chegou no portão segurando a mão da avó. Com força. Até que o Davi chegou… e estendeu a mão. O Tomé olhou para a avó. Soltou a mão dela. E segurou a do Davi.
 N: [softly] A avó ficou sozinha no portão. Sorrindo. Com os olhos molhados.
 G:1.2

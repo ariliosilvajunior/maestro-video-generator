@@ -181,13 +181,15 @@
   {
    "tipo": "N",
    "cenas": [
-    "E002"
+    "E002",
+    "E003"
    ],
    "texto": "[softly] Ela foi até lá. Se ajoelhou na poeira, do lado dele. E falou baixinho: \"Quer entrar?\""
   },
   {
    "tipo": "N",
    "cenas": [
+    "E002",
     "E003"
    ],
    "texto": "[whispers] O menino não respondeu. Ficou olhando a boca dela. Só a boca. Como quem tenta ler uma coisa escrita muito pequena."
@@ -195,6 +197,7 @@
   {
    "tipo": "N",
    "cenas": [
+    "E002",
     "E003"
    ],
    "texto": "[mysterious] No último episódio eu contei que ele disse uma coisa que a Helena nunca mais esqueceu. E disse mesmo. Só que não com a voz."
@@ -586,22 +589,20 @@
   {
    "tipo": "N",
    "cenas": [
-    "E025f"
+    "E025b"
    ],
    "texto": "[amused] Na casa do Davi, no jantar, as ervilhas estavam em fila. Da menor para a maior."
   },
   {
    "tipo": "P:Marta",
    "cenas": [
-    "E025b",
-    "E025c"
+    "E025f"
    ],
    "texto": "[softly] Rogério… hoje eu vi a professora levando um menino pela mão. Aquele do portão."
   },
   {
    "tipo": "P:Rogerio",
    "cenas": [
-    "E025b",
     "E025c"
    ],
    "texto": "[warm] O neto da Benedita? O povo diz que ele é esquisito."
@@ -609,7 +610,6 @@
   {
    "tipo": "P:Marta",
    "cenas": [
-    "E025b",
     "E025c"
    ],
    "texto": "[softly] O povo dizia isso do Davi também."
@@ -650,7 +650,6 @@
    "tipo": "N",
    "cenas": [
     "E027",
-    "E027b",
     "E027c",
     "E027d"
    ],
@@ -660,7 +659,6 @@
    "tipo": "N",
    "cenas": [
     "E027",
-    "E027b",
     "E027c",
     "E027d"
    ],
@@ -670,7 +668,6 @@
    "tipo": "G:1.2",
    "cenas": [
     "E027",
-    "E027b",
     "E027c",
     "E027d"
    ]
@@ -993,6 +990,12 @@
    2.8
   ]
  },
+ "recortes": {
+  "E009b": "crop=iw*0.42:ih*0.42:iw*0.12:ih*0.44",
+  "E030b": "crop=iw*0.42:ih*0.42:iw*0.46:ih*0.12",
+  "E030c": "crop=iw*0.42:ih*0.42:iw*0.54:ih*0.04",
+  "E033c": "crop=iw*0.46:ih*0.46:iw*0.0:ih*0.36"
+ },
  "motion": [
   {
    "arquivo": "titulo",
@@ -1016,8 +1019,8 @@
   },
   {
    "arquivo": "frase_naoouve",
-   "bloco": 36,
-   "pos": 0.5
+   "bloco": 38,
+   "pos": 0.6
   },
   {
    "arquivo": "nome_Benedita",
