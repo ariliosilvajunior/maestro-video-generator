@@ -304,10 +304,9 @@ def video(ep):
     for i, g in enumerate(grupos):
         fim = grupos[i + 1]['ini'] if i + 1 < len(grupos) else FIM
         span = max(fim - g['ini'], 0.5); cs = g['cenas']
-        # trecho longo para poucas cenas: cada cena ganha um 2º plano MAIS FECHADO do mesmo material (plano aberto → plano
-        # fechado, como no cinema) — mesma hora, mesmas pessoas, nada volta no tempo
-        reps = max(1, int(-(-span // (TETO * len(cs)))))
-        seq = [(c, r) for c in cs for r in range(reps)]
+        # 06/12/2026 (revisor reprovou a v5: o "plano fechado" tocava o MESMO clipe de novo — o personagem repetia o gesto
+        # e o recorte cego tirava gente do quadro): cada cena entra UMA vez, sem recorte. Trecho longo = falta cena (trava).
+        seq = [(c, 0) for c in cs]
         for j, (c, r) in enumerate(seq):
             itens.append((c, r, g['ini'] + span * j / len(seq)))
     plano = [{'codigo': c, 'arq': arq[c], 'var': r} for c, r, _ in itens]; N = len(plano)
@@ -315,8 +314,14 @@ def video(ep):
     for k in range(1, N):
         ts[k] = max(ts[k], ts[k - 1] + 1.2)
     ts.append(FIM)
-    # trava: nenhuma cena fica mais de TETO+2 s na tela (vídeo congelado = erro, não sai)
-    longas = [(plano[k]['codigo'], round(ts[k + 1] - ts[k], 1)) for k in range(N) if ts[k + 1] - ts[k] > TETO + 1]
+    # trava: nenhuma cena fica tempo demais na tela (vídeo congelado = erro, não sai). Limite pelo material: imagem parada
+    # até TETO s; vídeo até 2x a duração (desacelerado) + 4 s de câmera lenta no último quadro — nunca repete o clipe.
+    def limite(k):
+        src = D + 'clipes/' + plano[k]['arq']
+        if src.endswith('.jpg') or not os.path.exists(src):
+            return TETO + 0.5
+        return 2 * dur_cache(src) + 4.0
+    longas = [(plano[k]['codigo'], round(ts[k + 1] - ts[k], 1)) for k in range(N) if ts[k + 1] - ts[k] > limite(k)]
     if longas:
         raise SystemExit(f'cena tempo demais na tela (vira foto parada) — falta mais uma cena nesses trechos: {longas}')
     json.dump({'cenas': ts, 'itens': [p['codigo'] for p in plano]}, open(D + 'tempos.json', 'w'))

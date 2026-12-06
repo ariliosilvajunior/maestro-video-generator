@@ -53,11 +53,11 @@ ep = {
 ab = ep['abertura']['depois_do_bloco'] + 1
 ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.1},
                  {'arquivo': 'nome_Helena', 'bloco': achar('E002'), 'pos': 0.1},
-                 {'arquivo': 'frase_eutambem', 'bloco': achar('E003') + 2, 'pos': 0.3},
+                 {'arquivo': 'frase_eutambem', 'bloco': achar('E003c'), 'pos': 0.5},
                  {'arquivo': 'nome_Regina', 'bloco': achar('E010'), 'pos': 0.2},
                  {'arquivo': 'frase_naoouve', 'bloco': achar('E018'), 'pos': 0.5},
                  {'arquivo': 'nome_Benedita', 'bloco': achar('E021'), 'pos': 0.3},
-                 {'arquivo': 'nome_Tome', 'bloco': achar('E022') + 1, 'pos': 0.0},
+                 {'arquivo': 'nome_Tome', 'bloco': achar('E023c'), 'pos': 0.1},
                  {'arquivo': 'frase_nome', 'bloco': achar('E037'), 'pos': 0.5}]
 ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
 json.dump(ep, open(os.path.join(AQ, 'rp-ep02.json'), 'w'), ensure_ascii=False, indent=1)

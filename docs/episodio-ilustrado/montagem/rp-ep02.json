@@ -155,19 +155,24 @@
   {
    "tipo": "S:festa:2.0",
    "cenas": [
-    "E001"
+    "E001",
+    "E001b",
+    "E001c"
    ]
   },
   {
    "tipo": "N",
    "cenas": [
-    "E001"
+    "E001",
+    "E001b",
+    "E001c"
    ],
    "texto": "[mysterious] No último episódio, enquanto todo mundo cantava parabéns, a Helena viu um menino do lado de fora do portão, segurando a grade com as duas mãos."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E001",
     "E001b",
     "E001c"
    ],
@@ -176,15 +181,13 @@
   {
    "tipo": "N",
    "cenas": [
-    "E002",
-    "E003"
+    "E002"
    ],
    "texto": "[softly] Ela foi até lá. Se ajoelhou na poeira, do lado dele. E falou baixinho: \"Quer entrar?\""
   },
   {
    "tipo": "N",
    "cenas": [
-    "E002",
     "E003"
    ],
    "texto": "[whispers] O menino não respondeu. Ficou olhando a boca dela. Só a boca. Como quem tenta ler uma coisa escrita muito pequena."
@@ -192,7 +195,6 @@
   {
    "tipo": "N",
    "cenas": [
-    "E002",
     "E003"
    ],
    "texto": "[mysterious] No último episódio eu contei que ele disse uma coisa que a Helena nunca mais esqueceu. E disse mesmo. Só que não com a voz."
@@ -200,16 +202,14 @@
   {
    "tipo": "N",
    "cenas": [
-    "E002",
-    "E003"
+    "E003c"
    ],
    "texto": "[softly] Ele apontou para o próprio peito. Depois, para a festa. E mexeu os lábios devagar, sem som nenhum, para ela ler: \"Eu também?\""
   },
   {
    "tipo": "G:1.0",
    "cenas": [
-    "E002",
-    "E003"
+    "E003c"
    ]
   },
   {
@@ -277,7 +277,8 @@
   {
    "tipo": "N",
    "cenas": [
-    "E009"
+    "E009",
+    "E009b"
    ],
    "texto": "[softly] O Davi viu. O Davi, que quase nunca olha para ninguém, viu o menino. E levantou o carrinho verde, bem alto, como quem diz oi."
   },
@@ -478,14 +479,16 @@
   {
    "tipo": "N",
    "cenas": [
-    "E019b"
+    "E019b",
+    "E019c"
    ],
    "texto": "[warm] A Helena mostrou o cartão do Davi. Ele apontou, animado, e bateu no próprio peito. Depois desenhou na terra uma senhora de coque. E apontou a rua de trás."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E019b"
+    "E019b",
+    "E019c"
    ],
    "texto": "[softly] A avó."
   },
@@ -583,8 +586,7 @@
   {
    "tipo": "N",
    "cenas": [
-    "E025b",
-    "E025c"
+    "E025f"
    ],
    "texto": "[amused] Na casa do Davi, no jantar, as ervilhas estavam em fila. Da menor para a maior."
   },
@@ -648,6 +650,7 @@
    "tipo": "N",
    "cenas": [
     "E027",
+    "E027b",
     "E027c",
     "E027d"
    ],
@@ -657,6 +660,7 @@
    "tipo": "N",
    "cenas": [
     "E027",
+    "E027b",
     "E027c",
     "E027d"
    ],
@@ -666,6 +670,7 @@
    "tipo": "G:1.2",
    "cenas": [
     "E027",
+    "E027b",
     "E027c",
     "E027d"
    ]
@@ -691,15 +696,16 @@
   {
    "tipo": "N",
    "cenas": [
-    "E030"
+    "E030",
+    "E030b",
+    "E030c"
    ],
    "texto": "[warm] Semanas depois, no contraturno, na sala de recursos da porta azul, a Helena e o Tomé começaram uma língua nova. Cartão do copo d'água… e o sinal de água. O Tomé riu, errou o sinal, e tentou de novo."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E031",
-    "E031b"
+    "E031"
    ],
    "texto": "[excited] Até que acertou. E a Helena aplaudiu do jeito dele: sacudindo as mãos no ar. Porque em Libras, aplauso é assim."
   },
@@ -707,26 +713,21 @@
    "tipo": "N",
    "cenas": [
     "E032",
-    "E033",
-    "E033b"
+    "E033"
    ],
    "texto": "[warm] Um dia, o Davi apareceu na porta azul com a caixa de cartões dele debaixo do braço. Sentou do lado do Tomé. E os dois arrumaram os cartões em fileiras perfeitas, sem dizer uma palavra. O Davi mostrou o carrinho. O Tomé fez o sinal de carro."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E032",
-    "E033",
-    "E033b"
+    "E033c"
    ],
    "texto": "[softly] Da mesa de adulto, a Helena olhava os dois. O menino que conversava melhor com cartões… e o menino que conversava com as mãos. Tinham se achado."
   },
   {
    "tipo": "G:1.0",
    "cenas": [
-    "E032",
-    "E033",
-    "E033b"
+    "E033c"
    ]
   },
   {
@@ -788,14 +789,15 @@
   {
    "tipo": "N",
    "cenas": [
-    "E039b"
+    "E039b",
+    "E039e"
    ],
    "texto": "[warm] Sabe, professor, professora… às vezes a criança que \"não aprende\" é a criança que ninguém ensinou do jeito dela. Antes de dizer que ela não responde, pergunta: será que ela está ouvindo? Será que alguém já falou a língua dela?"
   },
   {
    "tipo": "N",
    "cenas": [
-    "E039b"
+    "E039d"
    ],
    "texto": "[softly] A Helena prendeu no mural o desenho do Tomé. Uma casinha. Uma árvore. E agora, uma porta azul."
   },
@@ -1004,8 +1006,8 @@
   },
   {
    "arquivo": "frase_eutambem",
-   "bloco": 5,
-   "pos": 0.3
+   "bloco": 6,
+   "pos": 0.5
   },
   {
    "arquivo": "nome_Regina",
@@ -1024,8 +1026,8 @@
   },
   {
    "arquivo": "nome_Tome",
-   "bloco": 47,
-   "pos": 0.0
+   "bloco": 50,
+   "pos": 0.1
   },
   {
    "arquivo": "frase_nome",
