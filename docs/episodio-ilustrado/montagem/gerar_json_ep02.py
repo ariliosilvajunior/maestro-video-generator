@@ -43,7 +43,9 @@ ep = {
                'frase_nome': ['A primeira vez que ele "ouviu" o próprio nome.', [86, 202, 201], 2.8]},
     # 06/12/2026 (revisor: gente some/troca de lado entre planos do mesmo lugar): plano FECHADO só em quem está na cena
     'recortes': {'E009b': 'crop=iw*0.42:ih*0.42:iw*0.12:ih*0.44', 'E030b': 'crop=iw*0.42:ih*0.42:iw*0.46:ih*0.12',
-                 'E030c': 'crop=iw*0.42:ih*0.42:iw*0.54:ih*0.04', 'E033c': 'crop=iw*0.46:ih*0.46:iw*0.0:ih*0.36'},
+                 'E030c': 'crop=iw*0.42:ih*0.42:iw*0.54:ih*0.04', 'E033c': 'crop=iw*0.46:ih*0.46:iw*0.0:ih*0.36',
+                 'E033': 'crop=iw*0.45:ih*0.45:iw*0.47:ih*0.36'},
+    'como_imagem': ['E033c'],  # 06/12 revisor: o clipe desliza e tira a Helena do recorte — usa a imagem (parada + câmera)
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E006', 'E016', 'E026', 'E030', 'E039c')},
     'abertura': {'depois_do_bloco': achar('E005') - 1 if achar('E005') > 0 else 4, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
     'teaser_proximo': {'episodio': 'rp-ep03', 'prefixo': 'rp3-', 'cenas': [], 'pasta': '1h6JjZh3v-jhDz-Bf2Mu_2NeOLRisAnHI'},

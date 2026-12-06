@@ -259,7 +259,7 @@ def baixar_cenas(ep):
             arqs[f['nome']] = f
     plano = []
     for c in dict.fromkeys(c for b in ep['blocos'] for c in b['cenas']):
-        n = ep['prefixo'] + c; f = arqs.get(n + '.mp4') or arqs.get(n + '.jpg')
+        n = ep['prefixo'] + c; f = (arqs.get(n + '.jpg') if c in ep.get('como_imagem', []) else None) or arqs.get(n + '.mp4') or arqs.get(n + '.jpg')
         # 29/11/2026, dono: cenas recusadas que ele mandou "deixar como está" estão na lixeira do Drive — usa a versão antiga
         if not f and c in ep.get('cenas_lixeira', {}):
             f = {'nome': n + '.mp4', 'id': ep['cenas_lixeira'][c]}
@@ -319,7 +319,7 @@ def video(ep):
     def limite(k):
         src = D + 'clipes/' + plano[k]['arq']
         if src.endswith('.jpg') or not os.path.exists(src):
-            return TETO + 0.5
+            return TETO + 2.5  # imagem com câmera andando (aproximação + deslize) até ~11,5 s
         return 2 * dur_cache(src) + 4.0
     longas = [(plano[k]['codigo'], round(ts[k + 1] - ts[k], 1)) for k in range(N) if ts[k + 1] - ts[k] > limite(k)]
     if longas:

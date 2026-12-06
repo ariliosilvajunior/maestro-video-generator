@@ -131,10 +131,10 @@ P:Helena: [warm] Ele aprende, sim, Dona Benedita. Ele só precisa que alguém fa
 N: [warm] A Helena anotou o nome da avó no caderno. E na despedida, o Tomé acenou com a mão inteira, até ela virar a esquina. Naquela noite, a janelinha da casa da Benedita ficou acesa até tarde.
 S:grilos:2.0
 
-@ E025b
+@ E025f
 MUSICA
 N: [amused] Na casa do Davi, no jantar, as ervilhas estavam em fila. Da menor para a maior.
-@ E025f
+@ E025b
 P:Marta: [softly] Rogério… hoje eu vi a professora levando um menino pela mão. Aquele do portão.
 @ E025c
 P:Rogerio: [warm] O neto da Benedita? O povo diz que ele é esquisito.

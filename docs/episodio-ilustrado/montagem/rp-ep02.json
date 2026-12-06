@@ -589,14 +589,14 @@
   {
    "tipo": "N",
    "cenas": [
-    "E025b"
+    "E025f"
    ],
    "texto": "[amused] Na casa do Davi, no jantar, as ervilhas estavam em fila. Da menor para a maior."
   },
   {
    "tipo": "P:Marta",
    "cenas": [
-    "E025f"
+    "E025b"
    ],
    "texto": "[softly] Rogério… hoje eu vi a professora levando um menino pela mão. Aquele do portão."
   },
@@ -994,8 +994,12 @@
   "E009b": "crop=iw*0.42:ih*0.42:iw*0.12:ih*0.44",
   "E030b": "crop=iw*0.42:ih*0.42:iw*0.46:ih*0.12",
   "E030c": "crop=iw*0.42:ih*0.42:iw*0.54:ih*0.04",
-  "E033c": "crop=iw*0.46:ih*0.46:iw*0.0:ih*0.36"
+  "E033c": "crop=iw*0.46:ih*0.46:iw*0.0:ih*0.36",
+  "E033": "crop=iw*0.45:ih*0.45:iw*0.47:ih*0.36"
  },
+ "como_imagem": [
+  "E033c"
+ ],
  "motion": [
   {
    "arquivo": "titulo",
