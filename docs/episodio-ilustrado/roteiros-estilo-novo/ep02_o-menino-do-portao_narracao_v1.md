@@ -195,7 +195,7 @@ N: [softly] A Helena prendeu no mural o desenho do Tomé. Uma casinha. Uma árvo
 @ E039c E040 E040b
 MUSICA:M8
 S:noite_rua:2.0
-N: [mysterious] Mas naquela mesma noite, enquanto a casa do Davi dormia, o Rogério estava sozinho na pracinha. Debaixo do poste. Com uma carta na mão.
+N: [mysterious] Mas naquela mesma noite, enquanto a casa do Davi dormia, o Rogério estava sozinho na pracinha. Debaixo da árvore. Com uma carta na mão.
 N: [whispers] Ele leu uma vez. Leu de novo. E não entrou em casa.
 
 @ E040c
