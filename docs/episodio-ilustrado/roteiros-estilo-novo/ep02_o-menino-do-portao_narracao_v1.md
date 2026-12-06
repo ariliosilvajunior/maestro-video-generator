@@ -51,8 +51,9 @@ N: [amused] O Caio virou o copo de leite de uma vez só… e ficou com um bigode
 @ E006d E008
 N: [warm] E lá foram os três, rua abaixo, até o portão da escola. O Caio entrou correndo com a Alice e a Clara. E do outro lado da rua, atrás de uma árvore, alguém olhava.
 
-@ E009 E009b E009c
+@ E009
 N: [softly] O Davi viu. O Davi, que quase nunca olha para ninguém, viu o menino. E levantou o carrinho verde, bem alto, como quem diz oi.
+@ E009c
 N: [whispers] O menino espiou. E levantou a mão. Só um pouquinho.
 G:0.8
 
@@ -101,7 +102,7 @@ G:1.2
 @ E018b E019
 N: [softly] Ela não chamou de novo. Fez a volta, se ajoelhou e entrou devagar no campo de visão dele. Tocou o ombro. Ele se assustou… e depois sorriu.
 
-@ E019b E019c
+@ E019b
 N: [warm] A Helena mostrou o cartão do Davi. Ele apontou, animado, e bateu no próprio peito. Depois desenhou na terra uma senhora de coque. E apontou a rua de trás.
 N: [softly] A avó.
 
@@ -145,7 +146,7 @@ G:1.0
 S:relogio:1.6
 N: [hopeful] Na secretaria da escola de todo mundo, a matrícula do Tomé. A Dona Benedita assinou o nome devagar, letra por letra, a língua no canto da boca. E o Tomé, na ponta dos pés, olhava o relógio grande da parede como quem olha o mar.
 
-@ E027 E027b E027c E027d
+@ E027 E027c E027d
 N: [warm] No primeiro dia, o Tomé chegou no portão segurando a mão da avó. Com força. Até que o Davi chegou… e estendeu a mão. O Tomé olhou para a avó. Soltou a mão dela. E segurou a do Davi.
 N: [softly] A avó ficou sozinha no portão. Sorrindo. Com os olhos molhados.
 G:1.2
@@ -156,14 +157,14 @@ N: [warm] Na sala, a professora Regina apresentou o menino novo. A turma inteira
 @ E029 E029b E029c
 N: [thoughtful] A Regina aprendeu rápido: falar de frente, devagar, sem cobrir a boca. E deixou um cartão com uma figura na carteira dele. O Tomé copiou o desenho no caderno. Perfeito. Cada risquinho no lugar. A Regina ficou de boca aberta.
 
-@ E030 E030b E030c
+@ E030
 MUSICA
 N: [warm] Semanas depois, no contraturno, na sala de recursos da porta azul, a Helena e o Tomé começaram uma língua nova. Cartão do copo d'água… e o sinal de água. O Tomé riu, errou o sinal, e tentou de novo.
 
 @ E031 E031b
 N: [excited] Até que acertou. E a Helena aplaudiu do jeito dele: sacudindo as mãos no ar. Porque em Libras, aplauso é assim.
 
-@ E032 E033 E033b E033c
+@ E032 E033 E033b
 N: [warm] Um dia, o Davi apareceu na porta azul com a caixa de cartões dele debaixo do braço. Sentou do lado do Tomé. E os dois arrumaram os cartões em fileiras perfeitas, sem dizer uma palavra. O Davi mostrou o carrinho. O Tomé fez o sinal de carro.
 N: [softly] Da mesa de adulto, a Helena olhava os dois. O menino que conversava melhor com cartões… e o menino que conversava com as mãos. Tinham se achado.
 G:1.0
@@ -187,7 +188,7 @@ G:1.4
 MUSICA
 N: [warm] No fim da tarde, a Dona Benedita esperava no portão. O Tomé saiu rindo, de mãos dadas com o Davi. E fez para ela o sinal do nome. A avó respondeu do jeito que tinha aprendido escondida, na mesa da cozinha, com o caderno da Helena. Os dois voltaram para casa de mãos dadas.
 
-@ E039 E039b
+@ E039b
 N: [warm] Sabe, professor, professora… às vezes a criança que "não aprende" é a criança que ninguém ensinou do jeito dela. Antes de dizer que ela não responde, pergunta: será que ela está ouvindo? Será que alguém já falou a língua dela?
 N: [softly] A Helena prendeu no mural o desenho do Tomé. Uma casinha. Uma árvore. E agora, uma porta azul.
 

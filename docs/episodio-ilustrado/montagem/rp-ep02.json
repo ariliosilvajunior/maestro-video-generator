@@ -277,17 +277,13 @@
   {
    "tipo": "N",
    "cenas": [
-    "E009",
-    "E009b",
-    "E009c"
+    "E009"
    ],
    "texto": "[softly] O Davi viu. O Davi, que quase nunca olha para ninguém, viu o menino. E levantou o carrinho verde, bem alto, como quem diz oi."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E009",
-    "E009b",
     "E009c"
    ],
    "texto": "[whispers] O menino espiou. E levantou a mão. Só um pouquinho."
@@ -295,8 +291,6 @@
   {
    "tipo": "G:0.8",
    "cenas": [
-    "E009",
-    "E009b",
     "E009c"
    ]
   },
@@ -484,16 +478,14 @@
   {
    "tipo": "N",
    "cenas": [
-    "E019b",
-    "E019c"
+    "E019b"
    ],
    "texto": "[warm] A Helena mostrou o cartão do Davi. Ele apontou, animado, e bateu no próprio peito. Depois desenhou na terra uma senhora de coque. E apontou a rua de trás."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E019b",
-    "E019c"
+    "E019b"
    ],
    "texto": "[softly] A avó."
   },
@@ -656,7 +648,6 @@
    "tipo": "N",
    "cenas": [
     "E027",
-    "E027b",
     "E027c",
     "E027d"
    ],
@@ -666,7 +657,6 @@
    "tipo": "N",
    "cenas": [
     "E027",
-    "E027b",
     "E027c",
     "E027d"
    ],
@@ -676,7 +666,6 @@
    "tipo": "G:1.2",
    "cenas": [
     "E027",
-    "E027b",
     "E027c",
     "E027d"
    ]
@@ -702,9 +691,7 @@
   {
    "tipo": "N",
    "cenas": [
-    "E030",
-    "E030b",
-    "E030c"
+    "E030"
    ],
    "texto": "[warm] Semanas depois, no contraturno, na sala de recursos da porta azul, a Helena e o Tomé começaram uma língua nova. Cartão do copo d'água… e o sinal de água. O Tomé riu, errou o sinal, e tentou de novo."
   },
@@ -721,8 +708,7 @@
    "cenas": [
     "E032",
     "E033",
-    "E033b",
-    "E033c"
+    "E033b"
    ],
    "texto": "[warm] Um dia, o Davi apareceu na porta azul com a caixa de cartões dele debaixo do braço. Sentou do lado do Tomé. E os dois arrumaram os cartões em fileiras perfeitas, sem dizer uma palavra. O Davi mostrou o carrinho. O Tomé fez o sinal de carro."
   },
@@ -731,8 +717,7 @@
    "cenas": [
     "E032",
     "E033",
-    "E033b",
-    "E033c"
+    "E033b"
    ],
    "texto": "[softly] Da mesa de adulto, a Helena olhava os dois. O menino que conversava melhor com cartões… e o menino que conversava com as mãos. Tinham se achado."
   },
@@ -741,8 +726,7 @@
    "cenas": [
     "E032",
     "E033",
-    "E033b",
-    "E033c"
+    "E033b"
    ]
   },
   {
@@ -804,7 +788,6 @@
   {
    "tipo": "N",
    "cenas": [
-    "E039",
     "E039b"
    ],
    "texto": "[warm] Sabe, professor, professora… às vezes a criança que \"não aprende\" é a criança que ninguém ensinou do jeito dela. Antes de dizer que ela não responde, pergunta: será que ela está ouvindo? Será que alguém já falou a língua dela?"
@@ -812,7 +795,6 @@
   {
    "tipo": "N",
    "cenas": [
-    "E039",
     "E039b"
    ],
    "texto": "[softly] A Helena prendeu no mural o desenho do Tomé. Uma casinha. Uma árvore. E agora, uma porta azul."
@@ -1103,7 +1085,7 @@
   "Episódio 2 — O menino do portão",
   "",
   "Criado e narrado por",
-  "ARILIO",
+  "PROF. ARILIO",
   "",
   "Uma produção",
   "RECURSOS COGNITIVOS",

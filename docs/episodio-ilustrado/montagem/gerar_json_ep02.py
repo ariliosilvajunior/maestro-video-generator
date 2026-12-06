@@ -44,7 +44,7 @@ ep = {
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E006', 'E016', 'E026', 'E030', 'E039c')},
     'abertura': {'depois_do_bloco': achar('E005') - 1 if achar('E005') > 0 else 4, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
     'teaser_proximo': {'episodio': 'rp-ep03', 'prefixo': 'rp3-', 'cenas': [], 'pasta': '1h6JjZh3v-jhDz-Bf2Mu_2NeOLRisAnHI'},
-    'creditos': ['A RUA DE PEDRA', 'Episódio 2 — O menino do portão', '', 'Criado e narrado por', 'ARILIO', '', 'Uma produção', 'RECURSOS COGNITIVOS', '',
+    'creditos': ['A RUA DE PEDRA', 'Episódio 2 — O menino do portão', '', 'Criado e narrado por', 'PROF. ARILIO', '', 'Uma produção', 'RECURSOS COGNITIVOS', '',
                  'Personagens', 'Tomé', 'Dona Benedita', 'Prof.ª Helena', 'Prof.ª Regina', 'Davi', 'Marta', 'Rogério', 'Caio',
                  'Léo, Kenji, Téo, Alice, Clara e Ícaro', '', 'Música original', 'Trilhas da Rua de Pedra', '', 'Imagens e animação',
                  'Bonecos de feltro em stop-motion digital', '', 'Montagem', 'Recursos Cognitivos', '', 'Até o próximo episódio.'],

@@ -290,27 +290,35 @@ def video(ep):
     # antes cada cena aparecia UMA vez e ficava na tela até a próxima frase que a citasse — vídeo de 4 s virava foto
     # congelada por 10–30 s. Agora: as frases seguidas com as mesmas cenas formam um trecho; o trecho é dividido em
     # pedaços de no máximo TETO s, e as cenas do trecho vão se alternando (cada volta com outro movimento de câmera).
-    TETO = 6.0
+    TETO = 9.0  # 06/12: clipe de 4 s desacelerado 2x + câmera lenta = até 9 s sem parecer parado
     grupos = []
     for b, eb in zip(B, ep['blocos']):
         if grupos and grupos[-1]['cenas'] == eb['cenas']:
             continue
         grupos.append({'cenas': list(eb['cenas']), 'ini': b['ini']})
     itens = []
+    # 06/12/2026 (revisor reprovou: "a Helena pula de lado a cada corte", "o tempo volta"): as cenas de um trecho andam SÓ
+    # PARA A FRENTE, cada uma uma vez — nunca A-B-A-B. Trecho mais longo que as cenas: cada cena fica mais tempo (o vídeo
+    # desacelera até 2x + câmera lenta por cima); se mesmo assim passar do limite, a montagem PARA e diz qual trecho
+    # precisa de mais uma cena (nunca congela nem volta no tempo).
     for i, g in enumerate(grupos):
         fim = grupos[i + 1]['ini'] if i + 1 < len(grupos) else FIM
-        span = max(fim - g['ini'], 0.5); n = max(len(g['cenas']), int(-(-span // TETO)))
-        for j in range(n):
-            itens.append((g['cenas'][j % len(g['cenas'])], g['ini'] + span * j / n))
-    plano = [{'codigo': c, 'arq': arq[c]} for c, _ in itens]; N = len(plano)
-    ts = [t for _, t in itens]; ts[0] = 0.0
+        span = max(fim - g['ini'], 0.5); cs = g['cenas']
+        # trecho longo para poucas cenas: cada cena ganha um 2º plano MAIS FECHADO do mesmo material (plano aberto → plano
+        # fechado, como no cinema) — mesma hora, mesmas pessoas, nada volta no tempo
+        reps = max(1, int(-(-span // (TETO * len(cs)))))
+        seq = [(c, r) for c in cs for r in range(reps)]
+        for j, (c, r) in enumerate(seq):
+            itens.append((c, r, g['ini'] + span * j / len(seq)))
+    plano = [{'codigo': c, 'arq': arq[c], 'var': r} for c, r, _ in itens]; N = len(plano)
+    ts = [t for _, _, t in itens]; ts[0] = 0.0
     for k in range(1, N):
         ts[k] = max(ts[k], ts[k - 1] + 1.2)
     ts.append(FIM)
     # trava: nenhuma cena fica mais de TETO+2 s na tela (vídeo congelado = erro, não sai)
-    longas = [(plano[k]['codigo'], round(ts[k + 1] - ts[k], 1)) for k in range(N) if ts[k + 1] - ts[k] > TETO + 2]
+    longas = [(plano[k]['codigo'], round(ts[k + 1] - ts[k], 1)) for k in range(N) if ts[k + 1] - ts[k] > TETO + 1]
     if longas:
-        raise SystemExit(f'cena tempo demais na tela (vira foto parada): {longas}')
+        raise SystemExit(f'cena tempo demais na tela (vira foto parada) — falta mais uma cena nesses trechos: {longas}')
     json.dump({'cenas': ts, 'itens': [p['codigo'] for p in plano]}, open(D + 'tempos.json', 'w'))
     vistos = set()
     blocos = []
@@ -320,8 +328,9 @@ def video(ep):
             d = ts[k + 1] - ts[k] + (XF if k < N - 1 else 0); src = D + 'clipes/' + plano[k]['arq']; s = D + f'seg/s{k:03d}.mp4'
             if os.path.exists(s):
                 return
+            fechado = ['', f'crop=iw*0.68:ih*0.68:iw*0.16:ih*0.10,scale={W}:{H}:flags=lanczos,', f'crop=iw*0.6:ih*0.6:iw*0.30:ih*0.14,scale={W}:{H}:flags=lanczos,'][min(plano[k].get('var', 0), 2)]
             if src.endswith('.jpg'):
-                run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{d:.3f}', '-i', src, '-vf', _kb(d, k, 0.20) + ',format=yuv420p', '-an', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', s])
+                run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{d:.3f}', '-i', src, '-vf', fechado + _kb(d, k, 0.20) + ',format=yuv420p', '-an', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', s])
             else:
                 # 24/11/2026, dono (vídeos do Omni com 4 s): nada de tocar de trás para frente (gente "andando de costas").
                 # Desacelera até 1,5x (no stop-motion não aparece) e, se ainda faltar, congela o último quadro com o zoom lento.
@@ -329,9 +338,9 @@ def video(ep):
                     dc = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]).decode().strip())
                 except Exception:
                     dc = 4.0
-                lento = min(1.5, max(1.0, d / max(dc, 0.5)))
+                lento = min(2.0, max(1.0, d / max(dc, 0.5)))
                 resto = max(0.0, d - dc * lento) + 0.5
-                fc = (f"[0:v]fps={FPS},scale={W}:{H}:flags=lanczos,setpts={lento:.4f}*(PTS-STARTPTS),fps={FPS},"
+                fc = (f"[0:v]fps={FPS},scale={W}:{H}:flags=lanczos,{fechado}setpts={lento:.4f}*(PTS-STARTPTS),fps={FPS},"
                       f"tpad=stop_mode=clone:stop_duration={resto:.3f},trim=0:{d:.3f},setpts=PTS-STARTPTS,{_kb(d, k, 0.14)},format=yuv420p[v]")
                 run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex', fc, '-map', '[v]', '-an', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', s])
         if not os.path.exists(out):
