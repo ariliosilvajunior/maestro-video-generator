@@ -1,8 +1,6 @@
 # Série "A Rua de Pedra" — Episódio 04 — "A menina da mala" — narração v1
 
-> ⏳ **RASCUNHO do Claude, 07/12/2026 — AINDA SEM aprovação do dono.** As cenas foram adiantadas a pedido do dono
-> ("tenho créditos para gastar e sem vídeos para gerar") para o Flow não ficar parado. A narração pode mudar antes da
-> montagem; as cenas foram escritas para caber em pequenas mudanças de texto.
+> ✅ **APROVADA pelo dono em 07/12/2026** (no chat: "está aprovado, pode seguir"). Não mudar o texto sem nova aprovação.
 >
 > Ideia tirada do livro "O Que Me Faz Pular" (pasta `noticias` do Drive). Só a ideia, nunca o texto, e o livro
 > não é citado. As três ideias usadas:
