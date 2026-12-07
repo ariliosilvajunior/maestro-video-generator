@@ -47,7 +47,7 @@ NOVOS_OB = {
     "OB09": ("prancha de letras da Rosa", r"alphabet board|alphabet board",
              "a flat rectangle of brown corrugated cardboard, the size of a school notebook opened flat, with the alphabet A to Z hand-drawn "
              "in thick black marker, each capital inside its own small square in a neat grid of 5 rows, slightly bent corners"),
-    "OB10": ("envelope da Secretaria", r"\benvelope\b",
+    "OB10": ("envelope da Secretaria", r"(?:long white|official|sealed long) (?:\w+ )?envelope",
              "a long white official envelope with a small blue printed stamp mark in the corner (no readable words), sealed, slightly creased"),
 }
 
@@ -120,9 +120,6 @@ cena("E023", "As janelas das vizinhas com a cortina mexida (sem gente)", "CE39",
      "The neighbouring houses down the street: two windows with lace curtains pulled a little to the side, as if someone just looked out.", "")
 
 # 3 — noite no quarto do Léo
-cena("E023b", "Rosa sozinha no degrau da casa, abraçando os joelhos", "CE39", "media", "tarde", [R], False,
-     "Rosa sits alone on the stone step in front of the navy-blue door of the house, hugging her knees, her chin on her knees, looking down the empty street.",
-     "Rosa rocks very gently forward and back.")
 cena("E024", "Quarto do Léo de noite: Léo dorme, Rosa no colchão acordada", "CE39-Q", "geral", "noite", [L, R], False,
      "Night in Léo's small bedroom: Léo asleep in his wooden bed under the patchwork blanket; Rosa lies awake on a thin mattress on the floor, eyes open, looking at the cracked ceiling.",
      "Léo breathes slowly asleep; Rosa stays still, eyes open.")
