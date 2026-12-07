@@ -344,3 +344,23 @@ diferentes, roupa muda, aluno vira a cabeça para trás." Regras:
 - **Figurino da sala no Ep02:** Davi suéter mostarda, Tomé suéter listrado azul e branco, Regina cardigã verde-musgo.
 - **Vídeo de sala:** os outros alunos ficam parados olhando o quadro; ninguém vira a cabeça para trás.
 - Turma nova (Ep03, turma do Léo) = ficha de turma + sala-mestre próprias ANTES da primeira cena.
+
+## R61 — Cada cena num ângulo do lugar; nunca todas no mesmo cenário (dono, 07/12/2026)
+- Dono: "no campo de futebol tem interação com vários personagens simulando que cada um estava em um lugar diferente da quadra,
+  porém vc add todas as cenas exatamente no mesmo cenário, isso nunca era para acontecer… pegar ângulos diferentes sempre que
+  der, mesmo que para isso tenha que criar outros ângulos de cenários".
+- Antes de mandar as cenas de um episódio: conte as cenas por lugar. Lugar com mais de 3 cenas tem que usar 2 ou mais ângulos
+  do Kit (ex.: pátio CE02-QS / QT / QU; sala de recursos CE08 / G / H / I / J; estação CE40 / A / B). Cenas seguidas no mesmo
+  lugar trocam de ângulo; personagem que "está do outro lado" ganha o ângulo de onde ele está (contraplano).
+- Falta ângulo → cria no Kit ("A NEW photograph of the SAME place… from a DIFFERENT camera position", ANEXAR o lugar-base,
+  "A REAL place, never a model or maquette…") ANTES das cenas; as cenas esperam a ficha ser aprovada.
+- Plano aberto (ABRIR · EDITAR) só em ângulo que mostra o lugar inteiro; close (CRIAR) pode usar qualquer ângulo.
+- Ângulo que mostra o lugar de outro lado precisa do mapa do lugar dito sem "esquerda/direita" (ex.: pátio CE02-QT/QU).
+
+## R62 — Toda cena vira vídeo e todo vídeo entra na montagem (dono, 07/12/2026)
+- Dono: "vc manda eu gerar vários vídeos e não usa todos… muita imagem parada… se tem vídeo usa o vídeo, simples assim".
+- Cena SEM gente também ganha vídeo (fumaça, cortina, luz andando, poeira na luz, folhas) — nada de "NÃO GERAR vídeo: imagem
+  parada com zoom". Proibido vento/brisa (regra antiga): o movimento vem da luz, da fumaça, da cortina já aberta.
+- `montar_episodio.py` PARA se algum vídeo de cena do Drive ficar fora da montagem (fora a abertura E9xx). Só fica de fora o
+  que estiver em `ep['descartados']` com o motivo, e o motivo é dito ao dono na entrega. Cena com vídeo usada como imagem
+  (`como_imagem`) também é avisada.

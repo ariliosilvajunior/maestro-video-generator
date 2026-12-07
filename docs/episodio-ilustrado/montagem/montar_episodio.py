@@ -14,7 +14,7 @@ Episódio = um JSON nesta pasta (ver rp-ep01.json): blocos (N = narrador, P:<per
 em destaque, G:<seg> = respiro), cada bloco com as cenas que aparecem nele; motion/luz/música ancorados em (bloco, posição).
 Chaves: ElevenLabs em ELEVENLABS_API_KEY; Painel em CONTENT_FACTORY_API_TOKEN (nunca imprimir).
 """
-import base64, json, math, os, random, subprocess, sys, urllib.request, uuid
+import base64, json, math, os, random, re, subprocess, sys, urllib.request, uuid
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PAINEL = 'https://painel.recursoscognitivos.com.br'
@@ -257,6 +257,18 @@ def baixar_cenas(ep):
     for p in pastas:
         for f in painel('GET', f'/producao-videos/drive/pasta/{p}'):
             arqs[f['nome']] = f
+    # 07/12/2026, dono: "vc manda eu gerar vários vídeos e não usa todos… muita imagem parada; se tem vídeo usa o vídeo".
+    # Trava: todo vídeo de cena que está no Drive entra na montagem (a abertura E9xx é à parte). Só fica de fora o que estiver
+    # em ep['descartados'] com o motivo — e esse motivo é dito ao dono na entrega.
+    usadas = set(c for b in ep['blocos'] for c in b['cenas'])
+    sobrando = sorted(n[len(ep['prefixo']):-4] for n in arqs if n.startswith(ep['prefixo']) and n.endswith('.mp4')
+                      and n[len(ep['prefixo']):-4] not in usadas and n[len(ep['prefixo']):-4] not in ep.get('descartados', {})
+                      and not re.match(r'E9\d\d', n[len(ep['prefixo']):-4]))
+    if sobrando:
+        raise SystemExit(f'vídeo gerado fora da montagem (põe na narração ou em descartados com o motivo): {sobrando}')
+    paradas = [c for c in usadas if c in ep.get('como_imagem', []) and (ep['prefixo'] + c + '.mp4') in arqs]
+    if paradas:
+        print('AVISO — cena com vídeo usada como imagem parada (dizer ao dono por quê):', paradas)
     plano = []
     for c in dict.fromkeys(c for b in ep['blocos'] for c in b['cenas']):
         n = ep['prefixo'] + c; f = (arqs.get(n + '.jpg') if c in ep.get('como_imagem', []) else None) or arqs.get(n + '.mp4') or arqs.get(n + '.jpg')
