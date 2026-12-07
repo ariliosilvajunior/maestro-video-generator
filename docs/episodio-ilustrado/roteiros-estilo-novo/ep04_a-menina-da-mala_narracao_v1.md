@@ -20,6 +20,12 @@
 > **A menina do trem = ROSA** (ficha PE22, já aprovada no Kit). Sobrinha da Dona Sônia: a mãe dela foi trabalhar na cidade.
 > **Objeto novo com ficha:** OB09 — a prancha de letras (papelão com o alfabeto).
 >
+> **Ingredientes (regra do dono, 07/12/2026 — todo episódio):** humor, suspense, tristeza, sentimento e chamada para ação.
+> - suspense: a menina que não responde; o "não entende nada"; o envelope fechado;
+> - tristeza: as vizinhas cochichando; "Mamãe vem?";
+> - sentimento: "Eu entendo tudo"; a Sônia no chão da sala de recursos;
+> - chamada para ação: pergunta para comentar no ponto mais tenso (depois das vizinhas) + "manda para um professor" no fim.
+>
 > **Humor (pelo menos 3):**
 > - o Léo fala pelos dois;
 > - o Faísca rouba a fita da trança;
@@ -78,6 +84,10 @@ N: [tense] De tardinha, a Maria-Fumaça apitou lá na estação. E a Rosa pulou.
 
 @ E023
 N: [sad] Da janela, as vizinhas olharam. E cochicharam.
+G:1.0
+
+@ E023b
+N: [warmly] E agora eu quero saber de você. Me conta aqui nos comentários: [curious] você já conheceu uma criança que todo mundo dizia que "não entendia nada"? O que ela estava tentando dizer? Escreve aí embaixo. Eu leio todos.
 G:1.0
 
 @ E024 E025
@@ -253,4 +263,5 @@ G:1.0
 N: [mysterious] E na segunda-feira, chegou um envelope para a Helena. Da Secretaria de Educação. Ela leu o nome no envelope… e ficou muito tempo sem abrir.
 
 @ E095
+N: [warm] Se essa história te tocou, manda para um professor, uma professora, uma família que precisa ouvir isso hoje.
 N: [mysterious] O que dizia aquele envelope… isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá.

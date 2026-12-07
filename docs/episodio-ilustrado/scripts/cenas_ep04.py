@@ -120,6 +120,9 @@ cena("E023", "As janelas das vizinhas com a cortina mexida (sem gente)", "CE39",
      "The neighbouring houses down the street: two windows with lace curtains pulled a little to the side, as if someone just looked out.", "")
 
 # 3 — noite no quarto do Léo
+cena("E023b", "Rosa sozinha no degrau da casa, abraçando os joelhos", "CE39", "media", "tarde", [R], False,
+     "Rosa sits alone on the stone step in front of the navy-blue door of the house, hugging her knees, her chin on her knees, looking down the empty street.",
+     "Rosa rocks very gently forward and back.")
 cena("E024", "Quarto do Léo de noite: Léo dorme, Rosa no colchão acordada", "CE39-Q", "geral", "noite", [L, R], False,
      "Night in Léo's small bedroom: Léo asleep in his wooden bed under the patchwork blanket; Rosa lies awake on a thin mattress on the floor, eyes open, looking at the cracked ceiling.",
      "Léo breathes slowly asleep; Rosa stays still, eyes open.")
