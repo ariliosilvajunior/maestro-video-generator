@@ -87,7 +87,7 @@ N: [sad] Da janela, as vizinhas olharam. E cochicharam.
 G:1.0
 
 @ E023b
-N: [warmly] E agora eu quero saber de você. Me conta aqui nos comentários: [curious] você já conheceu uma criança que todo mundo dizia que "não entendia nada"? O que ela estava tentando dizer? Escreve aí embaixo. Eu leio todos.
+N: [warmly] E agora eu quero saber de você. Me conta aqui nos comentários: [curious] você já conheceu uma criança que todo mundo dizia que "não entendia nada"? O que ela estava tentando dizer? Quem sabe a sua resposta ajuda outra família que está passando por isso agora.
 G:1.0
 
 @ E024 E025
