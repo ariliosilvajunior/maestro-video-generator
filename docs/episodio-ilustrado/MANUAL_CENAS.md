@@ -364,3 +364,11 @@ diferentes, roupa muda, aluno vira a cabeça para trás." Regras:
 - `montar_episodio.py` PARA se algum vídeo de cena do Drive ficar fora da montagem (fora a abertura E9xx). Só fica de fora o
   que estiver em `ep['descartados']` com o motivo, e o motivo é dito ao dono na entrega. Cena com vídeo usada como imagem
   (`como_imagem`) também é avisada.
+
+## R63 — Vídeo de plano aberto nunca vira close (dono, 08/12/2026)
+- Dono: "já é o 4º vídeo que perco por causa da porra do nariz". Causa vista quadro a quadro (rp3-E105/E110/E112): a imagem
+  de início era plano ABERTO e a animação mandava "push-in… ending in a close-up of her face" — o Flow inventa o rosto de
+  perto com nariz de gente e a pessoa cresce.
+- Regra: só faz close no vídeo quem já começa em close. Plano aberto/médio = câmera chega no máximo 15% mais perto. O Painel
+  troca a CAMERA sozinho na entrega ao robô (painel/aparencia_rp.py) e descreve o nariz da ficha também no vídeo.
+- Close de rosto = cena própria com imagem em close (CRIAR), nunca zoom de um plano aberto.
