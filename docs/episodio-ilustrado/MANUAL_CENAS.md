@@ -376,7 +376,7 @@ diferentes, roupa muda, aluno vira a cabeça para trás." Regras:
 ## R64 — Todo objeto novo de cena nasce no Kit (dono, 13/12/2026)
 "Se for criar algum objeto para adicionar numa cena, tem que fazer o modelo no Kit — isso é regra." Exemplo: o abajur da sala
 de recursos saiu de dois jeitos. Antes de qualquer cena com um objeto novo, cria a ficha OBxx (objetos_rp.py + item no Kit) e
-anexa em toda cena que o usa. Fichas atuais da sala de recursos: OB11 mesa NOVA de atendimento (mesa em meia-lua, lugar fixo na
+anexa em toda cena que o usa. Fichas atuais da sala de recursos: OB11 mesa NOVA de atendimento (retangular de madeira, painel na frente tapando as pernas da professora, 1 cadeira do lado dela e 2 do outro; lugar fixo na
 frente à esquerda — a "compra da mesa nova" entra na história do Ep05), OB12 abajur único (o da rp4-E053), OB10 envelope com
 tamanho medido pela mão (do tamanho do rosto de quem segura, nunca maior). Sala com a mesa nova: CE08-M, CE08-MA, CE08-MB, CE08-MC.
 Do Ep05 em diante a sala de recursos usa só CE08-M*.
