@@ -372,3 +372,19 @@ diferentes, roupa muda, aluno vira a cabeça para trás." Regras:
 - Regra: só faz close no vídeo quem já começa em close. Plano aberto/médio = câmera chega no máximo 15% mais perto. O Painel
   troca a CAMERA sozinho na entrega ao robô (painel/aparencia_rp.py) e descreve o nariz da ficha também no vídeo.
 - Close de rosto = cena própria com imagem em close (CRIAR), nunca zoom de um plano aberto.
+
+## R64 — Todo objeto novo de cena nasce no Kit (dono, 13/12/2026)
+"Se for criar algum objeto para adicionar numa cena, tem que fazer o modelo no Kit — isso é regra." Exemplo: o abajur da sala
+de recursos saiu de dois jeitos. Antes de qualquer cena com um objeto novo, cria a ficha OBxx (objetos_rp.py + item no Kit) e
+anexa em toda cena que o usa. Fichas atuais da sala de recursos: OB11 mesa NOVA de atendimento (mesa em meia-lua, lugar fixo na
+frente à esquerda — a "compra da mesa nova" entra na história do Ep05), OB12 abajur único (o da rp4-E053), OB10 envelope com
+tamanho medido pela mão (do tamanho do rosto de quem segura, nunca maior). Sala com a mesa nova: CE08-M, CE08-MA, CE08-MB, CE08-MC.
+Do Ep05 em diante a sala de recursos usa só CE08-M*.
+
+## R65 — A porta da folha de altura é só régua (dono, 13/12/2026)
+As folhas PExxS tinham porta com vidro e o Flow copiava para a sala de recursos (portas com e sem vidro). As 21 folhas foram
+refeitas com porta inteira de madeira, e o Painel avisa na entrega que a porta da folha nunca entra na cena.
+
+## R66 — Vídeo: o rosto não vira de perfil e o nariz não é descrito (dono, 13/12/2026 — "nariz enorme")
+De perfil o Flow estica o nariz (Pinóquio) — rp4-E006/E063/E080/E083. No texto de vídeo: nada de "nariz comprido/cenoura";
+a cabeça só acena ou inclina um pouco, nunca vira de lado; ação de "olhar para cima/para o lado" vira olhar com os olhos.
