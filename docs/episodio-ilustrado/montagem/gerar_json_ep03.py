@@ -152,7 +152,8 @@ ep = {
     'frases': {'frase_tedio': ['Esse menino está é morrendo de tédio.', [250, 240, 220], 2.6],
                'frase_primeira': ['A primeira página inteira.', [86, 202, 201], 2.4],
                'frase_bom': ['"Em que esse menino é bom?"', [140, 180, 255], 2.8]},
-    'recortes': {}, 'como_imagem': ['E048'],  # E048 sem vídeo (escolha do dono): imagem parada + câmera
+    'recortes': {'E067': 'crop=iw*0.62:ih*0.62:iw*0.36:ih*0.30', 'E080': 'crop=iw*0.56:ih*0.56:iw*0.43:ih*0.22'},  # revisor 14/12: quem sumiu na emenda fica fora do quadro
+    'como_imagem': ['E048'],  # E048 sem vídeo (escolha do dono): imagem parada + câmera
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E008', 'E016', 'E030', 'E039', 'E051', 'E060', 'E076', 'E083', 'E089', 'E097', 'E107', 'E109')},
     'abertura': {'depois_do_bloco': achar('E007') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
     'teaser_proximo': {'episodio': 'rp-ep04', 'prefixo': 'rp4-', 'cenas': ['E002', 'E004', 'E011', 'E013'], 'pasta': '1JMAp2j92TckvnitrUoBhe9fklW3eqmQV'},

@@ -53,7 +53,10 @@ def creditos(out, segundos=26):
     fundo = Image.open(D + 'ultimo.png').convert('RGB').resize((M.W, M.H)).filter(ImageFilter.GaussianBlur(10))
     fundo = Image.blend(fundo, Image.new('RGB', fundo.size, (20, 16, 12)), 0.55)
     fb, fr = ImageFont.truetype(M.FB, 46), ImageFont.truetype(M.FR, 30)
-    linhas = EP['creditos']; alto = 64; total = len(linhas) * alto + M.H
+    linhas = list(EP['creditos'])
+    while linhas and not linhas[-1]:
+        linhas.pop()  # 14/12 (revisor): linha vazia no fim deixava 1,6 s de fundo sem texto
+    alto = 64; total = len(linhas) * alto + M.H - 140  # a última linha sai pelo alto bem no fim, sem tela vazia
     pasta = D + 'cred/'; os.makedirs(pasta, exist_ok=True); n = int(segundos * M.FPS)
     for i in range(n):
         im = fundo.copy(); d = ImageDraw.Draw(im); y0 = M.H - (total) * i / n
