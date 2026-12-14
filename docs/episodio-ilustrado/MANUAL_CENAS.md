@@ -406,5 +406,9 @@ Antes de escrever as cenas de um episódio:
 2. Confira na planta do lugar (`plantas/lugares.py`) e nas fichas do Kit (OBxx) se ela existe.
 3. Não existe → **diga ao dono: "precisa fazer a peça X e pôr no cenário Y"**, crie a ficha OBxx no Kit, ponha a peça
    na planta do lugar (gere e suba o PLxx de novo) e anexe a ficha nas cenas. A cena só gera depois da peça pronta.
+4. **A peça nova entra pela HISTÓRIA** (dono, 14/12: "estamos criando uma série… se vai usar um móvel com gaveta que não
+   tem, faz uma cena comprando o móvel, simples assim"): no mesmo episódio, ANTES da cena que usa a peça, uma cena
+   mostra ela chegando — alguém compra, ganha, conserta, constrói ou a escola recebe — com uma linha de narração.
+   O mundo da série cresce assim, episódio a episódio; nada aparece do nada.
 O conferidor do Painel barra a cena com a regra "falta fazer a peça" (painel/inventario_lugares.py) — ao criar a peça,
 acrescente-a ao inventário daquela planta lá também.

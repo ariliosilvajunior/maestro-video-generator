@@ -29,7 +29,7 @@ Tudo o que você escrever vai para lá (rota `POST /producao-videos/automacao`, 
 4. Antes de afirmar como uma imagem está, **abrir a imagem** (Drive) — nunca supor.
 
 ## Regras que nunca mudam
-- **Peças da cena (14/12/2026):** antes de escrever, confira se cada peça que a ação usa existe no lugar (planta) ou no Kit; se não existe, diga ao dono "precisa fazer a peça X e pôr no cenário" e faça a ficha antes — ver `MANUAL_CENAS.md` › "Peças da cena".
+- **Peças da cena (14/12/2026):** antes de escrever, confira se cada peça que a ação usa existe no lugar (planta) ou no Kit; se não existe, diga ao dono "precisa fazer a peça X e pôr no cenário" faça a ficha antes E ponha no episódio uma cena da peça chegando (comprando, ganhando, construindo) antes de ela ser usada — ver `MANUAL_CENAS.md` › "Peças da cena".
 - **Planta a lápis (14/12/2026):** cena num lugar de "A Rua de Pedra" anexa por ÚLTIMO a planta `PLxx` do lugar e fecha o texto com a frase da planta — ver `MANUAL_CENAS.md` › "Planta a lápis de cada lugar".
 **Nomes**
 - Só o **código real** da imagem nos ANEXAR/ABRIR (`PE01`, `PE08`, `CE05`, `ES01`, `OB09`, `n3-E04` — códigos da R55).
