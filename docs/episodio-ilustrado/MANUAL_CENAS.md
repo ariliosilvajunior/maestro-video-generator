@@ -398,3 +398,13 @@ PL08 é a sala de recursos NOVA — CE08-M; a sala antiga CE08-H não usa).
   labels or the plan itself in the picture."
 - A planta MANDA: se a cena pede um móvel/porta num lugar diferente da planta, a cena está errada.
 - Mudou algo de lugar de verdade (reforma)? Muda primeiro em `plantas/lugares.py`, gera de novo e sobe o PNG.
+
+## Peças da cena — conferir ANTES de escrever (dono, 14/12/2026)
+rp3-E043: a professora tirou a bola de uma GAVETA numa sala que não tinha móvel com gaveta — "erro gravíssimo de cena".
+Antes de escrever as cenas de um episódio:
+1. Liste cada peça que a ação de cada cena usa (móvel, objeto que alguém pega, abre, senta, guarda).
+2. Confira na planta do lugar (`plantas/lugares.py`) e nas fichas do Kit (OBxx) se ela existe.
+3. Não existe → **diga ao dono: "precisa fazer a peça X e pôr no cenário Y"**, crie a ficha OBxx no Kit, ponha a peça
+   na planta do lugar (gere e suba o PLxx de novo) e anexe a ficha nas cenas. A cena só gera depois da peça pronta.
+O conferidor do Painel barra a cena com a regra "falta fazer a peça" (painel/inventario_lugares.py) — ao criar a peça,
+acrescente-a ao inventário daquela planta lá também.
