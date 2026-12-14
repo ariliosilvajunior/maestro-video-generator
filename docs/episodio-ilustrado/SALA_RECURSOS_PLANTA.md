@@ -48,3 +48,12 @@ não tem quadro de giz — o quadro é da sala da Regina), segundo abajur.
 | **CE08-MA** | Da porta (fundo, à esquerda), olhando para a frente da sala | Contraplano: a mesa de atendimento fica à DIREITA do quadro (parede esquerda), as janelas à ESQUERDA do quadro |
 | **CE08-MB** | No meio da sala, olhando a parede esquerda | A mesa pelo lado das visitas (vista 1 da OB11): as duas cadeiras de costas, a cadeira da professora atrás da mesa, encostada na parede com o quadro; nenhuma gaveta à vista |
 | **CE08-MC** | No meio da sala, olhando a parede direita | A mesinha redonda no tapete, as duas janelas atrás |
+
+## REGRA FIXA — uma câmera só (dono, 14/12/2026)
+Gerar a sala de outros ângulos (de costas, de cima, cantos) fez cada imagem virar uma sala diferente:
+tamanho, porta e janelas mudando. Por isso:
+- A sala de recursos tem **UMA imagem-mestre: CE08-M** (porta azul no fundo à esquerda, janelas na parede da direita).
+- **Toda cena na sala usa essa mesma posição de câmera.** A cena é feita EDITANDO a CE08-M (pôr pessoas, objetos),
+  nunca pedindo "a mesma sala vista de outro lugar".
+- Detalhe/close: só de rosto, mão ou objeto em cima da mesa — enquadramento fechado que não mostra parede, porta ou janela.
+- CE08-P, CE08-MA, CE08-MB, CE08-MC estão canceladas. A reforma (piso, pintura, estante) também é uma EDIÇÃO da CE08-M.
