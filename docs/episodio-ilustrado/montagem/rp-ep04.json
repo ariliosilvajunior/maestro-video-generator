@@ -193,7 +193,8 @@
    "tipo": "N",
    "cenas": [
     "E009",
-    "E010"
+    "E010",
+    "E011"
    ],
    "texto": "[softly] A Dona Sônia abaixou a voz, como quem conta um segredo triste."
   },
@@ -201,13 +202,16 @@
    "tipo": "N",
    "cenas": [
     "E009",
-    "E010"
+    "E010",
+    "E011"
    ],
    "texto": "[sad] — Ela não fala, Helena. Nunca falou. Lá na cidade disseram que ela não entende nada."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E009",
+    "E010",
     "E011"
    ],
    "texto": "[thoughtful] A Rosa continuou olhando os trilhos. Mas a Helena reparou numa coisa: quando a tia disse \"não entende nada\"… as mãos da menina apertaram a alça da mala."
@@ -215,6 +219,8 @@
   {
    "tipo": "G:1.0",
    "cenas": [
+    "E009",
+    "E010",
     "E011"
    ]
   },
@@ -238,13 +244,16 @@
    "tipo": "N",
    "cenas": [
     "E016",
-    "E017"
+    "E017",
+    "E018"
    ],
    "texto": "[amused] O Faísca, que não sabia ficar quieto igual ao dono, puxou a fita branca da trança dela e saiu correndo pela casa."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E016",
+    "E017",
     "E018"
    ],
    "texto": "[softly] Todo mundo esperou a Rosa chorar. Ela não chorou. Ela foi até a mesa da costura… e arrumou os carretéis de linha. Por cor. Do mais claro ao mais escuro."
@@ -283,19 +292,22 @@
   {
    "tipo": "N",
    "cenas": [
-    "E023"
+    "E023",
+    "E023b"
    ],
    "texto": "[sad] Da janela, as vizinhas olharam. E cochicharam."
   },
   {
    "tipo": "G:1.0",
    "cenas": [
-    "E023"
+    "E023",
+    "E023b"
    ]
   },
   {
    "tipo": "N",
    "cenas": [
+    "E023",
     "E023b"
    ],
    "texto": "[warmly] E agora eu quero saber de você. Me conta aqui nos comentários: [curious] você já conheceu uma criança que todo mundo dizia que \"não entendia nada\"? O que ela estava tentando dizer? Quem sabe a sua resposta ajuda outra família que está passando por isso agora."
@@ -303,6 +315,7 @@
   {
    "tipo": "G:1.0",
    "cenas": [
+    "E023",
     "E023b"
    ]
   },
@@ -794,13 +807,16 @@
    "tipo": "N",
    "cenas": [
     "E093",
-    "E094"
+    "E094",
+    "E095"
    ],
    "texto": "[mysterious] E na segunda-feira, chegou um envelope para a Helena. Da Secretaria de Educação. Ela leu o nome no envelope… e ficou muito tempo sem abrir."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E093",
+    "E094",
     "E095"
    ],
    "texto": "[warm] Se essa história te tocou, manda para um professor, uma professora, uma família que precisa ouvir isso hoje."
@@ -808,6 +824,8 @@
   {
    "tipo": "N",
    "cenas": [
+    "E093",
+    "E094",
     "E095"
    ],
    "texto": "[mysterious] O que dizia aquele envelope… isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá."

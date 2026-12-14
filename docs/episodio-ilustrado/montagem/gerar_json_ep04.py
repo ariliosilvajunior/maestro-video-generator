@@ -59,6 +59,12 @@ ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.1},
                  {'arquivo': 'nome_Sonia', 'bloco': achar('E006'), 'pos': 0.2},
                  {'arquivo': 'frase_entendo', 'bloco': next(i for i, b in enumerate(blocos) if 'Eu entendo tudo' in b.get('texto', '')) + 1, 'pos': 0.3}]
 ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
+# 14/12/2026: trechos longos com UMA cena só passam de 12 s (vira foto parada). Dividem o tempo com a cena vizinha, na ordem.
+MESCLAR = [('E009', 'E010', 'E011'), ('E016', 'E017', 'E018'), ('E023', 'E023b'), ('E093', 'E094', 'E095')]
+for t in MESCLAR:
+    for b in blocos:
+        if b['cenas'] and set(b['cenas']) <= set(t):
+            b['cenas'] = list(t)
 json.dump(ep, open(os.path.join(AQ, 'rp-ep04.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]
 print(len(blocos), 'blocos', len(dict.fromkeys(cen)), 'cenas | abertura depois do bloco', ep['abertura']['depois_do_bloco'],
