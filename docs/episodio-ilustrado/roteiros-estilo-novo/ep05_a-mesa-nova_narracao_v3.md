@@ -78,7 +78,7 @@ N: [amused] O Léo girou. Para o lado errado.
 @ E018 E019
 N: [amused] Quem resolveu foi o Davi. Ele olhou a porta, olhou a caixa… e apontou: na diagonal. Passou raspando.
 
-@ E020 E021 E021b E021c E021d E021e E021f E021g
+@ E020 E021 E021b E021h E021c E021i E021d E021j E021k E021e E021f E021g
 N: [warm] Lá dentro, a reforma já tinha começado. A mesa velha foi saindo. A mesa de madeira gasta, das pernas soltas, que tinha mudado de lugar umas mil vezes.
 N: [amused] A sala tinha até uma segunda porta, emperrada, que ninguém usava fazia anos. O Rogério fechou de vez e a Helena pendurou um quadro no lugar. Ficou uma porta só: a azul, no fundo.
 N: [warm] O assoalho velho, que rangia e tinha tábua solta, deu lugar a um piso novo, liso, de madeira clara. As paredes descascadas ganharam tinta nova: verde-água bem clarinho, com uma faixa azul.

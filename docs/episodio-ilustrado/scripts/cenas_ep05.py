@@ -96,6 +96,21 @@ cena("E021c", "Close: Rogério assenta o piso novo de madeira clara", "CE08-I", 
 cena("E021d", "Close: o rolo pintando a parede de verde-água clarinho", "CE08-I", "close", "manha", [L], False,
      "Close-up of Léo, on tiptoe, rolling a paint roller of very light aqua-green paint over the old cracked yellow wall; half the wall already fresh light aqua-green, smooth; a navy-blue stripe runs along the wall at waist height.",
      "the roller goes up the wall leaving fresh light aqua-green paint.")
+# 14/12 (dono): "add o pessoal trabalhando na sala, os pais ajudando a pintar, trocar o piso — tem que ser criativo"
+cena("E021h", "Mutirão: Marta e Dona Sônia pintando, Helena com tinta no nariz", "CE08-I", "media", "manha", [M, SO, H_], False,
+     "The resource room under renovation: the old furniture pushed together in the middle under old white sheets; Marta and Dona Sônia paint the old cracked yellow wall with rollers of very light aqua-green paint, laughing; "
+     "Prof. Helena holds the paint tray, a small dot of aqua-green paint on the tip of her nose. Half of the wall is already fresh light aqua-green with a navy-blue stripe at waist height.",
+     "they roll the paint up the wall; Helena laughs.")
+cena("E021i", "Rogério troca o piso, Tomé passa as tábuas e Davi enfileira as que sobram", "CE08-I", "media", "manha", [RO, T, D], False,
+     "The resource room under renovation: Rogério on his knees lays smooth NEW light honey-coloured floorboards over the old dark worn floor; Tomé hands him the next board; "
+     "Davi kneels nearby lining up the remaining new boards on the floor in one perfect row, from the shortest to the longest.",
+     "Rogério presses a board into place; Tomé hands the next one; Davi straightens his row.")
+cena("E021j", "Close: o Faísca deixa pegadas verde-água no piso novo", "CE08-I", "close", "manha", [], True,
+     "Close-up of a trail of small light aqua-green paw prints across the fresh new light floorboards; at the end of the trail Faísca the dog sits proudly with light aqua-green paws, tongue out, his tail up.",
+     "the dog wags his tail, proud of his paw prints.")
+cena("E021k", "Hora do lanche: todo mundo sentado no piso novo, sujo de tinta", "CE08-I", "media", "tarde", [M, SO, RO, L], False,
+     "Break time in the half-renovated resource room: Marta, Dona Sônia, Rogério and Léo sit on the new light floor sharing bread and a thermos of coffee, light aqua-green paint spots on their clothes and hands, smiling and tired.",
+     "they pass the bread around and smile.")
 cena("E021e", "Rogério e Léo trazem a estante nova do fundo", "CE08-R", "media", "manha", [RO, L], False,
      "Rogério and Léo carry the NEW long low shelf unit of light honey wood (empty) across the new light wooden floor, one at each end, walking AWAY from the camera toward the back wall, seen from behind. "
      "REMOVE the shelf from the back wall and everything on it — the back wall is still empty; the ONLY shelf in the picture is the empty one they carry. "
