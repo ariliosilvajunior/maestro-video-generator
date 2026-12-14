@@ -857,8 +857,8 @@
   {
    "tipo": "N",
    "cenas": [
-    "E105",
     "E106",
+    "E105",
     "E107"
    ],
    "texto": "[warmly] Lá na frente, do lado do Rogério, sujo de graxa, ia o Léo. Acenando para a rua inteira. E na plataforma, a dona Sônia acenava de volta. Com as duas mãos. A oficina não ia mais fechar."
@@ -866,8 +866,8 @@
   {
    "tipo": "N",
    "cenas": [
-    "E105",
     "E106",
+    "E105",
     "E107"
    ],
    "texto": "[warmly] Sabe, professor, professora… quase toda sala tem um Léo. Aquele que levanta vinte vezes. Que não termina a tarefa. Que vive com bilhete preso na mochila."
@@ -920,17 +920,13 @@
   {
    "tipo": "G:1.5",
    "cenas": [
-    "E111",
-    "E113",
-    "E112"
+    "E007"
    ]
   },
   {
    "tipo": "N",
    "cenas": [
-    "E111",
-    "E113",
-    "E112"
+    "E007"
    ],
    "texto": "[warmly] Isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá."
   }
@@ -1211,7 +1207,7 @@
   },
   {
    "arquivo": "nome_Helena",
-   "bloco": 20,
+   "bloco": 24,
    "pos": 0.3
   },
   {
@@ -1285,8 +1281,7 @@
   "E083": "fadeblack",
   "E089": "fadeblack",
   "E097": "fadeblack",
-  "E107": "fadeblack",
-  "E109": "fadeblack"
+  "E107": "fadeblack"
  },
  "abertura": {
   "depois_do_bloco": 5,
@@ -1335,5 +1330,35 @@
   "Recursos Cognitivos",
   "",
   "Até o próximo episódio."
- ]
+ ],
+ "cortes": {
+  "E008": 51.5,
+  "E009": 56.5,
+  "E010": 61.0,
+  "E011": 72.5,
+  "E034": 190.0,
+  "E035": 196.5,
+  "E036": 202.0,
+  "E037": 209.0,
+  "E038": 218.5,
+  "E053": 329.4,
+  "E054": 334.6,
+  "E055": 346.3,
+  "E073": 471.97,
+  "E074": 483.9,
+  "E075": 491.0,
+  "E080": 524.3,
+  "E081": 536.2,
+  "E087": 564.4,
+  "E088": 576.3,
+  "E106": 700.34,
+  "E105": 706.3,
+  "E107": 713.85,
+  "E108": 725.8,
+  "E109": 737.8,
+  "E110": 749.5,
+  "E111": 752.57,
+  "E113": 756.5,
+  "E112": 760.8
+ }
 }

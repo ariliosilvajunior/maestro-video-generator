@@ -321,6 +321,20 @@ def video(ep):
         seq = [(c, 0) for c in cs]
         for j, (c, r) in enumerate(seq):
             itens.append((c, r, g['ini'] + span * j / len(seq)))
+    # 14/12/2026 (revisor do Ep03): cena que fecha um trecho e abre o seguinte virava DOIS itens — o clipe recomeçava e o
+    # personagem repetia o gesto. Agora vira um item só.
+    sem_rep = []
+    for it in itens:
+        if not (sem_rep and sem_rep[-1][0] == it[0]):
+            sem_rep.append(it)
+    itens = sem_rep
+    # 14/12/2026: cortes a dedo (ep['cortes'] = {cena: segundo}) quando a divisão por igual põe a imagem antes/depois da fala.
+    # Vale na primeira vez que a cena entra.
+    cortes, ja = ep.get('cortes', {}), set()
+    com_corte = []
+    for c, r, t in itens:
+        com_corte.append((c, r, cortes[c] if c in cortes and c not in ja else t)); ja.add(c)
+    itens = com_corte
     plano = [{'codigo': c, 'arq': arq[c], 'var': r} for c, r, _ in itens]; N = len(plano)
     ts = [t for _, _, t in itens]; ts[0] = 0.0
     for k in range(1, N):

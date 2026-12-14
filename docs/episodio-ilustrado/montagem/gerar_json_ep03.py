@@ -119,9 +119,9 @@ R = [  # (cenas, tipo, texto) — tipo: N | P:<voz> | S:<efeito>:<seg> | MUSICA:
     (['E109', 'E110'], 'N', '[mysterious] Mas no domingo seguinte, no primeiro passeio da Maria-Fumaça… quando o trem parou na estação, desceu uma menina.'),
     (['E111', 'E113'], 'N', '[whispers] Tranças. Vestido azul. Uma mala maior que ela. Ninguém tinha avisado que ela vinha.'),
     (['E112'], 'N', '[mysterious] A Helena chegou perto e disse "bom dia". A menina olhou para ela… e não respondeu. Não respondeu naquele dia. Nem no outro. Nem no outro.'),
-    (['E112'], 'G:1.5', ''),
+    (['E007'], 'G:1.5', ''),  # 14/12: fecha na Rua de Pedra (espelho da abertura), sem foto parada
     (None, 'MUSICA:M1', ''),
-    (['E112'], 'N', '[warmly] Isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá.'),
+    (['E007'], 'N', '[warmly] Isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá.'),
 ]
 
 blocos, marcas_musica = [], []
@@ -165,7 +165,7 @@ ab = ep['abertura']['depois_do_bloco'] + 1
 ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.1},
                  {'arquivo': 'nome_Regina', 'bloco': achar('E008'), 'pos': 0.2},
                  {'arquivo': 'nome_Leo', 'bloco': achar('E009'), 'pos': 0.1},
-                 {'arquivo': 'nome_Helena', 'bloco': achar('E030'), 'pos': 0.3},
+                 {'arquivo': 'nome_Helena', 'bloco': achar('E038'), 'pos': 0.3},
                  {'arquivo': 'frase_tedio', 'bloco': achar('E038') + 1, 'pos': 0.5},
                  {'arquivo': 'frase_primeira', 'bloco': achar('E047') + 1, 'pos': 0.3},
                  {'arquivo': 'nome_Rogerio', 'bloco': achar('E064'), 'pos': 0.1},
@@ -176,11 +176,19 @@ ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
 # nova no Flow, o trecho longo divide o tempo com a cena vizinha, sempre na ordem da história (nada repete, nada volta).
 MESCLAR = [('E008', 'E009', 'E010', 'E011'), ('E034', 'E035', 'E036', 'E037', 'E038'), ('E053', 'E054', 'E055'),
            ('E063', 'E064', 'E065'), ('E073', 'E074', 'E075'), ('E080', 'E081'), ('E087', 'E088'),
-           ('E105', 'E106', 'E107'), ('E108', 'E109', 'E110'), ('E111', 'E113', 'E112')]
+           ('E106', 'E105', 'E107'), ('E108', 'E109', 'E110'), ('E111', 'E113', 'E112')]
 for t in MESCLAR:
     for b in blocos:
         if b['cenas'] and set(b['cenas']) <= set(t):
             b['cenas'] = list(t)
+# 14/12/2026 (revisor): cortes a dedo onde a divisão por igual punha a imagem antes/depois da fala (segundos do áudio aprovado)
+ep['cortes'] = {'E008': 51.5, 'E009': 56.5, 'E010': 61.0, 'E011': 72.5,
+                'E034': 190.0, 'E035': 196.5, 'E036': 202.0, 'E037': 209.0, 'E038': 218.5,
+                'E053': 329.4, 'E054': 334.6, 'E055': 346.3, 'E073': 471.97, 'E074': 483.9, 'E075': 491.0,
+                'E080': 524.3, 'E081': 536.2, 'E087': 564.4, 'E088': 576.3,
+                'E106': 700.34, 'E105': 706.3, 'E107': 713.85, 'E108': 725.8, 'E109': 737.8, 'E110': 749.5,
+                'E111': 752.57, 'E113': 756.5, 'E112': 760.8}
+ep['transicoes'].pop('E109', None)  # E109 entra no fim da lição (falta cena nova) — fusão simples, não escurece no meio da frase
 json.dump(ep, open(os.path.join(AQ, 'rp-ep03.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]
 falta = [f'E{i:03d}' for i in range(1, 114) if f'E{i:03d}' not in cen]
