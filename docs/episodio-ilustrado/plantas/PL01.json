@@ -1,0 +1,128 @@
+{
+ "titulo": "ESCOLA — FACHADA E TERRENO — esc. 1:100",
+ "largura": 16,
+ "profundidade": 11,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 1.5,
+   "y": 1,
+   "w": 10.5,
+   "h": 5,
+   "rotulo": "ESCOLA (1 andar)",
+   "portas": [
+    [
+     "frente",
+     5.0,
+     1.1
+    ]
+   ],
+   "janelas": [
+    [
+     "frente",
+     0.8,
+     0.8
+    ],
+    [
+     "frente",
+     2.2,
+     0.8
+    ],
+    [
+     "frente",
+     3.5,
+     0.8
+    ],
+    [
+     "frente",
+     6.8,
+     0.8
+    ],
+    [
+     "frente",
+     8.2,
+     0.8
+    ],
+    [
+     "frente",
+     9.4,
+     0.8
+    ],
+    [
+     "esquerda",
+     1.2,
+     0.9
+    ],
+    [
+     "esquerda",
+     3.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "cerca",
+   "pontos": [
+    [
+     12,
+     6.3
+    ],
+    [
+     15.5,
+     6.3
+    ]
+   ],
+   "rotulo": "MURO + PORTÃO DE FERRO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 13.0,
+   "y": 6.1,
+   "w": 1.4,
+   "h": 0.4,
+   "rotulo": ""
+  },
+  {
+   "tipo": "arvore",
+   "x": 0.6,
+   "y": 2.5,
+   "r": 1.0
+  },
+  {
+   "tipo": "arvore",
+   "x": 14.6,
+   "y": 2.5,
+   "r": 1.0
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.3,
+   "y": 6.8,
+   "w": 1.6,
+   "h": 0.5,
+   "rotulo": "BANCO"
+  },
+  {
+   "tipo": "texto",
+   "x": 8,
+   "y": 8.3,
+   "rotulo": "CALÇADA DE PEDRA"
+  },
+  {
+   "tipo": "texto",
+   "x": 9.8,
+   "y": 6.8,
+   "rotulo": "● poste"
+  }
+ ],
+ "camera": {
+  "x": 4,
+  "y": 10.6,
+  "mira": [
+   7,
+   3
+  ]
+ }
+}

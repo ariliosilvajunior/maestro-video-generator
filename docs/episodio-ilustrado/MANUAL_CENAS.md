@@ -388,3 +388,13 @@ refeitas com porta inteira de madeira, e o Painel avisa na entrega que a porta d
 ## R66 — Vídeo: o rosto não vira de perfil e o nariz não é descrito (dono, 13/12/2026 — "nariz enorme")
 De perfil o Flow estica o nariz (Pinóquio) — rp4-E006/E063/E080/E083. No texto de vídeo: nada de "nariz comprido/cenoura";
 a cabeça só acena ou inclina um pouco, nunca vira de lado; ação de "olhar para cima/para o lado" vira olhar com os olhos.
+
+## Planta a lápis de cada lugar (dono, 14/12/2026 — OBRIGATÓRIO em "A Rua de Pedra")
+Cada lugar tem uma planta baixa fixa desenhada a lápis (`docs/episodio-ilustrado/plantas/PLxx.png`, gerada por
+`plantas/lugares.py`, no Drive na pasta do Kit com o mesmo nome). PLxx = o número do CExx (PL06 serve CE06 e CE07;
+PL08 é a sala de recursos NOVA — CE08-M; a sala antiga CE08-H não usa).
+- Toda cena de imagem num lugar com planta põe o **PLxx por ÚLTIMO no ANEXAR** e termina o texto com a frase
+  "The LAST attached image is a pencil floor plan of this place seen from above … never draw pencil lines, paper,
+  labels or the plan itself in the picture."
+- A planta MANDA: se a cena pede um móvel/porta num lugar diferente da planta, a cena está errada.
+- Mudou algo de lugar de verdade (reforma)? Muda primeiro em `plantas/lugares.py`, gera de novo e sobe o PNG.

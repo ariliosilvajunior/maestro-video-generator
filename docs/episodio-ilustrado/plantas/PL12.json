@@ -1,0 +1,106 @@
+{
+ "titulo": "ESCOLA — PÁTIO COBERTO — esc. 1:100",
+ "largura": 13,
+ "profundidade": 8,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 0.5,
+   "y": 0.5,
+   "w": 12,
+   "h": 2.5,
+   "rotulo": "PRÉDIO",
+   "portas": [
+    [
+     "frente",
+     0.6,
+     0.9
+    ],
+    [
+     "frente",
+     9.0,
+     0.9
+    ]
+   ],
+   "janelas": [
+    [
+     "frente",
+     10.5,
+     0.7
+    ]
+   ]
+  },
+  {
+   "tipo": "circulo",
+   "x": 2,
+   "y": 6.0,
+   "r": 0.15
+  },
+  {
+   "tipo": "circulo",
+   "x": 4.5,
+   "y": 6.0,
+   "r": 0.15
+  },
+  {
+   "tipo": "circulo",
+   "x": 7,
+   "y": 6.0,
+   "r": 0.15
+  },
+  {
+   "tipo": "circulo",
+   "x": 9.5,
+   "y": 6.0,
+   "r": 0.15
+  },
+  {
+   "tipo": "texto",
+   "x": 5.8,
+   "y": 3.3,
+   "rotulo": "GANCHOS + MOCHILAS na parede"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.5,
+   "y": 3.1,
+   "w": 1.6,
+   "h": 0.4,
+   "rotulo": "BANCO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 6.5,
+   "y": 3.1,
+   "w": 1.6,
+   "h": 0.4,
+   "rotulo": "BANCO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 5.0,
+   "y": 4.4,
+   "w": 2.6,
+   "h": 0.7,
+   "rotulo": "AMARELINHA"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 11.4,
+   "y": 3.2,
+   "w": 0.6,
+   "h": 0.5,
+   "rotulo": "arm."
+  }
+ ],
+ "camera": {
+  "x": 6.5,
+  "y": 7.8,
+  "mira": [
+   6.5,
+   1
+  ]
+ }
+}

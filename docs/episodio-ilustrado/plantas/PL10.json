@@ -1,0 +1,120 @@
+{
+ "titulo": "SALA DE REUNIÃO — PLANTA BAIXA — esc. 1:50",
+ "largura": 6,
+ "profundidade": 5,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 0.2,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "direita",
+   "inicio": 0.8,
+   "largura": 1.5,
+   "rotulo": "JANELA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 1.4,
+   "y": 0,
+   "w": 1.0,
+   "h": 0.45,
+   "rotulo": "ARMÁRIO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.3,
+   "y": 0,
+   "w": 1.4,
+   "h": 0.1,
+   "rotulo": ""
+  },
+  {
+   "tipo": "retangulo",
+   "x": 5.6,
+   "y": 2.5,
+   "w": 0.4,
+   "h": 0.8,
+   "rotulo": "aquec."
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.8,
+   "y": 2.0,
+   "w": 2.6,
+   "h": 1.1,
+   "rotulo": "MESA"
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.3,
+   "y": 1.7,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.3,
+   "y": 1.7,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.1,
+   "y": 1.7,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.3,
+   "y": 3.4,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.3,
+   "y": 3.4,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.1,
+   "y": 3.4,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.9,
+   "y": 2.55,
+   "lado": "l",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 5.0,
+   "y": 4.2,
+   "lado": "s",
+   "pequena": false
+  }
+ ],
+ "camera": {
+  "x": 3,
+  "y": 5.6,
+  "mira": [
+   3,
+   0
+  ]
+ }
+}

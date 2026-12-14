@@ -1,0 +1,117 @@
+{
+ "titulo": "ESCOLA — CORREDOR COBERTO — esc. 1:100",
+ "largura": 13,
+ "profundidade": 8,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 0.5,
+   "y": 0.5,
+   "w": 12,
+   "h": 3.5,
+   "rotulo": "SALAS DE AULA",
+   "portas": [
+    [
+     "frente",
+     1.0,
+     0.9
+    ],
+    [
+     "frente",
+     4.2,
+     0.9
+    ],
+    [
+     "frente",
+     6.6,
+     0.9
+    ],
+    [
+     "frente",
+     8.4,
+     0.9
+    ]
+   ],
+   "janelas": [
+    [
+     "frente",
+     2.6,
+     0.7
+    ],
+    [
+     "frente",
+     10.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "x": 6.5,
+   "y": 4.9,
+   "rotulo": "CORREDOR COBERTO (telhado sobre colunas)"
+  },
+  {
+   "tipo": "circulo",
+   "x": 0.8,
+   "y": 5.8,
+   "r": 0.18
+  },
+  {
+   "tipo": "circulo",
+   "x": 3.4,
+   "y": 5.8,
+   "r": 0.18
+  },
+  {
+   "tipo": "circulo",
+   "x": 6.0,
+   "y": 5.8,
+   "r": 0.18
+  },
+  {
+   "tipo": "circulo",
+   "x": 8.6,
+   "y": 5.8,
+   "r": 0.18
+  },
+  {
+   "tipo": "circulo",
+   "x": 11.2,
+   "y": 5.8,
+   "r": 0.18
+  },
+  {
+   "tipo": "circulo",
+   "x": 12.3,
+   "y": 5.8,
+   "r": 0.18
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.5,
+   "y": 4.2,
+   "w": 1.4,
+   "h": 0.4,
+   "rotulo": "BANCO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.4,
+   "y": 4.05,
+   "w": 0.9,
+   "h": 0.12,
+   "rotulo": ""
+  }
+ ],
+ "camera": {
+  "x": 2,
+  "y": 7.7,
+  "mira": [
+   7,
+   2
+  ]
+ }
+}

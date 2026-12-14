@@ -1,0 +1,65 @@
+{
+ "titulo": "BANHEIRO — PLANTA BAIXA — esc. 1:50",
+ "largura": 6,
+ "profundidade": 5,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "esquerda",
+   "inicio": 0.4,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 1.8,
+   "y": 0,
+   "w": 2.6,
+   "h": 0.5,
+   "rotulo": "PIAS (4)"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.8,
+   "y": 0,
+   "w": 2.6,
+   "h": 0.08,
+   "rotulo": ""
+  },
+  {
+   "tipo": "parede",
+   "x": 4.9,
+   "y": 0.5,
+   "x2": 4.9,
+   "y2": 4.0,
+   "rotulo": ""
+  },
+  {
+   "tipo": "retangulo",
+   "x": 5.0,
+   "y": 0.5,
+   "w": 1.0,
+   "h": 1.6,
+   "rotulo": "BOX"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 5.0,
+   "y": 2.2,
+   "w": 1.0,
+   "h": 1.6,
+   "rotulo": "BOX"
+  }
+ ],
+ "camera": {
+  "x": 2.5,
+  "y": 5.6,
+  "mira": [
+   3,
+   0
+  ]
+ }
+}

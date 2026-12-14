@@ -1,0 +1,100 @@
+{
+ "titulo": "SALA DOS PROFESSORES — PLANTA BAIXA — esc. 1:50",
+ "largura": 6.5,
+ "profundidade": 5,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 4.5,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 5.6,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 0.3,
+   "y": 0.1,
+   "w": 1.8,
+   "h": 0.9,
+   "rotulo": "SOFÁ"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.3,
+   "y": 0,
+   "w": 1.2,
+   "h": 0.6,
+   "rotulo": "PIA/FOGÃO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.6,
+   "y": 0,
+   "w": 0.8,
+   "h": 0.5,
+   "rotulo": "ARMÁRIOS"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.6,
+   "y": 2.0,
+   "w": 1.4,
+   "h": 0.8,
+   "rotulo": "MESA"
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.9,
+   "y": 1.7,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.7,
+   "y": 1.7,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.3,
+   "y": 2.4,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.3,
+   "y": 2.4,
+   "lado": "l",
+   "pequena": false
+  },
+  {
+   "tipo": "retangulo",
+   "x": 5.3,
+   "y": 1.0,
+   "w": 1.0,
+   "h": 0.5,
+   "rotulo": "mesinha"
+  }
+ ],
+ "camera": {
+  "x": 2.5,
+  "y": 5.6,
+  "mira": [
+   3.5,
+   0
+  ]
+ }
+}

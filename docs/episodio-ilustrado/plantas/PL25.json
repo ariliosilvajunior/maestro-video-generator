@@ -1,0 +1,68 @@
+{
+ "titulo": "COPA DOS PROFESSORES — PLANTA BAIXA — esc. 1:50",
+ "largura": 6,
+ "profundidade": 4.5,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "janela",
+   "parede": "esquerda",
+   "inicio": 1.0,
+   "largura": 0.6,
+   "rotulo": "JANELA"
+  },
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 4.9,
+   "largura": 0.8,
+   "rotulo": "PORTA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 0.8,
+   "y": 0,
+   "w": 2.4,
+   "h": 0.6,
+   "rotulo": "BALCÃO + FOGÃO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.4,
+   "y": 0,
+   "w": 0.9,
+   "h": 0.5,
+   "rotulo": "ARMÁRIOS"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.4,
+   "y": 1.6,
+   "w": 1.0,
+   "h": 0.8,
+   "rotulo": "MESA"
+  },
+  {
+   "tipo": "circulo",
+   "x": 2.1,
+   "y": 2.7,
+   "r": 0.18
+  },
+  {
+   "tipo": "circulo",
+   "x": 3.6,
+   "y": 2.7,
+   "r": 0.18
+  }
+ ],
+ "camera": {
+  "x": 3,
+  "y": 5.1,
+  "mira": [
+   3,
+   0
+  ]
+ }
+}

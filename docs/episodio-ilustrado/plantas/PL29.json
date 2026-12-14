@@ -1,0 +1,86 @@
+{
+ "titulo": "COZINHA DA FAMÍLIA — PLANTA BAIXA — esc. 1:50",
+ "largura": 5,
+ "profundidade": 4,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "esquerda",
+   "inicio": 0.6,
+   "largura": 1.0,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "direita",
+   "inicio": 0.3,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 1.2,
+   "y": 0.3,
+   "w": 1.0,
+   "h": 0.7,
+   "rotulo": "MESA"
+  },
+  {
+   "tipo": "cadeira",
+   "x": 0.9,
+   "y": 0.65,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.5,
+   "y": 0.65,
+   "lado": "l",
+   "pequena": false
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.6,
+   "y": 0,
+   "w": 0.6,
+   "h": 0.6,
+   "rotulo": "GELAD."
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.3,
+   "y": 0,
+   "w": 0.8,
+   "h": 0.6,
+   "rotulo": "FOGÃO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.4,
+   "y": 0.4,
+   "w": 0.6,
+   "h": 1.6,
+   "rotulo": "PIA"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.4,
+   "y": 2.1,
+   "w": 0.6,
+   "h": 1.2,
+   "rotulo": "ARMÁRIO"
+  }
+ ],
+ "camera": {
+  "x": 2.5,
+  "y": 4.6,
+  "mira": [
+   2.5,
+   0
+  ]
+ }
+}

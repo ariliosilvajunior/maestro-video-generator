@@ -1,0 +1,106 @@
+{
+ "titulo": "ESCOLA — QUADRA ABERTA — esc. 1:100",
+ "largura": 13,
+ "profundidade": 11,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 1,
+   "y": 2.2,
+   "w": 8,
+   "h": 7.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "circulo",
+   "x": 5,
+   "y": 6,
+   "r": 1.0
+  },
+  {
+   "tipo": "texto",
+   "x": 5,
+   "y": 4.0,
+   "rotulo": "QUADRA (piso de cimento)"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.6,
+   "y": 2.3,
+   "w": 0.8,
+   "h": 0.15,
+   "rotulo": "tabela"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.2,
+   "y": 9.4,
+   "w": 1.6,
+   "h": 0.4,
+   "rotulo": "GOL"
+  },
+  {
+   "tipo": "cerca",
+   "pontos": [
+    [
+     0.5,
+     9.8
+    ],
+    [
+     0.5,
+     1.8
+    ],
+    [
+     8.5,
+     1.8
+    ]
+   ],
+   "rotulo": "MURETA"
+  },
+  {
+   "tipo": "predio",
+   "x": 8.5,
+   "y": 0.3,
+   "w": 4.2,
+   "h": 3.2,
+   "rotulo": "SALA",
+   "portas": [
+    [
+     "frente",
+     2.6,
+     0.9
+    ]
+   ],
+   "janelas": [
+    [
+     "frente",
+     0.6,
+     0.7
+    ],
+    [
+     "frente",
+     1.6,
+     0.7
+    ]
+   ]
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.0,
+   "y": 7.0,
+   "w": 0.4,
+   "h": 1.4,
+   "rotulo": "BANCO"
+  }
+ ],
+ "camera": {
+  "x": 1,
+  "y": 10.8,
+  "mira": [
+   7,
+   4
+  ]
+ }
+}

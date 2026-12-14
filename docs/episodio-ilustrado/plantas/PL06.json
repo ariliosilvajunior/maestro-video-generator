@@ -1,0 +1,267 @@
+{
+ "titulo": "SALA DE AULA — PLANTA BAIXA — esc. 1:50",
+ "largura": 8,
+ "profundidade": 7,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 0.9,
+   "largura": 0.8,
+   "rotulo": "PORTA-JANELA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 2.0,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  },
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 6.1,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 0,
+   "y": 1.5,
+   "w": 0.45,
+   "h": 2.5,
+   "rotulo": "MOCHILAS"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.6,
+   "y": 0.0,
+   "w": 2.0,
+   "h": 0.12,
+   "rotulo": ""
+  },
+  {
+   "tipo": "texto",
+   "x": 4.6,
+   "y": 0.35,
+   "rotulo": "QUADRO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.9,
+   "y": 0.9,
+   "w": 1.5,
+   "h": 0.7,
+   "rotulo": "MESA PROF."
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.4,
+   "y": 2.4,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 1.7,
+   "y": 3.15,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.2,
+   "y": 3.15,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.0,
+   "y": 2.4,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.3,
+   "y": 3.15,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.8,
+   "y": 3.15,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.6,
+   "y": 2.4,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.8999999999999995,
+   "y": 3.15,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 5.3999999999999995,
+   "y": 3.15,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.4,
+   "y": 3.7,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 1.7,
+   "y": 4.45,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.2,
+   "y": 4.45,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.0,
+   "y": 3.7,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.3,
+   "y": 4.45,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.8,
+   "y": 4.45,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.6,
+   "y": 3.7,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.8999999999999995,
+   "y": 4.45,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 5.3999999999999995,
+   "y": 4.45,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1.4,
+   "y": 5.0,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 1.7,
+   "y": 5.75,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.2,
+   "y": 5.75,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.0,
+   "y": 5.0,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.3,
+   "y": 5.75,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.8,
+   "y": 5.75,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.6,
+   "y": 5.0,
+   "w": 1.1,
+   "h": 0.5,
+   "rotulo": ""
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.8999999999999995,
+   "y": 5.75,
+   "lado": "s",
+   "pequena": true
+  },
+  {
+   "tipo": "cadeira",
+   "x": 5.3999999999999995,
+   "y": 5.75,
+   "lado": "s",
+   "pequena": true
+  }
+ ],
+ "camera": {
+  "x": 0.8,
+  "y": 7.6,
+  "mira": [
+   5,
+   0.5
+  ]
+ }
+}

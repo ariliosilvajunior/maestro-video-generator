@@ -1,0 +1,78 @@
+{
+ "titulo": "SECRETARIA — PLANTA BAIXA — esc. 1:50",
+ "largura": 6,
+ "profundidade": 5,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "esquerda",
+   "inicio": 2.6,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "esquerda",
+   "inicio": 1.2,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 3.9,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 2.2,
+   "y": 0,
+   "w": 1.3,
+   "h": 0.5,
+   "rotulo": "ARQUIVOS"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 0.8,
+   "y": 2.0,
+   "w": 1.8,
+   "h": 0.7,
+   "rotulo": "BALCÃO"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.8,
+   "y": 2.6,
+   "w": 1.2,
+   "h": 0.7,
+   "rotulo": "MESA"
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.4,
+   "y": 3.6,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.4,
+   "y": 2.8,
+   "w": 0.6,
+   "h": 0.5,
+   "rotulo": "caixas"
+  }
+ ],
+ "camera": {
+  "x": 3.5,
+  "y": 5.6,
+  "mira": [
+   2.5,
+   0
+  ]
+ }
+}

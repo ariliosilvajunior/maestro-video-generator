@@ -1,0 +1,104 @@
+{
+ "titulo": "CASA DA PROF.ª HELENA — RUA — esc. 1:100",
+ "largura": 16,
+ "profundidade": 10,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 0.3,
+   "y": 0.5,
+   "w": 2.8,
+   "h": 4,
+   "rotulo": "viz.",
+   "portas": [
+    [
+     "frente",
+     0.9,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 3.1,
+   "y": 0.5,
+   "w": 3.0,
+   "h": 4,
+   "rotulo": "viz.",
+   "portas": [
+    [
+     "frente",
+     1.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 6.1,
+   "y": 0.5,
+   "w": 3.0,
+   "h": 4,
+   "rotulo": "HELENA",
+   "portas": [
+    [
+     "frente",
+     1.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 9.1,
+   "y": 0.5,
+   "w": 3.0,
+   "h": 4,
+   "rotulo": "viz.",
+   "portas": [
+    [
+     "frente",
+     1.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 12.1,
+   "y": 0.5,
+   "w": 3.6,
+   "h": 4,
+   "rotulo": "viz.",
+   "portas": [
+    [
+     "frente",
+     1.2,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "x": 7.6,
+   "y": 5.0,
+   "rotulo": "degrau + samambaia + lanterna"
+  },
+  {
+   "tipo": "texto",
+   "x": 8,
+   "y": 7.5,
+   "rotulo": "RUA DE PEDRA"
+  }
+ ],
+ "camera": {
+  "x": 7.6,
+  "y": 9.8,
+  "mira": [
+   7.6,
+   2.5
+  ]
+ }
+}

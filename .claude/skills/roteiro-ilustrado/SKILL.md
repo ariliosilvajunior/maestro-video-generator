@@ -29,6 +29,7 @@ Tudo o que você escrever vai para lá (rota `POST /producao-videos/automacao`, 
 4. Antes de afirmar como uma imagem está, **abrir a imagem** (Drive) — nunca supor.
 
 ## Regras que nunca mudam
+- **Planta a lápis (14/12/2026):** cena num lugar de "A Rua de Pedra" anexa por ÚLTIMO a planta `PLxx` do lugar e fecha o texto com a frase da planta — ver `MANUAL_CENAS.md` › "Planta a lápis de cada lugar".
 **Nomes**
 - Só o **código real** da imagem nos ANEXAR/ABRIR (`PE01`, `PE08`, `CE05`, `ES01`, `OB09`, `n3-E04` — códigos da R55).
   Nunca apelido ("Mãe", "Filho Jonas", "Professor AEE"). A época vai na etiqueta da descrição da cena, não no nome.

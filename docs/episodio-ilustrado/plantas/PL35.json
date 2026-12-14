@@ -1,0 +1,86 @@
+{
+ "titulo": "PRACINHA — esc. 1:100",
+ "largura": 14,
+ "profundidade": 10,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 2,
+   "y": 0.3,
+   "w": 4.2,
+   "h": 3,
+   "rotulo": "CASA",
+   "portas": [
+    [
+     "frente",
+     2.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 7.4,
+   "y": 0.3,
+   "w": 4.8,
+   "h": 3,
+   "rotulo": "CASA ALTA",
+   "portas": [
+    [
+     "frente",
+     1.0,
+     0.9
+    ],
+    [
+     "frente",
+     3.4,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "arvore",
+   "x": 4.4,
+   "y": 5.0,
+   "r": 1.6,
+   "rotulo": "ÁRVORE VELHA"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 5.6,
+   "y": 5.4,
+   "w": 1.8,
+   "h": 0.5,
+   "rotulo": "BANCO"
+  },
+  {
+   "tipo": "circulo",
+   "x": 9.2,
+   "y": 5.6,
+   "r": 0.7,
+   "rotulo": "POÇO"
+  },
+  {
+   "tipo": "texto",
+   "x": 11,
+   "y": 4.4,
+   "rotulo": "● poste"
+  },
+  {
+   "tipo": "texto",
+   "x": 7.0,
+   "y": 3.9,
+   "rotulo": "rua de pedra"
+  }
+ ],
+ "camera": {
+  "x": 6,
+  "y": 9.8,
+  "mira": [
+   6.5,
+   3
+  ]
+ }
+}

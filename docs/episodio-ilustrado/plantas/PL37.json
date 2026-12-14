@@ -1,0 +1,103 @@
+{
+ "titulo": "CASINHA DA PORTA VERDE-ÁGUA — RUA — esc. 1:100",
+ "largura": 16,
+ "profundidade": 10,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 0.3,
+   "y": 0.3,
+   "w": 4.0,
+   "h": 4.0,
+   "rotulo": "VIZINHO",
+   "portas": [
+    [
+     "frente",
+     0.6,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 5.0,
+   "y": 1.0,
+   "w": 5.2,
+   "h": 3.6,
+   "rotulo": "CASINHA",
+   "portas": [
+    [
+     "frente",
+     1.0,
+     1.0
+    ]
+   ],
+   "janelas": [
+    [
+     "frente",
+     3.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "predio",
+   "x": 10.8,
+   "y": 0.3,
+   "w": 4.9,
+   "h": 4.0,
+   "rotulo": "VIZINHO",
+   "portas": [
+    [
+     "frente",
+     3.4,
+     0.9
+    ]
+   ]
+  },
+  {
+   "tipo": "retangulo",
+   "x": 7.4,
+   "y": 4.8,
+   "w": 1.4,
+   "h": 0.4,
+   "rotulo": "BANCO"
+  },
+  {
+   "tipo": "cerca",
+   "pontos": [
+    [
+     10.8,
+     5.0
+    ],
+    [
+     13.6,
+     5.0
+    ]
+   ],
+   "rotulo": "hortinha"
+  },
+  {
+   "tipo": "texto",
+   "x": 4.6,
+   "y": 5.0,
+   "rotulo": "● poste"
+  },
+  {
+   "tipo": "texto",
+   "x": 8,
+   "y": 7.5,
+   "rotulo": "RUA DE PEDRA"
+  }
+ ],
+ "camera": {
+  "x": 8,
+  "y": 9.8,
+  "mira": [
+   7.6,
+   2.5
+  ]
+ }
+}

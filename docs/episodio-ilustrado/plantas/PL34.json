@@ -1,0 +1,96 @@
+{
+ "titulo": "CORREDOR DO HOSPITAL — PLANTA BAIXA — esc. 1:100",
+ "largura": 3.2,
+ "profundidade": 14,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "esquerda",
+   "inicio": 11.0,
+   "largura": 1.0,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "porta",
+   "parede": "direita",
+   "inicio": 4.0,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "porta",
+   "parede": "direita",
+   "inicio": 7.0,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 1.0,
+   "largura": 1.2,
+   "rotulo": "PORTA DO FIM"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "cadeira",
+   "x": 0.45,
+   "y": 7.4,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 0.45,
+   "y": 7.9,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 0.45,
+   "y": 8.4,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 0.45,
+   "y": 9.4,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 0.45,
+   "y": 9.9,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 0.45,
+   "y": 10.4,
+   "lado": "o",
+   "pequena": false
+  },
+  {
+   "tipo": "retangulo",
+   "x": 0,
+   "y": 6.2,
+   "w": 0.45,
+   "h": 0.45,
+   "rotulo": "bebed."
+  }
+ ],
+ "camera": {
+  "x": 1.6,
+  "y": 14.6,
+  "mira": [
+   1.6,
+   0
+  ]
+ }
+}

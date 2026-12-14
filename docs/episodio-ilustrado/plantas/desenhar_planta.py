@@ -81,6 +81,8 @@ class Lapis:
 def main(arq, saida):
     p = json.load(open(arq, encoding='utf-8'))
     L, P = p['largura'], p['profundidade']
+    global ESC
+    ESC = min(150, 1300 / max(L, P))  # o lugar grande cabe no mesmo papel; a letra fica do mesmo tamanho
     W, Hh = int(L * ESC + 2 * MARG + 80), int(P * ESC + 2 * MARG + 200)
     im = papel(W, Hh)
     d = ImageDraw.Draw(im)
@@ -98,6 +100,8 @@ def main(arq, saida):
     }
     aberts = p.get('aberturas', [])
     for nome, ((x0, y0), (x1, y1), o) in paredes.items():
+        if p.get('sem_paredes'):
+            continue
         if nome == 'frente' and p.get('frente_aberta'):
             lp.linha((x0, y0), (x1, y0), cor=GRAF_CLARO, larg=1, passes=1)
             continue
@@ -178,6 +182,64 @@ def main(arq, saida):
             e = {'n': ((cx - s / 2, cy - s / 2), (cx + s / 2, cy - s / 2)), 's': ((cx - s / 2, cy + s / 2), (cx + s / 2, cy + s / 2)),
                  'o': ((cx - s / 2, cy - s / 2), (cx - s / 2, cy + s / 2)), 'l': ((cx + s / 2, cy - s / 2), (cx + s / 2, cy + s / 2))}[o['lado']]
             lp.linha(*e, larg=6)
+
+        elif t == 'parede':  # parede interna: de (x,y) a (x2,y2), com vãos opcionais
+            a, b = (X(o['x']), Y(o['y'])), (X(o['x2']), Y(o['y2']))
+            e2 = 0.15 * ESC / 2
+            if a[0] == b[0]:
+                lp.ret(a[0] - e2, a[1], a[0] + e2, b[1], larg=3); lp.hachura(a[0] - e2, a[1], a[0] + e2, b[1], passo=10)
+            else:
+                lp.ret(a[0], a[1] - e2, b[0], a[1] + e2, larg=3); lp.hachura(a[0], a[1] - e2, b[0], a[1] + e2, passo=10)
+            if o.get('rotulo'):
+                d.text(((a[0] + b[0]) / 2 + 30, (a[1] + b[1]) / 2), o['rotulo'], fill=GRAF, font=fonte(20), anchor='lm')
+        elif t == 'arvore':
+            cx, cy, r = X(o['x']), Y(o['y']), o.get('r', 1.2) * ESC
+            for k in range(3):
+                lp.circ(cx, cy, r * (1 - 0.18 * k), larg=1, cor=GRAF_CLARO)
+            d.text((cx, cy), o.get('rotulo', 'ÁRVORE'), fill=GRAF, font=fonte(20), anchor='mm')
+        elif t == 'cerca':
+            pts = [(X(a), Y(b)) for a, b in o['pontos']]
+            for i in range(len(pts) - 1):
+                (ax, ay), (bx, by) = pts[i], pts[i + 1]
+                n = max(1, int(math.dist(pts[i], pts[i + 1]) / 24))
+                for k in range(0, n, 2):
+                    lp.linha((ax + (bx - ax) * k / n, ay + (by - ay) * k / n), (ax + (bx - ax) * (k + 1) / n, ay + (by - ay) * (k + 1) / n), larg=2, passes=1)
+            if o.get('rotulo'):
+                d.text((pts[0][0], pts[0][1] - 22), o['rotulo'], fill=GRAF, font=fonte(20), anchor='lm')
+        elif t == 'predio':  # construção vista de cima: paredes hachuradas, portas (P) e janelas (J) em cada lado
+            x0, y0, x1, y1 = X(o['x']), Y(o['y']), X(o['x'] + o['w']), Y(o['y'] + o['h'])
+            e2 = 0.25 * ESC
+            lp.ret(x0, y0, x1, y1, larg=4); lp.ret(x0 + e2, y0 + e2, x1 - e2, y1 - e2, larg=2)
+            lp.hachura(x0, y0, x1, y0 + e2, passo=10); lp.hachura(x0, y1 - e2, x1, y1, passo=10)
+            lp.hachura(x0, y0, x0 + e2, y1, passo=10); lp.hachura(x1 - e2, y0, x1, y1, passo=10)
+            for tipo, lado, pos, larg in [('P',) + tuple(q) for q in o.get('portas', [])] + [('J',) + tuple(q) for q in o.get('janelas', [])]:
+                if lado in ('frente', 'fundo'):
+                    yy = y1 if lado == 'frente' else y0
+                    xa, xb = X(o['x'] + pos), X(o['x'] + pos + larg)
+                    d.rectangle([xa, min(yy, yy - e2 if lado == 'frente' else yy + e2), xb, max(yy, yy - e2 if lado == 'frente' else yy + e2)], fill=(243, 239, 228))
+                    if tipo == 'J':
+                        for k in (0.25, 0.5, 0.75):
+                            yk = yy + (-e2 if lado == 'frente' else e2) * k
+                            lp.linha((xa, yk), (xb, yk), larg=2, passes=1)
+                    else:
+                        s2 = 1 if lado == 'frente' else -1
+                        lp.linha((xa, yy), (xa, yy + s2 * (xb - xa)), larg=3, passes=1)
+                        lp.arco(xa, yy, xb - xa, 0 if s2 > 0 else -90, 90 if s2 > 0 else 0, larg=1, cor=GRAF_CLARO)
+                else:
+                    xx = x0 if lado == 'esquerda' else x1
+                    ya, yb = Y(o['y'] + pos), Y(o['y'] + pos + larg)
+                    d.rectangle([min(xx, xx + (e2 if lado == 'esquerda' else -e2)), ya, max(xx, xx + (e2 if lado == 'esquerda' else -e2)), yb], fill=(243, 239, 228))
+                    if tipo == 'J':
+                        for k in (0.25, 0.5, 0.75):
+                            xk = xx + (e2 if lado == 'esquerda' else -e2) * k
+                            lp.linha((xk, ya), (xk, yb), larg=2, passes=1)
+                    else:
+                        s2 = -1 if lado == 'esquerda' else 1
+                        lp.linha((xx, ya), (xx + s2 * (yb - ya), ya), larg=3, passes=1)
+            if o.get('rotulo'):
+                d.text(((x0 + x1) / 2, (y0 + y1) / 2), o['rotulo'], fill=GRAF, font=fonte(24), anchor='mm')
+        elif t == 'texto':
+            d.text((X(o['x']), Y(o['y'])), o['rotulo'], fill=GRAF, font=fonte(20), anchor='mm')
 
     # câmera da imagem-mestre: símbolo + cone de visão
     c = p.get('camera')

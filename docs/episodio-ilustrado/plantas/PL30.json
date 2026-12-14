@@ -1,0 +1,71 @@
+{
+ "titulo": "QUARTO DOS MENINOS — PLANTA BAIXA — esc. 1:50",
+ "largura": 5,
+ "profundidade": 4,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 0.4,
+   "largura": 0.8,
+   "rotulo": "PASSAGEM"
+  },
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 2.8,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 1.4,
+   "y": 0.2,
+   "w": 1.0,
+   "h": 1.9,
+   "rotulo": "CAMA"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.4,
+   "y": 0.2,
+   "w": 1.0,
+   "h": 1.9,
+   "rotulo": "CAMA"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.5,
+   "y": 0.1,
+   "w": 0.45,
+   "h": 0.45,
+   "rotulo": "cri."
+  },
+  {
+   "tipo": "retangulo",
+   "x": 3.3,
+   "y": 2.3,
+   "w": 0.7,
+   "h": 0.5,
+   "rotulo": "BAÚ"
+  },
+  {
+   "tipo": "tapete",
+   "x": 1.2,
+   "y": 2.2,
+   "w": 1.6,
+   "h": 0.8
+  }
+ ],
+ "camera": {
+  "x": 2.5,
+  "y": 4.6,
+  "mira": [
+   2.5,
+   0
+  ]
+ }
+}

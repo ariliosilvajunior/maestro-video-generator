@@ -1,0 +1,127 @@
+{
+ "titulo": "SALA DA FESTA — PLANTA BAIXA — esc. 1:50",
+ "largura": 8,
+ "profundidade": 6,
+ "frente_aberta": true,
+ "aberturas": [
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 0.5,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 2.2,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  },
+  {
+   "tipo": "janela",
+   "parede": "fundo",
+   "inicio": 5.0,
+   "largura": 0.7,
+   "rotulo": "JANELA"
+  },
+  {
+   "tipo": "porta",
+   "parede": "fundo",
+   "inicio": 6.4,
+   "largura": 0.9,
+   "rotulo": "PORTA"
+  }
+ ],
+ "objetos": [
+  {
+   "tipo": "retangulo",
+   "x": 3.4,
+   "y": 0,
+   "w": 1.0,
+   "h": 0.4,
+   "rotulo": "ESTANTE"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 4.4,
+   "y": 0.2,
+   "w": 1.8,
+   "h": 0.8,
+   "rotulo": "SOFÁ"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 7.4,
+   "y": 0.3,
+   "w": 0.5,
+   "h": 0.5,
+   "rotulo": "cri."
+  },
+  {
+   "tipo": "retangulo",
+   "x": 2.0,
+   "y": 1.6,
+   "w": 3.2,
+   "h": 1.1,
+   "rotulo": "MESA DO BOLO"
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.4,
+   "y": 1.3,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.4,
+   "y": 1.3,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.6,
+   "y": 1.3,
+   "lado": "n",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 2.4,
+   "y": 3.0,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 3.4,
+   "y": 3.0,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 4.6,
+   "y": 3.0,
+   "lado": "s",
+   "pequena": false
+  },
+  {
+   "tipo": "cadeira",
+   "x": 5.5,
+   "y": 2.15,
+   "lado": "l",
+   "pequena": false
+  }
+ ],
+ "camera": {
+  "x": 3.5,
+  "y": 6.6,
+  "mira": [
+   3.5,
+   0
+  ]
+ }
+}

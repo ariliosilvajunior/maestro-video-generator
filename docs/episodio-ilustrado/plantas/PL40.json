@@ -1,0 +1,97 @@
+{
+ "titulo": "ESTAÇÃO DE TREM — esc. 1:100",
+ "largura": 16,
+ "profundidade": 10,
+ "sem_paredes": true,
+ "aberturas": [],
+ "objetos": [
+  {
+   "tipo": "predio",
+   "x": 0.5,
+   "y": 0.8,
+   "w": 6.5,
+   "h": 3.5,
+   "rotulo": "ESTAÇÃO",
+   "portas": [
+    [
+     "frente",
+     0.6,
+     0.9
+    ],
+    [
+     "frente",
+     3.2,
+     0.9
+    ]
+   ],
+   "janelas": [
+    [
+     "frente",
+     1.9,
+     0.7
+    ]
+   ]
+  },
+  {
+   "tipo": "retangulo",
+   "x": 0.5,
+   "y": 4.3,
+   "w": 7.5,
+   "h": 1.4,
+   "rotulo": ""
+  },
+  {
+   "tipo": "texto",
+   "x": 4.2,
+   "y": 5.0,
+   "rotulo": "PLATAFORMA (bancos + relógio)"
+  },
+  {
+   "tipo": "retangulo",
+   "x": 0,
+   "y": 6.1,
+   "w": 16,
+   "h": 0.08,
+   "rotulo": ""
+  },
+  {
+   "tipo": "retangulo",
+   "x": 0,
+   "y": 6.8,
+   "w": 16,
+   "h": 0.08,
+   "rotulo": ""
+  },
+  {
+   "tipo": "retangulo",
+   "x": 6.2,
+   "y": 6.0,
+   "w": 3.6,
+   "h": 1.0,
+   "rotulo": "MARIA-FUMAÇA + vagão"
+  },
+  {
+   "tipo": "predio",
+   "x": 10.5,
+   "y": 1.2,
+   "w": 3.6,
+   "h": 4.4,
+   "rotulo": "GALPÃO",
+   "portas": [
+    [
+     "frente",
+     0.8,
+     2.0
+    ]
+   ]
+  }
+ ],
+ "camera": {
+  "x": 3,
+  "y": 9.8,
+  "mira": [
+   7,
+   3
+  ]
+ }
+}
