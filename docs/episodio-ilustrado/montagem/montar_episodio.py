@@ -278,8 +278,12 @@ def baixar_cenas(ep):
         if not f:
             raise SystemExit(f'falta a cena {n} no Drive')
         out = D + 'clipes/' + f['nome']
-        if not os.path.exists(out) or os.path.getsize(out) != int(f.get('tamanho') or os.path.getsize(out)):
+        # 14/12/2026: a lista do Drive não traz o tamanho, então o clipe velho nunca era trocado (E080 refeito entrou na
+        # montagem com o arquivo errado de antes). Cena refeita = arquivo novo no Drive = id novo → baixa de novo.
+        marca = out + '.id'
+        if not os.path.exists(out) or not os.path.exists(marca) or open(marca).read().strip() != f['id']:
             open(out, 'wb').write(painel('GET', f"/producao-videos/drive/arquivo/{f['id']}", bruto=True))
+            open(marca, 'w').write(f['id'])
         plano.append({'codigo': c, 'arq': f['nome']})
     return plano
 
