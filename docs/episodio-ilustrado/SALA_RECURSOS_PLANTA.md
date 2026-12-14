@@ -1,0 +1,42 @@
+# Sala de recursos — planta fixa (depois da reforma do Ep05)
+
+Pedido do dono (14/12/2026): "a sala de recursos está ficando diferente… uma mostra duas portas, outras não, a sala
+fica grande numa e pequena na outra… a porta está no lugar errado". A reforma do Ep05 fixa a sala de uma vez. **Do Ep05
+em diante, toda cena na sala de recursos segue esta planta** — no texto da cena e no Kit (CE08-P planta, CE08-M e
+ângulos MA, MB, MC). Nada muda de lugar sem o dono pedir.
+
+## Tamanho
+Sala MÉDIA, retangular, mais larga que funda: cerca de 6 m de largura × 5 m de fundo, pé-direito de uns 3 m.
+Cabe com folga a mesa de atendimento, a mesinha redonda e o corredor entre as duas — nunca sala enorme, nunca apertada.
+
+## Paredes (olhando da frente da sala, de onde fica a câmera principal)
+| Parede | O que tem (e só isso) |
+|---|---|
+| **Fundo** (de frente para a câmera) | À ESQUERDA: a **única porta** — azul-marinho, de madeira maciça, sem vidro, mais alta que um adulto. No MEIO e à DIREITA: uma fileira de **estantes baixas** (livros, brinquedos, caixas) e, acima delas, o **quadro de cortiça** com desenhos das crianças. Faixa azul-marinho na parede. |
+| **Direita** | **Duas janelas grandes**, molduras azul-marinho, vasos de planta no peitoril. Embaixo da janela da frente: o canto vazio (onde o Davi se esconde no Ep05). |
+| **Esquerda** | Parede lisa com **um quadro** pendurado (onde ficava a porta emperrada que o Rogério fechou). Encostada nela, a **mesa de atendimento** (OB11). |
+| **Frente** | Não aparece (é onde fica a câmera principal). |
+
+## Móveis (cada um sempre no mesmo lugar)
+1. **Mesa de atendimento (OB11)** — encostada na parede ESQUERDA, metade da frente da sala, comprimento ao longo da
+   parede. A **cadeira da professora fica entre a mesa e a parede** (a Helena senta de costas para a parede esquerda,
+   olhando para o meio da sala). As **gavetas e a tábua até o chão ficam do lado dela**. As **duas cadeiras de visita**
+   ficam do lado do meio da sala, de frente para ela. As três cadeiras são de ADULTO.
+2. **Abajur (OB12)** — um só, na ponta da mesa que fica mais perto do fundo.
+3. **Mesinha redonda** das crianças com **4 cadeirinhas** — no lado DIREITO, perto das janelas, em cima do **tapete
+   listrado colorido**.
+4. **Corredor livre** entre a mesa de atendimento e a mesinha redonda — pelo menos a largura da porta. As duas mesas
+   nunca encostam.
+5. **Estantes baixas** — só na parede do fundo, da porta até o canto direito.
+
+**Não existe:** segunda porta, segunda mesa grande, mesa velha, armário alto, lousa/quadro-negro (a sala de recursos
+não tem quadro de giz — o quadro é da sala da Regina), segundo abajur.
+
+## Ângulos do Kit
+| Ficha | Câmera | O que aparece |
+|---|---|---|
+| **CE08-P** | Vista de cima (sem teto), como planta | A sala inteira com tudo no lugar desta tabela |
+| **CE08-M** | Na frente da sala, altura de adulto, olhando o fundo | Porta à esquerda no fundo, estantes + cortiça no fundo, janelas à direita, mesinha redonda à direita, mesa de atendimento à esquerda (de lado: a ponta da mesa para a câmera, a Helena ficaria de perfil) |
+| **CE08-MA** | Da porta (fundo, à esquerda), olhando para a frente da sala | Contraplano: a mesa de atendimento fica à DIREITA do quadro (parede esquerda), as janelas à ESQUERDA do quadro |
+| **CE08-MB** | No meio da sala, olhando a parede esquerda | A mesa pelo lado das visitas (vista 1 da OB11): as duas cadeiras de costas, a cadeira da professora atrás da mesa, encostada na parede com o quadro; nenhuma gaveta à vista |
+| **CE08-MC** | No meio da sala, olhando a parede direita | A mesinha redonda no tapete, as duas janelas atrás |
