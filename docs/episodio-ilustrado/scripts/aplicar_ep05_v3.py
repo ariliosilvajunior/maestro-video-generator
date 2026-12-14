@@ -23,9 +23,9 @@ def preparar():
     lugar = {s["cod"]: s["lugar"] for s in ep4.S}
     for c in novas:
         lg = lugar[c["codigo"]]
-        if c["codigo"] == "E021g":  # a sala inteira: EDITAR a câmera única, nunca criar outra
+        if c["codigo"] in ("E021g", "E038", "E084"):  # a sala inteira: EDITAR a câmera única, nunca criar outra (revisor 14/12)
             objs = re.search(r"ANEXAR (.*?) · salvar", c["obs"]).group(1).split(" + ")[1:]
-            c["obs"] = f"ABRIR CE08-R · EDITAR (clicar na imagem → 'O que você quer mudar?') · ANEXAR {' + '.join(objs)} · salvar como rp5-E021g"
+            c["obs"] = f"ABRIR CE08-R · EDITAR (clicar na imagem → 'O que você quer mudar?') · ANEXAR {' + '.join(objs)} · salvar como rp5-{c['codigo']}"
         pl = planta(lg)
         if pl:
             c["obs"] = c["obs"].replace(" · salvar como", f" + {pl} · salvar como")
