@@ -1,0 +1,20 @@
+{"titulo": "SALA DE RECURSOS (AEE) — PLANTA BAIXA — esc. 1:50",
+ "largura": 6.0, "profundidade": 5.0, "frente_aberta": true,
+ "aberturas": [
+  {"tipo": "porta", "parede": "fundo", "inicio": 0.9, "largura": 0.9, "rotulo": "PORTA"},
+  {"tipo": "janela", "parede": "direita", "inicio": 0.7, "largura": 1.1, "rotulo": "JANELA"},
+  {"tipo": "janela", "parede": "direita", "inicio": 2.6, "largura": 1.3, "rotulo": "JANELA"}],
+ "objetos": [
+  {"tipo": "tapete", "x": 3.0, "y": 2.2, "w": 2.8, "h": 2.2},
+  {"tipo": "retangulo", "x": 0.0, "y": 0.35, "w": 0.4, "h": 1.0, "rotulo": ""},
+  {"tipo": "retangulo", "x": 2.4, "y": 0.0, "w": 2.5, "h": 0.4, "rotulo": "ESTANTES BAIXAS"},
+  {"tipo": "retangulo", "x": 0.65, "y": 2.3, "w": 0.75, "h": 1.5, "rotulo": "MESA", "gavetas": "o"},
+  {"tipo": "cadeira", "x": 0.33, "y": 3.05, "lado": "o"},
+  {"tipo": "cadeira", "x": 1.72, "y": 2.65, "lado": "l"},
+  {"tipo": "cadeira", "x": 1.72, "y": 3.45, "lado": "l"},
+  {"tipo": "circulo", "x": 4.4, "y": 3.3, "r": 0.55, "rotulo": "MESINHA"},
+  {"tipo": "cadeira", "x": 4.4, "y": 2.45, "lado": "n", "pequena": true},
+  {"tipo": "cadeira", "x": 4.4, "y": 4.15, "lado": "s", "pequena": true},
+  {"tipo": "cadeira", "x": 3.55, "y": 3.3, "lado": "o", "pequena": true},
+  {"tipo": "cadeira", "x": 5.25, "y": 3.3, "lado": "l", "pequena": true}],
+ "camera": {"x": 3.0, "y": 5.7, "mira": [3.0, 0.0]}}
