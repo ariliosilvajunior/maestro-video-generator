@@ -166,7 +166,8 @@ def elenco(nomes, cao):
         t += (" Each door sheet (PExxS) shows that puppet STANDING (left) and SEATED (right) next to the same blue door: keep EXACTLY those "
               "proportions — STANDING: " + "; ".join(em_pe) + "; SEATED: " + "; ".join(sent) + ". Seated people are LOW — a seated "
               "adult's head is only about half-way up a door. Never invent anyone else, never change a face or hair. Never draw the red "
-              "dashed line, the labels or the white background of the sheets. FACE (most important): for each person, copy the FACE, nose, "
+              "dashed line, the labels or the white background of the sheets. The blue door in the door sheets is only a height ruler — "
+              "NEVER draw it in the scene: the room keeps ONLY its own doors, in the same place and color as in the place image. FACE (most important): for each person, copy the FACE, nose, "
               "hair and clothes from the big character sheet (PExx) and the HEIGHT from the door sheet (PExxS) when there is one.")
     return t, fichas
 
