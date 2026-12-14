@@ -1072,7 +1072,13 @@
  "teaser_proximo": {
   "episodio": "rp-ep05",
   "prefixo": "rp5-",
-  "cenas": [],
+  "cenas": [
+   "E002",
+   "E003",
+   "E013",
+   "E014",
+   "E058"
+  ],
   "pasta": "1wvF151C_CV8GMTcd4rj2hO3E-HG8jA2k"
  },
  "creditos": [

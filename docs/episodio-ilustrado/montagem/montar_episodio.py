@@ -379,11 +379,15 @@ def video(ep):
                 # pode pular o começo (ep['inicio_clipe'] = {cena: segundos}).
                 pula = float(ep.get('inicio_clipe', {}).get(plano[k]['codigo'], 0) or 0)
                 dc = max(dc - pula, 0.5)
+                # 14/12/2026 (revisor do Ep03, E067): clipe que muda de plano no fim pode parar antes (ep['fim_clipe'] = {cena: segundo}).
+                fim = float(ep.get('fim_clipe', {}).get(plano[k]['codigo'], 0) or 0)
+                if fim:
+                    dc = max(min(dc, fim - pula), 0.5)
                 lento = min(2.0, max(1.0, d / max(dc, 0.5)))
                 resto = max(0.0, d - dc * lento) + 0.5
                 fc = (f"[0:v]fps={FPS},scale={W}:{H}:flags=lanczos,{fechado}setpts={lento:.4f}*(PTS-STARTPTS),fps={FPS},"
                       f"tpad=stop_mode=clone:stop_duration={resto:.3f},trim=0:{d:.3f},setpts=PTS-STARTPTS,{_kb(d, k, 0.14)},format=yuv420p[v]")
-                run(['ffmpeg', '-v', 'error', '-y'] + (['-ss', f'{pula:.2f}'] if pula else []) + ['-i', src, '-filter_complex', fc, '-map', '[v]', '-an', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', s])
+                run(['ffmpeg', '-v', 'error', '-y'] + (['-ss', f'{pula:.2f}'] if pula else []) + (['-t', f'{dc:.2f}'] if fim else []) + ['-i', src, '-filter_complex', fc, '-map', '[v]', '-an', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', s])
         if not os.path.exists(out):
             from concurrent.futures import ThreadPoolExecutor
             with ThreadPoolExecutor(2) as ex:  # cada ffmpeg já usa ~2 núcleos

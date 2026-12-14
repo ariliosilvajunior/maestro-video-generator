@@ -152,7 +152,7 @@ ep = {
     'frases': {'frase_tedio': ['Esse menino está é morrendo de tédio.', [250, 240, 220], 2.6],
                'frase_primeira': ['A primeira página inteira.', [86, 202, 201], 2.4],
                'frase_bom': ['"Em que esse menino é bom?"', [140, 180, 255], 2.8]},
-    'recortes': {'E067': 'crop=iw*0.62:ih*0.62:iw*0.36:ih*0.30', 'E080': 'crop=iw*0.56:ih*0.56:iw*0.43:ih*0.22'},  # revisor 14/12: quem sumiu na emenda fica fora do quadro
+    'recortes': {'E067': 'crop=iw*0.62:ih*0.62:iw*0.36:ih*0.30', 'E080': 'crop=iw*0.42:ih*0.56:iw*0.57:ih*0.22'},  # revisor 14/12: quem sumiu na emenda fica fora do quadro
     'como_imagem': ['E048'],  # E048 sem vídeo (escolha do dono): imagem parada + câmera
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E008', 'E016', 'E030', 'E039', 'E051', 'E060', 'E076', 'E083', 'E089', 'E097', 'E107', 'E109')},
     'abertura': {'depois_do_bloco': achar('E007') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
@@ -189,7 +189,8 @@ ep['cortes'] = {'E008': 51.5, 'E009': 56.5, 'E010': 61.0, 'E011': 72.5,
                 'E080': 523.99, 'E081': 535.89, 'E087': 564.09, 'E088': 575.99,
                 'E106': 700.15, 'E105': 706.11, 'E107': 713.66, 'E108': 725.61, 'E109': 737.61, 'E110': 749.31,
                 'E111': 752.38, 'E113': 754.41, 'E112': 760.61}  # 14/12: -0,31 s depois do bloco 31 e -0,19 s depois do 81 (áudio refeito: bolinha vermelha)
-ep['inicio_clipe'] = {'E025': 1.8, 'E064': 1.8}  # 14/12 (revisor): pula o começo em que a sala/oficina aparece sem quem estava nela
+ep['inicio_clipe'] = {'E025': 1.8, 'E064': 1.8}
+ep['fim_clipe'] = {'E067': 3.1}  # 14/12 (revisor rodada 4): o clipe muda para um close do Léo com outro rosto aos 3,2 s  # 14/12 (revisor): pula o começo em que a sala/oficina aparece sem quem estava nela
 ep['transicoes'].pop('E109', None)  # E109 entra no fim da lição (falta cena nova) — fusão simples, não escurece no meio da frase
 json.dump(ep, open(os.path.join(AQ, 'rp-ep03.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]

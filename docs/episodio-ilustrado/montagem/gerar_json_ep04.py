@@ -46,7 +46,7 @@ ep = {
     'recortes': {}, 'como_imagem': [],
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E012', 'E021', 'E035', 'E050', 'E068', 'E080', 'E092')},
     'abertura': {'depois_do_bloco': achar('E012') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
-    'teaser_proximo': {'episodio': 'rp-ep05', 'prefixo': 'rp5-', 'cenas': [], 'pasta': '1wvF151C_CV8GMTcd4rj2hO3E-HG8jA2k'},
+    'teaser_proximo': {'episodio': 'rp-ep05', 'prefixo': 'rp5-', 'cenas': ['E002', 'E003', 'E013', 'E014', 'E058'], 'pasta': '1wvF151C_CV8GMTcd4rj2hO3E-HG8jA2k'},
     'creditos': ['A RUA DE PEDRA', 'Episódio 4 — A menina da mala', '', 'Criado e narrado por', 'PROF. ARILIO', '', 'Uma produção', 'RECURSOS COGNITIVOS', '',
                  'Personagens', 'Rosa', 'Dona Sônia', 'Léo', 'Faísca', 'Prof.ª Helena', 'Prof.ª Regina', 'Davi', 'Tomé', 'Rogério',
                  'Caio e a turma', '', 'Música original', 'Trilhas da Rua de Pedra', '', 'Imagens e animação',
