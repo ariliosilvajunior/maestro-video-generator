@@ -57,3 +57,9 @@ tamanho, porta e janelas mudando. Por isso:
   nunca pedindo "a mesma sala vista de outro lugar".
 - Detalhe/close: só de rosto, mão ou objeto em cima da mesa — enquadramento fechado que não mostra parede, porta ou janela.
 - CE08-P, CE08-MA, CE08-MB, CE08-MC estão canceladas. A reforma (piso, pintura, estante) também é uma EDIÇÃO da CE08-M.
+
+## A porta da sala é MARROM (dono, 14/12/2026)
+A porta da sala de recursos é de madeira MARROM, com batente de madeira escura. O Kit antigo (CE08, CE08-G, CE08-H, CE08-I e CE08-M) saiu com a porta AZUL. Isso foi erro meu. A CE08-G ainda pôs a câmera colada na porta, e por isso apareceu uma beirada azul na frente, na E044 do Ep03.
+- K280 (CE08-M) e K281 (CE08-H) refazem só a porta, que passa a ser marrom. Os textos do Ep05 já falam em "brown wooden door".
+- A porta azul das fichas de altura (PExxS) serve só de régua de altura e nunca entra na cena.
+- Nunca pôr a câmera colada numa porta ou parede: a beirada dela entra no quadro como uma "outra porta".
