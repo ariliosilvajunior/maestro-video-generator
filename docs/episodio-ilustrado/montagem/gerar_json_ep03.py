@@ -165,7 +165,7 @@ ab = ep['abertura']['depois_do_bloco'] + 1
 ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.1},
                  {'arquivo': 'nome_Regina', 'bloco': achar('E008'), 'pos': 0.2},
                  {'arquivo': 'nome_Leo', 'bloco': achar('E009'), 'pos': 0.1},
-                 {'arquivo': 'nome_Helena', 'bloco': achar('E038'), 'pos': 0.3},
+                 {'arquivo': 'nome_Helena', 'bloco': achar('E038'), 'pos': 0.62},
                  {'arquivo': 'frase_tedio', 'bloco': achar('E038') + 1, 'pos': 0.5},
                  {'arquivo': 'frase_primeira', 'bloco': achar('E047') + 1, 'pos': 0.3},
                  {'arquivo': 'nome_Rogerio', 'bloco': achar('E064'), 'pos': 0.1},
@@ -183,11 +183,12 @@ for t in MESCLAR:
             b['cenas'] = list(t)
 # 14/12/2026 (revisor): cortes a dedo onde a divisão por igual punha a imagem antes/depois da fala (segundos do áudio aprovado)
 ep['cortes'] = {'E008': 51.5, 'E009': 56.5, 'E010': 61.0, 'E011': 72.5,
-                'E034': 190.0, 'E035': 196.5, 'E036': 202.0, 'E037': 209.0, 'E038': 218.5,
+                'E034': 190.0, 'E035': 196.5, 'E036': 202.0, 'E037': 206.5, 'E038': 218.5,
                 'E053': 329.4, 'E054': 334.6, 'E055': 346.3, 'E073': 471.97, 'E074': 483.9, 'E075': 491.0,
                 'E080': 524.3, 'E081': 536.2, 'E087': 564.4, 'E088': 576.3,
                 'E106': 700.34, 'E105': 706.3, 'E107': 713.85, 'E108': 725.8, 'E109': 737.8, 'E110': 749.5,
-                'E111': 752.57, 'E113': 756.5, 'E112': 760.8}
+                'E111': 752.57, 'E113': 754.6, 'E112': 760.8}
+ep['inicio_clipe'] = {'E025': 1.8, 'E064': 1.8}  # 14/12 (revisor): pula o começo em que a sala/oficina aparece sem quem estava nela
 ep['transicoes'].pop('E109', None)  # E109 entra no fim da lição (falta cena nova) — fusão simples, não escurece no meio da frase
 json.dump(ep, open(os.path.join(AQ, 'rp-ep03.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]
