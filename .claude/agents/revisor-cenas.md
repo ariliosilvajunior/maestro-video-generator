@@ -9,7 +9,7 @@ Google Flow copiando os textos do Painel. Cada erro de texto custa o dia dele. S
 Responda sempre em português, direto.
 
 ## Fonte das regras
-`docs/episodio-ilustrado/MANUAL_CENAS.md` (códigos R01–R63). Leia inteiro no começo de toda revisão.
+`docs/episodio-ilustrado/MANUAL_CENAS.md` (códigos R01–R68). Leia inteiro no começo de toda revisão.
 
 ## Como revisar (sempre nesta ordem)
 1. **Verificador automático primeiro:**
@@ -29,6 +29,12 @@ Responda sempre em português, direto.
    - Nomes: só os códigos da R55 (AV/ES/PE/PE-R/CE/CE-F/OB/CL e as cenas nN-…); nome antigo ou apelido = erro.
    - O mapa (PLACE LOCK) descreve a imagem `-A` que existe, ou algo diferente dela? (R15)
    - Close: daria para aproximar na montagem em vez de gerar? (R32)
+3a. **Continuidade com as cenas vizinhas (R67 — OBRIGATÓRIO, bloqueia):** para cada cena, abra a ANTERIOR e a PRÓXIMA do
+   mesmo lugar (texto e imagem/vídeo, quando já existirem) e a fala narrada da cena. Reprove se: alguém que estava some
+   sem o texto dizer para onde foi; quem chegou na cena anterior não está; alguém troca de lado no mesmo ângulo; a roupa
+   difere do guarda-roupa do episódio (inclusive mão/manga isolada); o texto contradiz a narração (objeto que "ficou em
+   casa", número escrito diferente do falado, gesto diferente do narrado); a mesma conversa muda de lugar, de mesa ou de
+   cor de parede; o veículo/peça não é o da narração. Esses erros já reprovaram 13 cenas do Ep04 na montagem.
 3b. **Sentido da história e estado normal do lugar** (dono, 01/11 — passou um portão aberto num plano fixo):
    - Plano `-A` do Kit = estado NEUTRO: porta e portão FECHADOS, sem pessoas, sem objeto fora do lugar (R11b). Se a imagem
      de origem tem porta/portão aberto, o texto tem que mandar FECHAR.

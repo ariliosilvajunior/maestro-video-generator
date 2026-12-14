@@ -358,8 +358,7 @@
   {
    "tipo": "N",
    "cenas": [
-    "E029",
-    "E030"
+    "E029"
    ],
    "texto": "[warm] A professora Regina arrumou uma carteira nova na frente, do lado da janela. E a turma do Davi ganhou mais uma."
   },
@@ -962,7 +961,8 @@
  ],
  "titulo_card": {
   "titulo": "A Rua de Pedra",
-  "subtitulo": "Episódio 4  ·  A menina da mala"
+  "subtitulo": "Episódio 4  ·  A menina da mala",
+  "dur": 3.7
  },
  "cartoes": {
   "nome_Rosa": [
@@ -990,25 +990,33 @@
   "frase_entendo": [
    "\"Eu entendo tudo.\"",
    [
-    140,
-    180,
-    255
+    250,
+    240,
+    220
    ],
-   2.6
+   2.6,
+   104,
+   true
   ]
  },
- "recortes": {},
+ "recortes": {
+  "E017": "crop=iw*0.55:ih*0.55:iw*0.45:ih*0.42",
+  "E023": "crop=iw*0.4:ih*0.4:iw*0.6:ih*0.25",
+  "E044": "crop=iw*0.7:ih*0.7:iw*0.15:ih*0.04",
+  "E065": "crop=iw*0.4:ih*0.4:iw*0.12:ih*0.3",
+  "E092": "crop=iw*0.45:ih*0.45:iw*0.42:ih*0.05"
+ },
  "como_imagem": [],
  "motion": [
   {
    "arquivo": "titulo",
    "bloco": 10,
-   "pos": 0.1
+   "pos": 0.0
   },
   {
    "arquivo": "nome_Rosa",
-   "bloco": 0,
-   "pos": 0.3
+   "bloco": 1,
+   "pos": 0.49
   },
   {
    "arquivo": "nome_Helena",
@@ -1022,8 +1030,8 @@
   },
   {
    "arquivo": "frase_entendo",
-   "bloco": 57,
-   "pos": 0.3
+   "bloco": 56,
+   "pos": 0.1
   }
  ],
  "luz": [

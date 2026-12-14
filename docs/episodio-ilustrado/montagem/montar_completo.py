@@ -94,7 +94,7 @@ def teaser(out):
     s = 'NO PRÓXIMO EPISÓDIO DA RUA DE PEDRA…'; d.text(((M.W - d.textlength(s, font=f)) / 2, M.H - 85), s, font=f, fill=(250, 240, 220)); tx.save(D + 'teaser_txt.png')
     m8 = os.path.join(M.AQUI, 'musica', 'M8.mp3')
     run(['ffmpeg', '-v', 'error', '-y', '-i', D + 'teaser_v.mp4', '-i', D + 'teaser_txt.png', '-i', m8, '-filter_complex',
-         '[0:v][1:v]overlay=0:0[v];[2:a]atrim=0:30,asetpts=PTS-STARTPTS,volume=0.6[a0]', '-map', '[v]', '-map', '[a0]', '-shortest',
+         f'[0:v][1:v]overlay=0:0,fade=t=out:st={2.6*len(partes)-1.0:.2f}:d=1.0[v];[2:a]atrim=0:30,asetpts=PTS-STARTPTS,volume=0.6,afade=t=out:st={2.6*len(partes)-1.2:.2f}:d=1.2[a0]', '-map', '[v]', '-map', '[a0]', '-shortest',
          '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', out])
 
 

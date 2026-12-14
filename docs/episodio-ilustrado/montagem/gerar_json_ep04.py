@@ -39,11 +39,17 @@ ep = {
     'chave': 'rp-ep04', 'titulo': 'A Rua de Pedra — Episódio 4: A menina da mala', 'prefixo': 'rp4-',
     'pasta_cenas': '1JMAp2j92TckvnitrUoBhe9fklW3eqmQV', 'pasta_entrega': '11fgoxyHLP780WNwyTZpgZlQfuiIGWTpD',
     'voz_narrador': ep1['voz_narrador'], 'sfx': sfx, 'blocos': blocos, 'musica': musica,
-    'titulo_card': {'titulo': 'A Rua de Pedra', 'subtitulo': 'Episódio 4  ·  A menina da mala'},
+    'titulo_card': {'titulo': 'A Rua de Pedra', 'subtitulo': 'Episódio 4  ·  A menina da mala', 'dur': 3.7},  # sai no corte do E012
     'cartoes': {'nome_Rosa': ['Rosa', 'a menina do trem', 'Rosa'], 'nome_Sonia': ['Dona Sônia', 'a tia da Rosa', 'Sonia'],
                 'nome_Helena': ['Helena', 'sala de recursos', 'Helena'], 'nome_Regina': ['Prof.ª Regina', 'professora da turma', 'Regina']},
-    'frases': {'frase_entendo': ['"Eu entendo tudo."', [140, 180, 255], 2.6]},
-    'recortes': {}, 'como_imagem': [],
+    'frases': {'frase_entendo': ['"Eu entendo tudo."', [250, 240, 220], 2.6, 104, True]},  # maior, creme sobre faixa azul
+    'recortes': {  # revisor 14/12: quem sumiu na emenda fica fora do quadro
+        'E017': 'crop=iw*0.55:ih*0.55:iw*0.45:ih*0.42',   # só o Faísca com a fita e a porta (sofá vazio fora)
+        'E023': 'crop=iw*0.4:ih*0.4:iw*0.6:ih*0.25',      # as janelas das vizinhas (rua vazia fora)
+        'E044': 'crop=iw*0.7:ih*0.7:iw*0.15:ih*0.04',     # sem a manga vermelha
+        'E065': 'crop=iw*0.4:ih*0.4:iw*0.12:ih*0.3',      # só a Dona Sônia sentada no chão
+        'E092': 'crop=iw*0.45:ih*0.45:iw*0.42:ih*0.05'},  # só o rosto da Sônia
+    'como_imagem': [],
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E012', 'E021', 'E035', 'E050', 'E068', 'E080', 'E092')},
     'abertura': {'depois_do_bloco': achar('E012') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
     'teaser_proximo': {'episodio': 'rp-ep05', 'prefixo': 'rp5-', 'cenas': ['E002', 'E003', 'E013', 'E014', 'E058'], 'pasta': '1wvF151C_CV8GMTcd4rj2hO3E-HG8jA2k'},
@@ -53,11 +59,11 @@ ep = {
                  'Bonecos de feltro em stop-motion digital', '', 'Montagem', 'Recursos Cognitivos', '', 'Até o próximo episódio.'],
 }
 ab = ep['abertura']['depois_do_bloco'] + 1
-ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.1},
-                 {'arquivo': 'nome_Rosa', 'bloco': achar('E002'), 'pos': 0.3},
+ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.0},
+                 {'arquivo': 'nome_Rosa', 'bloco': achar('E002') + 1, 'pos': 0.49},  # ~7,3 s: entra com a Rosa na tela (E002)
                  {'arquivo': 'nome_Helena', 'bloco': achar('E003'), 'pos': 0.1},
                  {'arquivo': 'nome_Sonia', 'bloco': achar('E006'), 'pos': 0.2},
-                 {'arquivo': 'frase_entendo', 'bloco': next(i for i, b in enumerate(blocos) if 'Eu entendo tudo' in b.get('texto', '')) + 1, 'pos': 0.3}]
+                 {'arquivo': 'frase_entendo', 'bloco': next(i for i, b in enumerate(blocos) if 'Eu entendo tudo' in b.get('texto', '')), 'pos': 0.1}]  # junto com a fala
 ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
 # 14/12/2026: trechos longos com UMA cena só passam de 12 s (vira foto parada). Dividem o tempo com a cena vizinha, na ordem.
 MESCLAR = [('E009', 'E010', 'E011'), ('E016', 'E017', 'E018'), ('E023', 'E023b'), ('E093', 'E094', 'E095')]
@@ -65,6 +71,9 @@ for t in MESCLAR:
     for b in blocos:
         if b['cenas'] and set(b['cenas']) <= set(t):
             b['cenas'] = list(t)
+# 14/12 (revisor): E030 tirada — a Regina pulava da porta para o quadro-negro no mesmo ângulo (e era imagem parada)
+for b in blocos:
+    b['cenas'] = [c for c in b['cenas'] if c != 'E030']
 json.dump(ep, open(os.path.join(AQ, 'rp-ep04.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]
 print(len(blocos), 'blocos', len(dict.fromkeys(cen)), 'cenas | abertura depois do bloco', ep['abertura']['depois_do_bloco'],

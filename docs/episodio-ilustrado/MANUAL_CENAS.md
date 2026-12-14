@@ -419,3 +419,37 @@ acrescente-a ao inventário daquela planta lá também.
 - Nenhum personagem repete a roupa dos 2 episódios anteriores (`python3 scripts/guarda_roupa.py N` mostra "repetidas: []").
 - Ficam sempre (marca, não roupa): óculos redondos e lenço verde-água da Helena, fita métrica da Sônia, colar de contas da Regina, macacão do Rogério na oficina (a camisa muda).
 - Episódio com vários dias pode trocar de roupa no dia seguinte; nunca no meio do mesmo dia.
+
+## R67 — Continuidade entre cenas vizinhas: quem está fica, o que muda é dito (dono, 14/12/2026 — "aprenda com os erros")
+O revisor da montagem do Ep04 reprovou 13 cenas pelos MESMOS tipos de erro. Antes de escrever o texto de uma cena, leia a
+cena ANTERIOR e a PRÓXIMA do mesmo lugar e confira cada item. Vale para quem escreve e para o revisor-cenas (bloqueia).
+1. **Ninguém some no corte.** Quem estava na cena anterior do mesmo lugar e ângulo continua no quadro, no mesmo lugar
+   (Ep04: a Rosa sumia do sofá no E017, da rua no E023, da mesa no E065, do lado da Sônia no E092; a Rosa e a Helena
+   sumiam da plataforma no E006). Para tirar alguém, o texto diz para onde a pessoa foi, ou o plano fecha em outra pessoa.
+2. **Quem chegou fica.** Personagem ou bicho que entra numa cena (Léo e Faísca no E006/E007) está nas cenas seguintes da
+   mesma conversa (E008–E011), mesmo calado, até o texto dizer que saiu.
+3. **A pessoa não troca de lado.** No mesmo ângulo, quem estava na porta não aparece no quadro-negro no corte seguinte
+   (Regina, E029→E030). Mudou de lugar: uma cena mostra o caminho.
+4. **Roupa igual o episódio inteiro.** Cada cena repete a roupa do guarda-roupa do episódio para TODA pessoa do elenco,
+   inclusive nas mãos que aparecem sozinhas (manga vermelha no lugar do suéter amarelo do Davi, E044; Tomé de suéter liso, E042).
+5. **O texto não contradiz a narração.** Antes de enviar, leia a fala narrada daquela cena:
+   - objeto que a narração tira (a mala "ficou em casa", E027/E037) é proibido por escrito no texto, sem usar a palavra do objeto;
+   - número, palavra ou conta que a narração fala é o que aparece escrito (quadro com "2+3=5" quando a pergunta é "7 + 5", E033);
+   - gesto narrado é o gesto desenhado ("sinal com a mão", e não um aro, E042);
+   - "de mãos dadas" na narração = de mãos dadas no texto.
+6. **Mesma conversa, mesmo lugar e mesma mesa.** Cenas seguidas da mesma conversa usam a MESMA imagem de lugar (ou um
+   ângulo do Kit que mostre a mesma mesa). Nunca outro ângulo com móvel diferente (mesa redonda virou retangular, E071;
+   paredes brancas no lugar da sala amarela, E093).
+7. **Veículo e lugar certos.** "Subir na Maria-Fumaça" = cabine da locomotiva preta e vermelha, nunca o vagão de
+   passageiros azul (E083). O texto nomeia a peça e diz o que ela NÃO é.
+8. **Cena seguinte em outro lugar?** Se a narração não diz que mudou de lugar, a cena fica no mesmo lugar da anterior
+   (E083 pulava da oficina para a plataforma).
+
+## R68 — Montagem: texto na tela no segundo certo (dono, 14/12/2026)
+- **Cartão de nome** só entra com a pessoa visível na imagem. O bloco 0 da cena pode ser só efeito sonoro: conferir o
+  segundo no quadro, não só o número do bloco (o cartão "Rosa" caiu sobre a estação vazia, Ep04).
+- **Frase em destaque** entra junto com a fala (não depois), sai antes do corte da cena e é legível: letra grande, creme
+  sobre faixa azul, nunca azul-claro sobre fundo claro.
+- **Título do episódio** termina no corte da cena em que entra; nunca cai sobre a cena seguinte.
+- **Fim do vídeo:** fade de ~1 s na imagem e no som, nunca corte seco.
+- **Cena com gente sumindo e sem crédito para refazer:** recorte fechado em quem ficou (`recortes`), olhando o quadro.

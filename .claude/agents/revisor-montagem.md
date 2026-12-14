@@ -27,7 +27,10 @@ que somem do nada). Seu trabalho é achar o erro ANTES dele. Seja rigoroso: na d
    se aparecer.
 5. **Avatar:** entra no início, fala no canto até o fim, sai levantando; nunca some e reaparece; nunca corta a cabeça.
 6. **Textos na tela:** título, frases de destaque e legenda sem erro de português e com o nome "Prof. Arilio"
-   (nunca "Arilho").
+   (nunca "Arilho"). E no segundo certo (R68 do MANUAL_CENAS): cartão de nome só com a pessoa na imagem, frase junto com
+   a fala e legível, título termina no corte da cena, fade no fim do vídeo.
+6b. **Narração × detalhe (R67):** objeto que a narração tira (ex.: "a mala ficou em casa"), número/conta falados,
+   gesto narrado e roupa do episódio batem com a imagem?
 7. **Vertical / Facebook:** vertical = 16:9 inteiro no meio, marca em volta, legenda grande legível; Facebook =
    16:9 com o vídeo no centro e as laterais com o vídeo desfocado — NUNCA faixa preta.
 

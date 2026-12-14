@@ -191,10 +191,10 @@ def motion(ep):
                 d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=tuple(int(c * a * 0.8) for c in cor))
             yield im.filter(ImageFilter.GaussianBlur(60)).resize((W, H))
 
-    def titulo(tit, sub):
+    def titulo(tit, sub, dur=5.2):  # 14/12: dur — o título sai no corte da cena (revisor Ep04: caía em cima da cena seguinte)
         f1, f2 = ImageFont.truetype(FB, 150), ImageFont.truetype(FR, 54); larg = [f1.getlength(c) for c in tit]; x0 = (W - sum(larg)) / 2
-        for i in range(int(5.2 * FPS)):
-            t = i / FPS; im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); sai = 1 - ease((t - 4.6) / 0.6); x = x0
+        for i in range(int(dur * FPS)):
+            t = i / FPS; im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); sai = 1 - ease((t - dur + 0.6) / 0.6); x = x0
             for k, c in enumerate(tit):
                 p = ease((t - k * 0.07) / 0.5) * sai
                 if p > 0:
@@ -223,13 +223,16 @@ def motion(ep):
             d.text((x + 205, H - 270), nome, font=f1, fill=CREME + (a,)); d.text((x + 207, H - 190), papel, font=f2, fill=AQUA + (a,))
             yield im
 
-    def frase(txt, cor, dd):
-        tam = 78
+    def frase(txt, cor, dd, tam=78, faixa=False):
+        # 14/12: tam/faixa opcionais (revisor Ep04: frase pequena, clara sobre fundo claro, quase não se lia)
         while ImageFont.truetype(FB, tam).getlength(txt) > W - 200:
             tam -= 4
         f = ImageFont.truetype(FB, tam); pal = txt.split(' ')
         for i in range(int(dd * FPS)):
             t = i / FPS; im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); sai = 1 - ease((t - dd + 0.4) / 0.4); x = (W - f.getlength(txt)) / 2
+            if faixa:
+                pf = ease(t / 0.3) * sai; lw = f.getlength(txt)
+                d.rounded_rectangle([x - 50, H - 250, x + lw + 50, H - 230 + tam + 45], radius=40, fill=NAVY + (int(190 * pf),))
             for k, w in enumerate(pal):
                 p = ease((t - k * 0.18) / 0.35) * sai
                 if p > 0:
@@ -241,13 +244,13 @@ def motion(ep):
     if not os.path.exists(D + 'luz.mp4'):
         _gravar(D + 'luz.mp4', luz, True)
     if not os.path.exists(D + 'titulo.mov'):
-        _gravar(D + 'titulo.mov', lambda: titulo(ep['titulo_card']['titulo'], ep['titulo_card']['subtitulo']))
+        _gravar(D + 'titulo.mov', lambda: titulo(ep['titulo_card']['titulo'], ep['titulo_card']['subtitulo'], ep['titulo_card'].get('dur', 5.2)))
     for k, (nome, papel, rosto) in ep.get('cartoes', {}).items():
         if not os.path.exists(D + k + '.mov'):
             _gravar(D + k + '.mov', lambda nome=nome, papel=papel, rosto=rosto: cartao(nome, papel, rosto))
-    for k, (txt, cor, dd) in ep.get('frases', {}).items():
+    for k, (txt, cor, dd, *extra) in ep.get('frases', {}).items():
         if not os.path.exists(D + k + '.mov'):
-            _gravar(D + k + '.mov', lambda txt=txt, cor=cor, dd=dd: frase(txt, cor, dd))
+            _gravar(D + k + '.mov', lambda txt=txt, cor=cor, dd=dd, extra=extra: frase(txt, cor, dd, *extra))
 
 
 # ---------------------------------------------------------------- vídeo
