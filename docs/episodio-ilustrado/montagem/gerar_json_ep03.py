@@ -172,6 +172,15 @@ ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.1},
                  {'arquivo': 'nome_Marta', 'bloco': achar('E085'), 'pos': 0.1},
                  {'arquivo': 'frase_bom', 'bloco': achar('E108'), 'pos': 0.6}]
 ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
+# 14/12/2026: a montagem travou — 9 trechos longos com UMA cena só (clipe de 4 s vai no máximo a 12 s na tela). Sem cena
+# nova no Flow, o trecho longo divide o tempo com a cena vizinha, sempre na ordem da história (nada repete, nada volta).
+MESCLAR = [('E008', 'E009', 'E010', 'E011'), ('E034', 'E035', 'E036', 'E037', 'E038'), ('E053', 'E054', 'E055'),
+           ('E063', 'E064', 'E065'), ('E073', 'E074', 'E075'), ('E080', 'E081'), ('E087', 'E088'),
+           ('E105', 'E106', 'E107'), ('E108', 'E109', 'E110'), ('E111', 'E113', 'E112')]
+for t in MESCLAR:
+    for b in blocos:
+        if b['cenas'] and set(b['cenas']) <= set(t):
+            b['cenas'] = list(t)
 json.dump(ep, open(os.path.join(AQ, 'rp-ep03.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]
 falta = [f'E{i:03d}' for i in range(1, 114) if f'E{i:03d}' not in cen]

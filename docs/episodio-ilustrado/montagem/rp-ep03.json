@@ -193,20 +193,27 @@
   {
    "tipo": "N",
    "cenas": [
-    "E008"
+    "E008",
+    "E009",
+    "E010",
+    "E011"
    ],
    "texto": "[amused] Bilhete número quarenta e sete."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E008"
+    "E008",
+    "E009",
+    "E010",
+    "E011"
    ],
    "texto": "[amused] \"Senhora mãe. O Léo levantou da carteira vinte e duas vezes hoje. Apontou o lápis até sumir o lápis. E respondeu a pergunta antes de eu terminar de perguntar. Atenciosamente, professora Regina.\""
   },
   {
    "tipo": "N",
    "cenas": [
+    "E008",
     "E009",
     "E010",
     "E011"
@@ -312,20 +319,30 @@
    "cenas": [
     "E034",
     "E035",
-    "E036"
+    "E036",
+    "E037",
+    "E038"
    ],
    "texto": "[excited] O Léo não disse nada. Ele já estava andando. Pegou a vassoura do zelador, amarrou o cabo do rodo na ponta com o próprio cadarço, subiu no banco… e em menos de um minuto, a bola desceu quicando no paralelepípedo."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E037"
+    "E034",
+    "E035",
+    "E036",
+    "E037",
+    "E038"
    ],
    "texto": "[sad] O Léo levou o bilhete número quarenta e oito. \"Subiu no banco. Usou material da escola sem pedir.\""
   },
   {
    "tipo": "N",
    "cenas": [
+    "E034",
+    "E035",
+    "E036",
+    "E037",
     "E038"
    ],
    "texto": "[thoughtful] Mas a Helena ficou olhando. O menino tinha visto o problema, pensado na solução e construído a ferramenta. Tudo antes de os outros terminarem de reclamar."
@@ -333,6 +350,10 @@
   {
    "tipo": "N",
    "cenas": [
+    "E034",
+    "E035",
+    "E036",
+    "E037",
     "E038"
    ],
    "texto": "[whispers] \"Esse menino não é preguiçoso\", ela pensou. \"Esse menino está é morrendo de tédio.\""
@@ -436,27 +457,35 @@
   {
    "tipo": "P:Helena",
    "cenas": [
-    "E053"
+    "E053",
+    "E054",
+    "E055"
    ],
    "texto": "[warmly] Não é bilhete. Eu vim falar bem do seu filho."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E054"
+    "E053",
+    "E054",
+    "E055"
    ],
    "texto": "[whispers] A dona Sônia tirou a agulha da boca. Devagar."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E054"
+    "E053",
+    "E054",
+    "E055"
    ],
    "texto": "[sad] — Bem? Do Léo?"
   },
   {
    "tipo": "N",
    "cenas": [
+    "E053",
+    "E054",
     "E055"
    ],
    "texto": "[warmly] A Helena contou da bola no telhado. Da página lida andando. Falou que existe nome para isso, que tem médico que avalia, que tem jeito de ajudar."
@@ -464,6 +493,8 @@
   {
    "tipo": "N",
    "cenas": [
+    "E053",
+    "E054",
     "E055"
    ],
    "texto": "[serious] A dona Sônia cruzou os braços."
@@ -471,6 +502,8 @@
   {
    "tipo": "N",
    "cenas": [
+    "E053",
+    "E054",
     "E055"
    ],
    "texto": "[serious] — Na minha época, professora, isso se resolvia com vara de marmelo."
@@ -537,13 +570,16 @@
    "tipo": "N",
    "cenas": [
     "E063",
-    "E064"
+    "E064",
+    "E065"
    ],
    "texto": "[warmly] Era o Rogério. O pai do Davi. E do lado dele, sentado num caixote, estava o próprio Davi, que tinha ido junto naquela tarde."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E063",
+    "E064",
     "E065"
    ],
    "texto": "[amused] O Davi tinha encontrado a coisa mais bonita do mundo: uma caixa cheia de parafusos, porcas e arruelas. E estava enfileirando tudo. Do menor para o maior. Perfeitamente reto."
@@ -596,13 +632,16 @@
   {
    "tipo": "N",
    "cenas": [
-    "E073"
+    "E073",
+    "E074",
+    "E075"
    ],
    "texto": "[warmly] E o Léo… o Léo acendeu. Como luzinha de Natal. Os olhos brilhando, o rosto sujo de graxa, falando sem parar. Mas pela primeira vez, todas as palavras estavam no mesmo lugar."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E073",
     "E074",
     "E075"
    ],
@@ -640,20 +679,23 @@
   {
    "tipo": "N",
    "cenas": [
-    "E080"
+    "E080",
+    "E081"
    ],
    "texto": "[warmly] O Rogério viu a dona Sônia. Limpou as mãos no pano. E disse, com as palavras exatas, sem enfeite:"
   },
   {
    "tipo": "P:Rogerio",
    "cenas": [
-    "E080"
+    "E080",
+    "E081"
    ],
    "texto": "[warmly] A senhora é a mãe? Esse menino tem mão de ouro."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E080",
     "E081"
    ],
    "texto": "[sad] A dona Sônia não respondeu. Pôs a mão na boca. E chorou ali mesmo, na porta, de chinelo."
@@ -697,20 +739,23 @@
   {
    "tipo": "N",
    "cenas": [
-    "E087"
+    "E087",
+    "E088"
    ],
    "texto": "[warmly] A Marta dobrou a carta. E segurou a mão dele em cima da mesa."
   },
   {
    "tipo": "P:Marta",
    "cenas": [
-    "E087"
+    "E087",
+    "E088"
    ],
    "texto": "[warmly] Rogério. A gente combinou. Peso, agora, a gente carrega junto."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E087",
     "E088"
    ],
    "texto": "[amused] O Davi, do outro lado da mesa, enfileirava as ervilhas. Do menor para o maior."
@@ -813,13 +858,16 @@
    "tipo": "N",
    "cenas": [
     "E105",
-    "E106"
+    "E106",
+    "E107"
    ],
    "texto": "[warmly] Lá na frente, do lado do Rogério, sujo de graxa, ia o Léo. Acenando para a rua inteira. E na plataforma, a dona Sônia acenava de volta. Com as duas mãos. A oficina não ia mais fechar."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E105",
+    "E106",
     "E107"
    ],
    "texto": "[warmly] Sabe, professor, professora… quase toda sala tem um Léo. Aquele que levanta vinte vezes. Que não termina a tarefa. Que vive com bilhete preso na mochila."
@@ -827,20 +875,25 @@
   {
    "tipo": "N",
    "cenas": [
-    "E108"
+    "E108",
+    "E109",
+    "E110"
    ],
    "texto": "[thoughtful] Às vezes, o que muda tudo não é mais uma bronca. É uma pergunta diferente: \"Em que esse menino é bom?\""
   },
   {
    "tipo": "N",
    "cenas": [
-    "E108"
+    "E108",
+    "E109",
+    "E110"
    ],
    "texto": "[warmly] Deixar o corpo mexer para a cabeça aprender. Trocar o tédio pela dificuldade certa. E procurar o superpoder… antes de procurar o defeito."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E108",
     "E109",
     "E110"
    ],
@@ -850,13 +903,16 @@
    "tipo": "N",
    "cenas": [
     "E111",
-    "E113"
+    "E113",
+    "E112"
    ],
    "texto": "[whispers] Tranças. Vestido azul. Uma mala maior que ela. Ninguém tinha avisado que ela vinha."
   },
   {
    "tipo": "N",
    "cenas": [
+    "E111",
+    "E113",
     "E112"
    ],
    "texto": "[mysterious] A Helena chegou perto e disse \"bom dia\". A menina olhou para ela… e não respondeu. Não respondeu naquele dia. Nem no outro. Nem no outro."
@@ -864,12 +920,16 @@
   {
    "tipo": "G:1.5",
    "cenas": [
+    "E111",
+    "E113",
     "E112"
    ]
   },
   {
    "tipo": "N",
    "cenas": [
+    "E111",
+    "E113",
     "E112"
    ],
    "texto": "[warmly] Isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá."
