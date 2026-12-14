@@ -5,6 +5,14 @@ fica grande numa e pequena na outra… a porta está no lugar errado". A reforma
 em diante, toda cena na sala de recursos segue esta planta** — no texto da cena e no Kit (CE08-P planta, CE08-M e
 ângulos MA, MB, MC). Nada muda de lugar sem o dono pedir.
 
+## Depois da reforma (v3 da narração, dono 14/12)
+- **Piso:** novo, liso, tábuas inteiras de madeira CLARA (nada de assoalho gasto ou tábua solta).
+- **Pintura:** paredes verde-água bem clarinho, com uma faixa azul (no lugar do creme descascado).
+- **Fundo:** estante nova inteira (OB21) com caixas coloridas por área — atenção, memória, linguagem, coordenação — e os
+  brinquedos de estimulação cognitiva que o dono usa (OB22, **espera as fotos do dono**).
+- **Computador (OB20):** em cima da mesa de atendimento, virado para a cadeira da professora. Na montagem, a tela recebe a
+  gravação REAL do sistema com dados de demonstração (nunca aluno real — LGPD).
+
 ## Tamanho
 Sala MÉDIA, retangular, mais larga que funda: cerca de 6 m de largura × 5 m de fundo, pé-direito de uns 3 m.
 Cabe com folga a mesa de atendimento, a mesinha redonda e o corredor entre as duas — nunca sala enorme, nunca apertada.
