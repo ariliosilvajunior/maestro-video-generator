@@ -296,22 +296,22 @@ cena("E041", "Léo distraído olhando o globo na estante", "CE08", "media", "tar
      "Léo has turned in his chair to look at a globe on the shelf; Helena watches him calmly.", "Léo spins the globe with one finger.")
 cena("E042", "Close: o Léo frustrado — 'esqueci onde eu estava'", "CE08", "close", "tarde", ["Léo"], False,
      "Close-up of Léo looking back at the book, lost and frustrated.", "Léo rubs his forehead.")
-cena("E043", "Close: a Helena pega uma bolinha amarela na gaveta", "CE08", "close", "tarde", ["Prof. Helena"], False,
-     "Close-up of Prof. Helena's hand taking a small yellow rubber ball out of a wooden drawer.", "she lifts the yellow ball out of the drawer.")
+cena("E043", "Close: a Helena pega uma bolinha vermelha na gaveta", "CE08", "close", "tarde", ["Prof. Helena"], False,
+     "Close-up of Prof. Helena's hand taking a small RED rubber ball with one thin white stripe out of a wooden drawer.", "she lifts the red ball out of the drawer.")
 cena("E044", "A Helena joga a bolinha para o Léo", "CE08", "media", "tarde", ["Prof. Helena", "Léo"], False,
-     "Helena tosses the small yellow ball gently to Léo, who catches it in surprise.", "the ball goes from Helena's hand to Léo's hands.")
+     "Helena tosses the small red ball gently to Léo, who catches it in surprise.", "the ball goes from Helena's hand to Léo's hands.")
 cena("E045", "Léo lendo andando em volta da mesa, quicando a bolinha", "CE08", "media", "tarde", ["Léo", "Prof. Helena"], False,
-     "Léo WALKS around the table holding the open thin book in one hand and bouncing the yellow ball with the other, reading aloud; Helena sits watching, smiling.",
+     "Léo WALKS around the table holding the open thin book in one hand and bouncing the red ball with the other, reading aloud; Helena sits watching, smiling.",
      "Léo walks around the table bouncing the ball while reading.")
 cena("E046", "Close: o Léo lendo firme, sorrindo", "CE08", "close", "tarde", ["Léo"], False,
-     "Close-up: Léo walking and reading, focused and happy, the yellow ball in his hand.", "his eyes run along the line and he smiles.")
+     "Close-up: Léo walking and reading, focused and happy, the red ball in his hand.", "his eyes run along the line and he smiles.")
 cena("E047", "Close: o Léo vira a página sozinho", "CE08", "close", "tarde", ["Léo"], False,
      "Close-up of Léo's hand turning the page of the thin book by himself.", "he turns the page.")
 cena("E048", "A bolinha foge pela porta azul", "CE08", "media", "tarde", ["Léo", "Prof. Helena"], False,
-     "The yellow ball bounces crookedly away through the open blue door into the corridor; Léo and Helena look after it, surprised.",
+     "The red ball bounces crookedly away through the open blue door into the corridor; Léo and Helena look after it, surprised.",
      "the ball bounces out through the door; both turn their heads.")
 cena("E049", "A bolinha debaixo da mesa da diretora (sem gente)", "CE16", "close", "tarde", [], False,
-     "Close-up under a wooden desk in the school office: the small yellow rubber ball resting in the shadow.", "")
+     "Close-up under a wooden desk in the school office: the small RED rubber ball with one thin white stripe resting in the shadow.", "")
 cena("E050", "Close: a Helena escreve no caderno marrom", "CE08", "close", "tarde", ["Prof. Helena"], False,
      "Close-up of Prof. Helena writing in a brown notebook with a pencil, smiling (only unreadable scribbles).", "her pencil writes a few lines.")
 # 6 — visita da Helena
@@ -413,10 +413,10 @@ cena("E090", "Oficina cheia: Léo, Rogério, Davi, Tomé e o Faísca", "CE40-O",
 cena("E091", "Close: o Faísca com graxa no focinho", "CE40-O", "close", "oficina", [], True,
      "Close-up of Faísca lying under the bench with a black smear of grease on his nose, looking proud.", "Faísca licks his nose.")
 cena("E092", "Sala de aula: o Léo lê EM PÉ no fundo da sala", "CE06-R", "geral", "manha", ["Léo", "Prof. Regina", "Davi", "Clara"], False,
-     "The classroom: at the back of the room Léo stands reading his book with a yellow ball in his hand; Davi and Clara sit at their desks; Regina at the front.",
+     "The classroom: at the back of the room Léo stands reading his book with a red ball in his hand; Davi and Clara sit at their desks; Regina at the front.",
      "Léo reads standing, shifting his weight from foot to foot.")
-cena("E093", "Close: a bolinha amarela nova na mão do Léo", "CE06-R", "close", "manha", ["Léo"], False,
-     "Close-up of a new small yellow rubber ball held tightly in Léo's hand.", "his fingers squeeze the ball.")
+cena("E093", "Close: a bolinha vermelha nova na mão do Léo", "CE06-R", "close", "manha", ["Léo"], False,
+     "Close-up of a new small RED rubber ball with one thin white stripe held tightly in Léo's hand.", "his fingers squeeze the ball.")
 cena("E094", "Léo explica a caldeira para a turma inteira", "CE06-R", "geral", "manha", ["Léo", "Prof. Regina", "Davi", "Kenji", "Alice"], False,
      "Léo stands at the front of the classroom holding a drawing of a steam boiler, explaining; Davi, Kenji and Alice listen with wide eyes; Prof. Regina sits on an adult chair listening.",
      "Léo points to the drawing; the children lean forward.")
@@ -452,9 +452,9 @@ cena("E106", "Close: o Léo sujo de graxa acenando, rindo", "CE40", "close", "ta
      "Close-up of Léo leaning out of the locomotive cabin, waving, grease on his face, laughing.", "Léo waves and laughs.", FESTA)
 # 12 — mensagem
 cena("E107", "A sala de aula vazia no fim da tarde (sem gente)", "CE06-R", "geral", "tarde", [], False,
-     "The empty classroom at the end of the afternoon, golden light on the desks, a small yellow ball on one desk at the back.", "")
+     "The empty classroom at the end of the afternoon, golden light on the desks, a small red ball on one desk at the back.", "")
 cena("E108", "Helena e Léo na sala de recursos com a bolinha", "CE08", "media", "tarde", ["Prof. Helena", "Léo"], False,
-     "In the resource room Prof. Helena and Léo laugh together, Léo tossing the yellow ball from hand to hand, Helena on an adult chair.",
+     "In the resource room Prof. Helena and Léo laugh together, Léo tossing the red ball from hand to hand, Helena on an adult chair.",
      "Léo tosses the ball; Helena laughs.")
 # 13 — gancho do Ep04
 cena("E109", "Domingo: o trem parado na estação (sem gente)", "CE40", "geral", "manha", [], False,
@@ -518,7 +518,7 @@ NOTAS = ("A RUA DE PEDRA · Episódio 03 — O menino que não parava (rascunho 
          "dono; as cenas foram adiantadas a pedido do dono para o Flow não ficar parado). Narração: maestro-video-generator/docs/"
          "episodio-ilustrado/roteiros-estilo-novo/ep03_o-menino-que-nao-parava_narracao_v1.md. Ideia tirada do livro TDAH 2.0 (só a ideia). "
          "HISTÓRIA: o Rogério recebe a carta de que a oficina da estação vai fechar; o Léo (TDAH, bilhete todo dia) acha na oficina a "
-         "'dificuldade certa' e ajuda a consertar a Maria-Fumaça; a Helena descobre que mexer o corpo ajuda o Léo a ler (bolinha amarela); a "
+         "'dificuldade certa' e ajuda a consertar a Maria-Fumaça; a Helena descobre que mexer o corpo ajuda o Léo a ler (bolinha vermelha); a "
          "mãe, Dona Sônia, costureira, ouve pela primeira vez alguém falar bem do filho; festa da padroeira com o trem andando; gancho do Ep04: "
          "desce do trem uma menina que não fala. FICHAS NOVAS no Kit (gerar e APROVAR antes): PE19 Dona Sônia, PE20 Faísca (cachorro), PE21 "
          "Padre Antônio, PE22 menina do trem, CE39 casa do Léo (+CE39-I sala de costura, CE39-Q quarto), CE40 estação com a Maria-Fumaça "
