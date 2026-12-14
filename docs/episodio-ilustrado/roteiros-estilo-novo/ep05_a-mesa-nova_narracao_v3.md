@@ -1,6 +1,6 @@
 # Série "A Rua de Pedra" — Episódio 05 — "A mesa nova" — narração v3 (reforma completa + computador com o sistema)
 
-> ⏳ **v3, 14/12/2026 — ESPERA a aprovação do dono.** v3 (dono, 14/12): a reforma troca também o PISO, a PINTURA e os móveis do
+> ✅ **v3, 14/12/2026 — o dono mandou começar as imagens e vídeos desta narração (14/12).** Cenas refeitas por `scripts/aplicar_ep05_v3.py`: a sala reformada é SEMPRE a câmera única CE08-R (Kit K280). v3 (dono, 14/12): a reforma troca também o PISO, a PINTURA e os móveis do
 > fundo (onde ficam os recursos para trabalhar com o aluno); entra um COMPUTADOR na sala para mostrar o sistema Recursos
 > Cognitivos funcionando (rastreio — nunca "diagnóstico": professor não diagnostica) — gancho para o sistema. Na montagem,
 > a tela do computador recebe a gravação REAL do sistema com dados de demonstração (nunca aluno real — LGPD).
@@ -78,7 +78,7 @@ N: [amused] O Léo girou. Para o lado errado.
 @ E018 E019
 N: [amused] Quem resolveu foi o Davi. Ele olhou a porta, olhou a caixa… e apontou: na diagonal. Passou raspando.
 
-@ E020 E021
+@ E020 E021 E021b E021c E021d E021e E021f E021g
 N: [warm] Lá dentro, a reforma já tinha começado. A mesa velha foi saindo. A mesa de madeira gasta, das pernas soltas, que tinha mudado de lugar umas mil vezes.
 N: [amused] A sala tinha até uma segunda porta, emperrada, que ninguém usava fazia anos. O Rogério fechou de vez e a Helena pendurou um quadro no lugar. Ficou uma porta só: a azul, no fundo.
 N: [warm] O assoalho velho, que rangia e tinha tábua solta, deu lugar a um piso novo, liso, de madeira clara. As paredes descascadas ganharam tinta nova: verde-água bem clarinho, com uma faixa azul.
@@ -106,7 +106,7 @@ N: [softly] O Rogério parou de ler e começou a obedecer o filho.
 @ E031 E032
 N: [warm] Em meia hora, a mesa estava de pé. Retangular, de madeira cor de mel, com uma tábua na frente que esconde as pernas da professora. Encostada na parede da esquerda: a cadeira da Helena do lado da parede, as gavetas do lado dela, e duas cadeiras do outro lado. Uma mesa de atendimento de verdade. E em cima dela, o computador novo.
 
-@ E033 E034
+@ E033 E034 E034b E034c E034d
 N: [thoughtful] E a Helena anotou no caderno marrom uma coisa que ela já desconfiava: o Davi não pensa em palavras. Ele pensa em figuras. As palavras do manual não entravam. O desenho da caixa entrou inteirinho.
 N: [warm] Aí ela ligou o computador novo e passou para o sistema o rastreio que tinha feito com o Davi no papel, no começo do ano. Na hora, o gráfico apareceu, em cores, dizendo a mesma coisa: habilidades visuais lá em cima. Linguagem oral pedindo ajuda.
 N: [amused] Antes, isso era uma pilha de papel na gaveta. Agora estava ali, numa tela só. A Helena riu sozinha: o computador concordava com o caderno marrom.
@@ -223,7 +223,9 @@ N: [softly] No sábado de manhã, a Maria-Fumaça apitou lá embaixo. A Rosa já
 @ E089
 N: [mysterious] Ela apontou na prancha, letra por letra: "Mãe. Hoje."
 
-@ E090
+@ E089b
 N: [warm] E se você quis ver de perto a sala da Helena funcionando, o rastreio, as atividades, os documentos do AEE num lugar só: o sistema que aparece aqui existe de verdade. Foi feito por um professor de AEE, para professores. O link está na descrição.
 N: [warm] Se essa história te tocou, manda para um professor, uma professora, uma família que precisa ouvir isso hoje.
+
+@ E090
 N: [mysterious] Quem desceu daquele trem… isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá.

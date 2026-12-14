@@ -11,6 +11,16 @@ from guarda_roupa import bloco  # 14/12/2026, dono: cada episódio com roupa nov
 ep4.ROUPA = bloco(5)
 R, H_, SO, L, D, T, RG, RO, M = "Rosa", "Prof. Helena", "Dona Sônia", "Léo", "Davi", "Tomé", "Prof. Regina", "Rogério", "Marta"
 VAZ = {}
+ep4.NOVOS_OB = {
+    "OB20": ("computador da sala de recursos", r"desktop computer|computer's screen|computer keyboard|the computer",
+             "the resource room's NEW desktop computer: a simple modern flat monitor on a short stand, a thin keyboard and a mouse, all light grey; "
+             "it always stands on the new desk, facing the teacher's chair; its screen shows only a plain soft-blue glow (never words, numbers or logos)"),
+    "OB21": ("estante nova do fundo", r"new (?:long )?low shelf|NEW (?:long )?low shelf|new shelf",
+             "the resource room's NEW low open shelf unit of light honey wood, waist-high to an adult and as long as three doors are wide, three straight shelves, "
+             "always against the BACK wall beside the door"),
+    "OB22": ("os 8 recursos de estimulação", r"cognitive stimulation materials",
+             "the eight cognitive stimulation materials exactly as in the attached sheet OB22, each one whole and separate, plain, no brands, no text"),
+}
 def vazia(cod, desc, lugar, cam, luz, txt, mov):
     VAZ[cod] = mov
     cena(cod, desc, lugar, cam, luz, [], False, txt, "")
@@ -44,7 +54,7 @@ cena("E010", "Léo comemora de braços para cima", "CE08-I", "media", "manha", [
      "Léo raises his arms; Helena laughs.")
 cena("E011", "Close: Helena lê a segunda parte e fica séria", "CE08-J", "close", "manha", [H_], False,
      "Close-up of Prof. Helena reading the typed sheet of paper again, her smile fading, eyebrows up, serious.", "her eyebrows rise slowly.")
-cena("E012", "Helena olha a sala: como pôr num papel o que uma criança aprendeu?", "CE08-G", "geral", "manha", [H_], False,
+cena("E012", "Helena olha a sala: como pôr num papel o que uma criança aprendeu?", "CE08-I", "geral", "manha", [H_], False,
      "Prof. Helena stands alone in the middle of the resource room holding the typed sheet of paper, looking at the shelves, the round children's table and the old wooden table.",
      "her eyes move slowly across the room.")
 
@@ -65,100 +75,129 @@ cena("E017", "Close: Rogério vermelho de força — 'gira, Léo!'", "CE08-I", "
 cena("E018", "Davi aponta: na diagonal", "CE08-I", "media", "manha", [D, RO, L], False,
      "Davi stands next to the flat cardboard box stuck in the doorway and points with one finger along a diagonal line; Rogério and Léo look at him.",
      "Davi points diagonally; the others look at him.")
-cena("E019", "A caixa passa raspando, na diagonal", "CE08-G", "geral", "manha", [RO, L, D], False,
+cena("E019", "A caixa passa raspando, na diagonal", "CE08-I", "geral", "manha", [RO, L, D], False,
      "Inside the resource room Rogério and Léo carry the flat cardboard box tilted on a diagonal, just past the door frame; Davi watches.",
      "they carry the box one step forward.")
 cena("E020", "A mesa velha saindo da sala", "CE08-I", "media", "manha", [RO, L], False,
      "Rogério and Léo carry the old wooden table toward the door of the resource room, one at each end.", "they walk slowly with the table.")
 vazia("E021", "Close: o tampo gasto da mesa velha (sem gente)", "CE08-J", "close", "manha",
       "Close-up of the old wooden table's worn top with scratches and ink stains.", "the light moves slowly over the worn wood.")
+cena("E021b", "Close: Helena pendura um quadro onde era a porta emperrada", "CE08-I", "close", "manha", [H_], False,
+     "Close-up of Prof. Helena's hands hanging a small framed children's drawing of a sun on a nail in the wall, over the faint plastered outline of an old closed-up doorway (only a faint line in the plaster, no door, no frame, no handle).",
+     "her hands straighten the little frame on the wall.")
+cena("E021c", "Close: Rogério assenta o piso novo de madeira clara", "CE08-I", "close", "manha", [RO], False,
+     "Close-up of Rogério's hands, on his knees, laying smooth NEW light honey-coloured floorboards right next to the old dark, worn, cracked floorboards.",
+     "his hands press one new board into place.")
+cena("E021d", "Close: o rolo pintando a parede de verde-água clarinho", "CE08-I", "close", "manha", [L], False,
+     "Close-up of Léo, on tiptoe, rolling a paint roller of very light aqua-green paint over the old cracked yellow wall; half the wall already fresh light aqua-green, smooth.",
+     "the roller goes up the wall leaving fresh light aqua-green paint.")
+cena("E021e", "Rogério e Léo trazem a estante nova do fundo", "CE08-R", "media", "manha", [RO, L], False,
+     "Rogério and Léo carry the NEW long low shelf unit of light honey wood (empty) across the new light wooden floor, one at each end, toward the back wall. "
+     "The new attendance desk is NOT in the room yet.",
+     "they walk slowly with the shelf.")
+vazia("E021f", "Close: a estante nova com os recursos, cada um na sua caixa (sem gente)", "CE08-R", "close", "manha",
+      "Close-up of the NEW low shelf of light honey wood at the back wall: the eight cognitive stimulation materials neatly in a row and lidded storage boxes in blue, green, yellow and red.",
+      "the morning light slides slowly over the shelf.")
+vazia("E021g", "A sala reformada, o lado esquerdo vazio esperando a mesa (sem gente)", "CE08-R", "geral", "manha",
+      "The renovated resource room before the new desk arrives: REMOVE the attendance desk, its three chairs, the computer and the desk lamp — the left side of the room is EMPTY new floor. "
+      "The new shelf at the back, the round children's table on the rug near the windows.",
+      "the morning light slowly grows warmer on the new floor.")
 cena("E022", "A mesa velha ganha lugar na oficina do trem", "CE40-O", "geral", "oficina", [RO], False,
      "Inside the train workshop Rogério sets the old wooden table down against the wall next to the workbench, one hand on its top.",
      "he pats the table top and smiles.")
 
 # 3 — a montagem
-cena("E023", "Rogério no chão com o manual, Davi do lado", "CE08-I", "media", "tarde", [RO, D], False,
-     "On the floor of the resource room light-wood desk pieces lie on the open flat cardboard box; Rogério sits on the floor holding the instruction booklet; Davi stands beside him.",
+cena("E023", "Rogério no chão com o manual, Davi do lado", "CE08-R", "media", "tarde", [RO, D], False,
+     "On the floor of the resource room light-wood desk pieces lie on the open flat cardboard box; Rogério sits on the floor holding the instruction booklet; Davi stands beside him. The new attendance desk is NOT standing yet: no desk, no computer, no lamp on the left side — only its pieces on the new light floor.",
      "Rogério turns a page of the booklet.")
-cena("E024", "Close: o manual de cabeça para baixo", "CE08-I", "close", "tarde", [RO], False,
+cena("E024", "Close: o manual de cabeça para baixo", "CE08-R", "close", "tarde", [RO], False,
      "Close-up of Rogério's big hands holding the instruction booklet upside down.", "his hands turn the booklet around.")
-cena("E025", "Close: Rogério coçando a cabeça — 'qual é a perna A?'", "CE08-I", "close", "tarde", [RO], False,
+cena("E025", "Close: Rogério coçando a cabeça — 'qual é a perna A?'", "CE08-R", "close", "tarde", [RO], False,
      "Close-up of Rogério frowning at the instruction booklet, scratching his head.", "he scratches his head.")
-cena("E026", "Davi olha o desenho impresso na caixa", "CE08-I", "media", "tarde", [D], False,
-     "Davi kneels by the flat cardboard box and looks closely at the line drawing of the desk printed on its side.", "Davi stays still, looking at the drawing.")
-cena("E027", "Close: os olhos do Davi, parado, concentrado", "CE08-I", "close", "tarde", [D], False,
+cena("E026", "Davi olha o desenho impresso na caixa", "CE08-R", "media", "tarde", [D], False,
+     "Davi kneels by the flat cardboard box on the new light floor and looks closely at the line drawing of the desk printed on its side.", "Davi stays still, looking at the drawing.")
+cena("E027", "Close: os olhos do Davi, parado, concentrado", "CE08-R", "close", "tarde", [D], False,
      "Close-up of Davi's face, very still, eyes fixed down on something, concentrated.", "his eyes move slowly from left to right.")
-cena("E028", "Davi entrega uma perna da mesa para o pai", "CE08-I", "media", "tarde", [D, RO], False,
-     "Davi hands a light-wood desk leg to Rogério, who kneels on the floor beside the desk pieces.", "Davi passes the leg; Rogério takes it.")
-cena("E029", "Close: a gaveta passando das mãos pequenas para as grandes", "CE08-I", "close", "tarde", [D, RO], False,
+cena("E028", "Davi entrega uma perna da mesa para o pai", "CE08-R", "media", "tarde", [D, RO], False,
+     "Davi hands a light-wood desk leg to Rogério, who kneels on the floor beside the desk pieces. The new attendance desk is NOT standing yet: no desk, no computer, no lamp on the left side — only its pieces on the new light floor.", "Davi passes the leg; Rogério takes it.")
+cena("E029", "Close: a gaveta passando das mãos pequenas para as grandes", "CE08-R", "close", "tarde", [D, RO], False,
      "Close-up of Davi's small hands giving a wooden drawer to Rogério's big hands.", "the drawer passes from the small hands to the big hands.")
-cena("E030", "Rogério obedece o filho; o manual esquecido no chão", "CE08-I", "media", "tarde", [RO, D], False,
-     "Rogério screws a desk leg while Davi points to the next piece; the instruction booklet lies forgotten on the floor.", "Rogério turns the screwdriver; Davi points.")
-cena("E031", "A mesa nova de pé no lugar dela", "CE08-M", "geral", "tarde", [RO, D, H_], False,
-     "The resource room with the NEW attendance desk standing in its place; Rogério wipes his forehead, Davi stands beside the desk, Prof. Helena claps her hands.",
+cena("E030", "Rogério obedece o filho; o manual esquecido no chão", "CE08-R", "media", "tarde", [RO, D], False,
+     "Rogério screws a desk leg while Davi points to the next piece; the instruction booklet lies forgotten on the floor. The new attendance desk is NOT standing yet: no desk, no computer, no lamp on the left side — only its pieces on the new light floor.", "Rogério turns the screwdriver; Davi points.")
+cena("E031", "A mesa nova de pé no lugar dela", "CE08-R", "geral", "tarde", [RO, D, H_], False,
+     "The resource room with the NEW attendance desk standing in its place against the left wall, the new desktop computer on it; Rogério wipes his forehead, Davi stands beside the desk, Prof. Helena claps her hands.",
      "Helena claps softly; Rogério wipes his forehead.")
-vazia("E032", "Close: a mesa nova — a tábua da frente e as gavetas (sem gente)", "CE08-MB", "close", "tarde",
+vazia("E032", "Close: a mesa nova — a tábua da frente e as gavetas (sem gente)", "CE08-R", "close", "tarde",
       "Close-up of the new attendance desk: its wooden front panel and the column of drawers, honey wood, the desk lamp on the right end.",
       "the warm light moves slowly over the honey wood.")
-cena("E033", "Helena anota no caderno marrom na mesa nova", "CE08-MB", "media", "tarde", [H_], False,
+cena("E033", "Helena anota no caderno marrom na mesa nova", "CE08-R", "media", "tarde", [H_], False,
      "Prof. Helena sits at the new attendance desk writing in her brown notebook, smiling, the desk lamp beside her.", "she writes a line in the notebook.")
-vazia("E034", "Close: o caderno marrom com o rascunho de uma cabeça cheia de figuras (sem gente)", "CE08-MB", "close", "tarde",
+vazia("E034", "Close: o caderno marrom com o rascunho de uma cabeça cheia de figuras (sem gente)", "CE08-R", "close", "tarde",
       "Close-up of the open brown notebook on the new attendance desk: a small pencil sketch of a head full of little pictures (no words).",
       "the warm light slowly grows on the page.")
+cena("E034b", "Helena passa o rastreio do papel para o computador", "CE08-R", "media", "tarde", [H_], False,
+     "Prof. Helena sits on her chair at the new attendance desk typing on the keyboard of the new desktop computer, a paper screening sheet beside the keyboard, looking at the screen.",
+     "she types and looks at the screen.")
+vazia("E034c", "Close: a tela do computador com o gráfico colorido (sem gente)", "CE08-R", "close", "tarde",
+      "Close-up of the new desktop computer's screen seen straight from the front, the screen filling most of the picture: only a plain soft-blue glow with a simple colored bar chart, no words, no numbers.",
+      "the colored bars of the chart grow slowly on the screen.")
+cena("E034d", "Close: Helena ri sozinha, o caderno marrom ao lado do teclado", "CE08-R", "close", "tarde", [H_], False,
+     "Close-up of Prof. Helena laughing to herself at the new attendance desk, the open brown notebook beside the computer keyboard.",
+     "she laughs softly and shakes her head.")
 
 # 4 — quinta: a sala mudou
 cena("E035", "Marta leva o Davi para a escola", "CE01-R", "geral", "manha", [M, D], False,
      "In the morning Marta walks Davi to the school door, holding his hand.", "they walk slowly toward the door.")
-cena("E036", "Davi entra na sala de recursos", "CE08-MC", "geral", "manha", [D], False,
-     "Davi stands just inside the solid navy-blue door of the resource room, his small backpack on.", "Davi takes one small step and stops.")
-cena("E037", "Close: Davi para na porta, olhos arregalados", "CE08-MC", "close", "manha", [D], False,
+cena("E036", "Davi entra na sala de recursos", "CE08-R", "geral", "manha", [D], False,
+     "Davi stands just inside the navy-blue door on the back wall of the renovated resource room, his small backpack on.", "Davi takes one small step and stops.")
+cena("E037", "Close: Davi para na porta, olhos arregalados", "CE08-R", "close", "manha", [D], False,
      "Close-up of Davi's face in the doorway, eyes wide, frozen.", "he blinks once, frozen.")
-vazia("E038", "Da porta: a mesa nova onde ficava a velha (sem gente)", "CE08-MA", "geral", "manha",
-      "The resource room seen from the door: the new attendance desk with its desk lamp where the old table used to be.", "the light stays steady over the room.")
-vazia("E039", "Close: as cadeiras novas em volta da mesa nova (sem gente)", "CE08-MB", "close", "manha",
+vazia("E038", "A sala reformada inteira, tudo diferente (sem gente)", "CE08-R", "geral", "manha",
+      "The renovated resource room, empty: the new attendance desk with the computer and the desk lamp on the left, the new shelf at the back, the round children's table on the rug by the windows.", "the light stays steady over the room.")
+vazia("E039", "Close: as cadeiras novas em volta da mesa nova (sem gente)", "CE08-R", "close", "manha",
       "Close-up of the new wooden chairs around the new attendance desk.", "the soft morning light slides slowly across the chairs.")
-cena("E040", "Davi no canto, tampando os ouvidos", "CE08-MA", "media", "manha", [D], False,
+cena("E040", "Davi no canto, tampando os ouvidos", "CE08-R", "media", "manha", [D], False,
      "Davi sits on the floor in the corner under the big window of the resource room, covering his ears with both hands, knees up.",
      "Davi rocks gently forward and back, hands on his ears.")
-cena("E041", "Close: Davi de olhos fechados, mãos nos ouvidos", "CE08-MA", "close", "manha", [D], False,
+cena("E041", "Close: Davi de olhos fechados, mãos nos ouvidos", "CE08-R", "close", "manha", [D], False,
      "Close-up of Davi with both hands pressed on his ears, eyes shut tight, sad.", "he rocks gently.")
-cena("E042", "A mesa nova na frente, o Davi pequenininho no canto", "CE08-MA", "geral", "manha", [D], False,
-     "The new attendance desk in the foreground; far behind it, small in the corner under the window, Davi sits on the floor with his hands on his ears.",
+cena("E042", "A mesa nova na frente, o Davi pequenininho no canto", "CE08-R", "geral", "manha", [D], False,
+     "On the left the new attendance desk; far on the right, small in the corner under the window, Davi sits on the floor with his hands on his ears.",
      "Davi rocks gently in the corner.")
-cena("E043", "Marta na porta, a mão na boca; Helena do lado", "CE08-MC", "media", "manha", [M, H_], False,
+cena("E043", "Marta na porta, a mão na boca; Helena do lado", "CE08-R", "media", "manha", [M, H_], False,
      "At the navy-blue door of the resource room Marta stands with a worried face, one hand on her mouth; Prof. Helena stands beside her.",
      "Marta lowers her hand slowly.")
-cena("E044", "Close: Marta com os olhos cheios d'água", "CE08-MC", "close", "manha", [M], False,
+cena("E044", "Close: Marta com os olhos cheios d'água", "CE08-R", "close", "manha", [M], False,
      "Close-up of Marta's worried, sad face.", "she blinks back tears.")
-vazia("E045", "Close: a mochila do Davi largada no chão (sem gente)", "CE08-MA", "close", "manha",
+vazia("E045", "Close: a mochila do Davi largada no chão (sem gente)", "CE08-R", "close", "manha",
       "Close-up of a small child's backpack lying on the wooden floor near the window.", "the morning light slides slowly over the backpack.")
-cena("E046", "Helena senta no chão, longe, e espera", "CE08-MA", "geral", "manha", [H_, D], False,
+cena("E046", "Helena senta no chão, longe, e espera", "CE08-R", "geral", "manha", [H_, D], False,
      "Prof. Helena sits on the floor in the middle of the resource room, far from Davi, who sits in the corner under the window; she waits quietly.",
      "Helena sits still and waits; Davi rocks a little.")
-cena("E047", "Close: Helena esperando, calma", "CE08-MA", "close", "manha", [H_], False,
+cena("E047", "Close: Helena esperando, calma", "CE08-R", "close", "manha", [H_], False,
      "Close-up of Prof. Helena sitting on the floor, calm, patient, looking down at her hands.", "she breathes slowly.")
-cena("E048", "Helena desenha os dois cartões no joelho", "CE08-MA", "media", "manha", [H_], False,
+cena("E048", "Helena desenha os dois cartões no joelho", "CE08-R", "media", "manha", [H_], False,
      "Prof. Helena sits on the floor drawing with a pencil on two white cards resting on her knee.", "her pencil moves on the card.")
-vazia("E049", "Close: os cartões 'antes' e 'agora' no chão (sem gente)", "CE08-MA", "close", "manha",
+vazia("E049", "Close: os cartões 'antes' e 'agora' no chão (sem gente)", "CE08-R", "close", "manha",
       "Close-up of the two white cards side by side on the wooden floor.", "the light slowly grows warmer on the cards.")
-cena("E050", "Davi segura os cartões, as mãos fora dos ouvidos", "CE08-MA", "media", "manha", [D], False,
+cena("E050", "Davi segura os cartões, as mãos fora dos ouvidos", "CE08-R", "media", "manha", [D], False,
      "Davi sits in the corner under the window holding the two white cards, looking at them, his hands no longer on his ears.",
      "his eyes move from one card to the other.")
-cena("E051", "Davi de barriga no chão, desenhando a sala", "CE08-MA", "media", "manha", [D, H_], False,
+cena("E051", "Davi de barriga no chão, desenhando a sala", "CE08-R", "media", "manha", [D, H_], False,
      "Davi lies on his belly on the floor drawing with a pencil on a sheet of paper; Prof. Helena sits nearby watching.", "Davi draws; Helena watches.")
-cena("E052", "Close: a mão do Davi desenhando a sala vista de cima", "CE08-MA", "close", "manha", [D], False,
+cena("E052", "Close: a mão do Davi desenhando a sala vista de cima", "CE08-R", "close", "manha", [D], False,
      "Close-up of Davi's hand drawing with a pencil the drawing of the resource room seen from above.", "the pencil draws a small line.")
-vazia("E053", "Close: os quatro X embaixo das pernas da mesa (sem gente)", "CE08-MA", "close", "manha",
+vazia("E053", "Close: os quatro X embaixo das pernas da mesa (sem gente)", "CE08-R", "close", "manha",
       "Close-up of the drawing of the resource room on the wooden floor: four small pencil X marks under the legs of the rectangular desk.",
       "the light slowly grows warmer on the paper.")
-cena("E054", "Helena marca no chão com fita crepe os pés da mesa", "CE08-MB", "media", "manha", [H_, D], False,
+cena("E054", "Helena marca no chão com fita crepe os pés da mesa", "CE08-R", "media", "manha", [H_, D], False,
      "Prof. Helena kneels by the new attendance desk sticking masking tape on the floor next to one desk leg; Davi watches, holding the drawing of the resource room.",
      "Helena presses the tape down.")
-vazia("E055", "Close: as tiras de fita crepe nos pés da mesa (sem gente)", "CE08-MB", "close", "manha",
+vazia("E055", "Close: as tiras de fita crepe nos pés da mesa (sem gente)", "CE08-R", "close", "manha",
       "Close-up of short beige strips of masking tape on the wooden floor around the foot of a desk leg.", "the soft light slides slowly over the floor.")
-cena("E056", "Davi sentado na cadeira dele, a mão na mesa nova", "CE08-MB", "media", "manha", [D], False,
+cena("E056", "Davi sentado na cadeira dele, a mão na mesa nova", "CE08-R", "media", "manha", [D], False,
      "Davi sits on his chair on the children's side of the new attendance desk, one hand flat on the honey wood top.", "his hand rests on the desk; he breathes calmly.")
-cena("E057", "Helena e Davi na mesa nova, calmos", "CE08-M", "geral", "manha", [H_, D], False,
+cena("E057", "Helena e Davi na mesa nova, calmos", "CE08-R", "geral", "manha", [H_, D], False,
      "Prof. Helena on the adult chair behind the new attendance desk and Davi on the other side, both calm, the desk lamp on the right end.",
      "Helena smiles; Davi touches the desk.")
 
@@ -199,33 +238,33 @@ vazia("E073", "A escola na luz da tarde (sem gente)", "CE01-R", "geral", "tarde"
 # 6 — sexta à noite: o relatório
 vazia("E074", "A escola de noite, uma janela acesa (sem gente)", "CE01-R", "geral", "noite",
       "The school at night, one window glowing warm yellow.", "the lit window glows softly and steadily.")
-cena("E075", "Helena sozinha na mesa nova, debaixo do abajur", "CE08-MB", "media", "noite", [H_], False,
-     "Night in the resource room: Prof. Helena sits alone at the new attendance desk under the desk lamp, a blank sheet of paper in front of her and a pencil in her hand.",
+cena("E075", "Helena sozinha na mesa nova, debaixo do abajur", "CE08-R", "media", "noite", [H_], False,
+     "Night in the resource room: Prof. Helena sits alone at the new attendance desk under the desk lamp, the computer switched off beside her, a blank sheet of paper in front of her and a pencil in her hand.",
      "she taps her pencil on the paper.")
-cena("E076", "Close: Helena apaga a linha que escreveu", "CE08-MB", "close", "noite", [H_], False,
+cena("E076", "Close: Helena apaga a linha que escreveu", "CE08-R", "close", "noite", [H_], False,
      "Close-up of Prof. Helena's hand erasing a line on a sheet of paper with a pencil eraser, under the warm desk lamp light.", "the eraser rubs the paper.")
-cena("E077", "Helena abre o caderno marrom e acha uma folha", "CE08-MB", "media", "noite", [H_], False,
+cena("E077", "Helena abre o caderno marrom e acha uma folha", "CE08-R", "media", "noite", [H_], False,
      "Prof. Helena opens her brown notebook at the new attendance desk and finds a folded sheet of drawing paper inside.", "she unfolds the paper slowly.")
-vazia("E078", "Close: a folha dobrada dentro do caderno (sem gente)", "CE08-MB", "close", "noite",
+vazia("E078", "Close: a folha dobrada dentro do caderno (sem gente)", "CE08-R", "close", "noite",
       "Close-up of the open brown notebook with a folded sheet of white drawing paper tucked inside, under the warm lamp light.", "the warm lamp light glows steadily.")
-vazia("E079", "Close: o desenho da sala com todo mundo (sem gente)", "CE08-MB", "close", "noite",
+vazia("E079", "Close: o desenho da sala com todo mundo (sem gente)", "CE08-R", "close", "noite",
       "Close-up of the drawing of the resource room lying on the new attendance desk under the desk lamp.", "the warm lamp light glows steadily on the paper.")
-cena("E080", "Close: Helena emocionada com o desenho", "CE08-MB", "close", "noite", [H_], False,
+cena("E080", "Close: Helena emocionada com o desenho", "CE08-R", "close", "noite", [H_], False,
      "Close-up of Prof. Helena holding the drawing of the resource room, her eyes shining with tears, smiling.", "she smiles and blinks slowly.")
-vazia("E081", "Close: a palavra torta embaixo do desenho (sem gente)", "CE08-MB", "close", "noite",
+vazia("E081", "Close: a palavra torta embaixo do desenho (sem gente)", "CE08-R", "close", "noite",
       "Extreme close-up of the bottom of the drawing of the resource room: one short crooked handwritten pencil word (unreadable).", "the warm light glows steadily.")
-cena("E082", "Helena põe o desenho dentro do envelope", "CE08-MB", "media", "noite", [H_], False,
+cena("E082", "Helena põe o desenho dentro do envelope", "CE08-R", "media", "noite", [H_], False,
      "Prof. Helena slides the drawing of the resource room into an official envelope at the new attendance desk.", "she slides the paper into the envelope.")
-vazia("E083", "Close: o envelope fechado ao lado do abajur (sem gente)", "CE08-MB", "close", "noite",
+vazia("E083", "Close: o envelope fechado ao lado do abajur (sem gente)", "CE08-R", "close", "noite",
       "Close-up of the sealed official envelope lying on the new attendance desk next to the desk lamp.", "the lamp light glows steadily.")
-vazia("E084", "A sala de recursos de noite, só o abajur aceso (sem gente)", "CE08-M", "geral", "noite",
+vazia("E084", "A sala de recursos de noite, só o abajur aceso (sem gente)", "CE08-R", "geral", "noite",
       "The resource room at night, only the desk lamp lit on the new attendance desk.", "the lamp light glows softly and steadily.")
 
 # 7 — mensagem
-cena("E085", "Davi, Tomé e Rosa desenhando na mesinha redonda, Léo olhando", "CE08-MA", "media", "tarde", [D, T, R, L], False,
+cena("E085", "Davi, Tomé e Rosa desenhando na mesinha redonda, Léo olhando", "CE08-R", "media", "tarde", [D, T, R, L], False,
      "In the resource room Davi, Tomé and Rosa sit at the round children's table drawing with colored pencils; Léo stands beside them watching.",
      "they draw; Léo watches.")
-cena("E086", "Close: duas mãos de criança desenhando lado a lado", "CE08-MA", "close", "tarde", [D, R], False,
+cena("E086", "Close: duas mãos de criança desenhando lado a lado", "CE08-R", "close", "tarde", [D, R], False,
      "Close-up of two children's hands drawing side by side on white paper with colored pencils.", "the pencils move on the paper.")
 
 # 8 — sábado: gancho do Ep06
@@ -237,6 +276,9 @@ cena("E088", "Rosa de mão dada com a Sônia na plataforma, a prancha debaixo do
      "they wait; Rosa squeezes her aunt's hand.")
 cena("E089", "Close: o dedo da Rosa apontando as letras — 'Mãe. Hoje.'", "CE40-B", "close", "manha", [R], False,
      "Close-up of Rosa's small finger pointing at one square of the alphabet board.", "her finger moves to another square.")
+vazia("E089b", "Close: o computador na mesa nova, tela acesa (sem gente)", "CE08-R", "close", "tarde",
+      "Close-up of the new desktop computer on the new attendance desk seen straight from the front, the screen filling most of the picture: only a plain soft-blue glow, no words, no numbers.",
+      "the soft glow of the screen stays steady.")
 vazia("E090", "Close: a porta do vagão começando a abrir (sem gente)", "CE40-A", "close", "manha",
       "Close-up of the door of the navy-blue passenger car beginning to open, steam drifting along the platform.",
       "the door of the car slowly opens a little; white steam drifts.")

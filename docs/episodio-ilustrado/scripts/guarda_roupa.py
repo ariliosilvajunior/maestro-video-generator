@@ -7,7 +7,7 @@ ficha) e o Ep05 copiava o Ep04.
 Regras:
 - Cada episódio tem o seu bloco WARDROBE, e nenhum personagem repete a roupa dos 2 episódios anteriores.
 - Ficam sempre (marca do personagem, não é roupa): óculos redondos e lenço verde-água da Helena; fita métrica amarela da
-  Sônia; colar de contas da Regina; macacão de trabalho do Rogério na oficina (só a camisa por baixo muda).
+  Sônia; as tranças com fita BRANCA da Rosa (a narração do Ep05 cita a fita branca); colar de contas da Regina; macacão de trabalho do Rogério na oficina (só a camisa por baixo muda).
 - Episódio com mais de um dia pode trocar a roupa no dia seguinte (bloco DIA 2), nunca no meio da mesma cena/dia.
 - O texto termina com "Do NOT copy the clothes from the character sheets" — a ficha dá o rosto, não a roupa.
 
@@ -33,7 +33,7 @@ ROUPAS = {
     5: {"Davi": "a sky-blue knitted polo shirt with a white collar and khaki shorts",
         "Léo": "a dark-green knitted zip jacket over a white t-shirt and grey trousers",
         "Tomé": "a brown knitted vest over a cream shirt and navy-blue shorts",
-        "Rosa": "a red knitted pinafore dress over a white blouse, white socks, two braids with red ribbons",
+        "Rosa": "a red knitted pinafore dress over a white blouse and white socks",
         "Prof. Helena": "a terracotta-orange knitted cardigan over a white blouse and a long brown skirt",
         "Prof. Regina": "a plum-purple knitted cardigan over a cream blouse",
         "Rogério": "dark-blue work overalls over a red-and-black checked flannel shirt (away from the workshop: the flannel shirt with jeans)",
@@ -43,7 +43,7 @@ ROUPAS = {
 }
 
 SEMPRE = {"Prof. Helena": "her teal scarf and round glasses", "Dona Sônia": "her yellow tape measure around her neck",
-          "Prof. Regina": "her bead necklace"}
+          "Prof. Regina": "her bead necklace", "Rosa": "her two braids tied with white ribbons"}
 
 
 def bloco(ep: int) -> str:
