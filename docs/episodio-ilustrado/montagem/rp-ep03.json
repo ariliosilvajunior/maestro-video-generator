@@ -393,7 +393,7 @@
     "E043",
     "E044"
    ],
-   "texto": "[warmly] A Helena não brigou. Ela foi até a gaveta, pegou uma bolinha de borracha amarela… e jogou para ele."
+   "texto": "[warmly] A Helena não brigou. Ela foi até a gaveta, pegou uma bolinha de borracha vermelha… e jogou para ele."
   },
   {
    "tipo": "P:Helena",
@@ -781,7 +781,7 @@
     "E092",
     "E093"
    ],
-   "texto": "[warmly] Na escola, o Léo ganhou o lugar no fundo da sala, onde podia ler em pé. E uma bolinha amarela nova… com a promessa solene de não deixar ela fugir para a diretoria."
+   "texto": "[warmly] Na escola, o Léo ganhou o lugar no fundo da sala, onde podia ler em pé. E uma bolinha vermelha nova… com a promessa solene de não deixar ela fugir para a diretoria."
   },
   {
    "tipo": "N",
@@ -1341,25 +1341,25 @@
   "E036": 202.0,
   "E037": 206.5,
   "E038": 218.5,
-  "E053": 329.4,
-  "E054": 334.6,
-  "E055": 346.3,
-  "E073": 471.97,
-  "E074": 483.9,
-  "E075": 491.0,
-  "E080": 524.3,
-  "E081": 536.2,
-  "E087": 564.4,
-  "E088": 576.3,
-  "E106": 700.34,
-  "E105": 706.3,
-  "E107": 713.85,
-  "E108": 725.8,
-  "E109": 737.8,
-  "E110": 749.5,
-  "E111": 752.57,
-  "E113": 754.6,
-  "E112": 760.8
+  "E053": 329.09,
+  "E054": 334.29,
+  "E055": 345.99,
+  "E073": 471.66,
+  "E074": 483.59,
+  "E075": 490.69,
+  "E080": 523.99,
+  "E081": 535.89,
+  "E087": 564.09,
+  "E088": 575.99,
+  "E106": 700.15,
+  "E105": 706.11,
+  "E107": 713.66,
+  "E108": 725.61,
+  "E109": 737.61,
+  "E110": 749.31,
+  "E111": 752.38,
+  "E113": 754.41,
+  "E112": 760.61
  },
  "inicio_clipe": {
   "E025": 1.8,

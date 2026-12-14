@@ -43,7 +43,7 @@ R = [  # (cenas, tipo, texto) — tipo: N | P:<voz> | S:<efeito>:<seg> | MUSICA:
     (['E039'], 'P:Helena', '[serious] Lê para mim esta página, Léo?'),
     (['E040', 'E041'], 'N', '[amused] Ele sentou. Leu a primeira linha. Na segunda, o pé começou. Tum, tum. Na terceira, a mão pegou um lápis. Na quarta, ele estava olhando o globo na estante.'),
     (['E042'], 'N', '[sad] — Esqueci onde eu estava.'),
-    (['E043', 'E044'], 'N', '[warmly] A Helena não brigou. Ela foi até a gaveta, pegou uma bolinha de borracha amarela… e jogou para ele.'),
+    (['E043', 'E044'], 'N', '[warmly] A Helena não brigou. Ela foi até a gaveta, pegou uma bolinha de borracha vermelha… e jogou para ele.'),
     (['E044'], 'P:Helena', '[serious] Agora lê andando. Dá uma volta na mesa a cada linha. E vai quicando a bolinha.'),
     (['E045', 'E046', 'E047'], 'N', '[excited] E começou. Uma volta. Uma linha. Quica. Outra volta. Outra linha. Quica. A voz foi ficando firme. As palavras foram ficando certas. Ele leu a página inteira. E virou para a próxima sozinho.'),
     (['E047'], 'N', '[whispers] Era a primeira vez que o Léo terminava uma página na vida.'),
@@ -98,7 +98,7 @@ R = [  # (cenas, tipo, texto) — tipo: N | P:<voz> | S:<efeito>:<seg> | MUSICA:
     (None, 'MUSICA:M6', ''),
     (['E089'], 'N', '[warmly] Por três semanas, toda tarde, depois da escola, o Léo descia para a oficina. Agora com permissão. A dona Sônia mesma levava a marmita.'),
     (['E090', 'E091'], 'N', '[amused] E o Davi ia junto, para organizar as peças. E o Tomé ia junto, porque onde o Davi ia, o Tomé ia. E o Faísca ia junto, porque ninguém conseguia impedir o Faísca.'),
-    (['E092', 'E093'], 'N', '[warmly] Na escola, o Léo ganhou o lugar no fundo da sala, onde podia ler em pé. E uma bolinha amarela nova… com a promessa solene de não deixar ela fugir para a diretoria.'),
+    (['E092', 'E093'], 'N', '[warmly] Na escola, o Léo ganhou o lugar no fundo da sala, onde podia ler em pé. E uma bolinha vermelha nova… com a promessa solene de não deixar ela fugir para a diretoria.'),
     (['E094'], 'N', '[amused] Os bilhetes não acabaram. O Léo ainda era o Léo. Mas o bilhete número quarenta e nove foi diferente.'),
     (['E095'], 'N', '[warmly] "Senhora mãe. Hoje o Léo explicou para a turma inteira como funciona uma caldeira. Ninguém piscou. Nem eu. Atenciosamente, professora Regina."'),
     (['E096'], 'N', '[sad] A dona Sônia prendeu aquele bilhete na parede. Com um alfinete de costura. Do lado da máquina.'),
@@ -184,10 +184,10 @@ for t in MESCLAR:
 # 14/12/2026 (revisor): cortes a dedo onde a divisão por igual punha a imagem antes/depois da fala (segundos do áudio aprovado)
 ep['cortes'] = {'E008': 51.5, 'E009': 56.5, 'E010': 61.0, 'E011': 72.5,
                 'E034': 190.0, 'E035': 196.5, 'E036': 202.0, 'E037': 206.5, 'E038': 218.5,
-                'E053': 329.4, 'E054': 334.6, 'E055': 346.3, 'E073': 471.97, 'E074': 483.9, 'E075': 491.0,
-                'E080': 524.3, 'E081': 536.2, 'E087': 564.4, 'E088': 576.3,
-                'E106': 700.34, 'E105': 706.3, 'E107': 713.85, 'E108': 725.8, 'E109': 737.8, 'E110': 749.5,
-                'E111': 752.57, 'E113': 754.6, 'E112': 760.8}
+                'E053': 329.09, 'E054': 334.29, 'E055': 345.99, 'E073': 471.66, 'E074': 483.59, 'E075': 490.69,
+                'E080': 523.99, 'E081': 535.89, 'E087': 564.09, 'E088': 575.99,
+                'E106': 700.15, 'E105': 706.11, 'E107': 713.66, 'E108': 725.61, 'E109': 737.61, 'E110': 749.31,
+                'E111': 752.38, 'E113': 754.41, 'E112': 760.61}  # 14/12: -0,31 s depois do bloco 31 e -0,19 s depois do 81 (áudio refeito: bolinha vermelha)
 ep['inicio_clipe'] = {'E025': 1.8, 'E064': 1.8}  # 14/12 (revisor): pula o começo em que a sala/oficina aparece sem quem estava nela
 ep['transicoes'].pop('E109', None)  # E109 entra no fim da lição (falta cena nova) — fusão simples, não escurece no meio da frase
 json.dump(ep, open(os.path.join(AQ, 'rp-ep03.json'), 'w'), ensure_ascii=False, indent=1)
