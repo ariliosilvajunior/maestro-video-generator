@@ -412,3 +412,10 @@ Antes de escrever as cenas de um episódio:
    O mundo da série cresce assim, episódio a episódio; nada aparece do nada.
 O conferidor do Painel barra a cena com a regra "falta fazer a peça" (painel/inventario_lugares.py) — ao criar a peça,
 acrescente-a ao inventário daquela planta lá também.
+
+## Guarda-roupa — roupa NOVA a cada episódio (dono, 14/12/2026)
+"Já vamos montar 5 episódios e a maioria dos personagens não troca de roupa, isso não pode acontecer."
+- As roupas de cada episódio ficam em `scripts/guarda_roupa.py` (ROUPAS[ep]); o bloco "WARDROBE — EPISODE N" das cenas sai de `bloco(N)`. Nunca copiar o bloco do episódio anterior.
+- Nenhum personagem repete a roupa dos 2 episódios anteriores (`python3 scripts/guarda_roupa.py N` mostra "repetidas: []").
+- Ficam sempre (marca, não roupa): óculos redondos e lenço verde-água da Helena, fita métrica da Sônia, colar de contas da Regina, macacão do Rogério na oficina (a camisa muda).
+- Episódio com vários dias pode trocar de roupa no dia seguinte; nunca no meio do mesmo dia.

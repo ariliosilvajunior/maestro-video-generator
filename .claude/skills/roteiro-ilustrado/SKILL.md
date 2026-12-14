@@ -29,6 +29,7 @@ Tudo o que você escrever vai para lá (rota `POST /producao-videos/automacao`, 
 4. Antes de afirmar como uma imagem está, **abrir a imagem** (Drive) — nunca supor.
 
 ## Regras que nunca mudam
+- **Roupa nova a cada episódio** (dono, 14/12/2026): o bloco WARDROBE vem de `docs/episodio-ilustrado/scripts/guarda_roupa.py` — escreva as roupas do episódio novo ali antes das cenas; ninguém repete a roupa dos 2 episódios anteriores (só os itens-marca: óculos/lenço da Helena, fita métrica da Sônia, colar da Regina).
 - **Peças da cena (14/12/2026):** antes de escrever, confira se cada peça que a ação usa existe no lugar (planta) ou no Kit; se não existe, diga ao dono "precisa fazer a peça X e pôr no cenário" faça a ficha antes E ponha no episódio uma cena da peça chegando (comprando, ganhando, construindo) antes de ela ser usada — ver `MANUAL_CENAS.md` › "Peças da cena".
 - **Planta a lápis (14/12/2026):** cena num lugar de "A Rua de Pedra" anexa por ÚLTIMO a planta `PLxx` do lugar e fecha o texto com a frase da planta — ver `MANUAL_CENAS.md` › "Planta a lápis de cada lugar".
 **Nomes**

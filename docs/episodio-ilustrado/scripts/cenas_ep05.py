@@ -7,9 +7,8 @@ from angulos_ep04 import ANIM_VAZIA
 
 ep4.S.clear()
 ep4.NOVOS_OB = {}
-ep4.ROUPA = ep4.ROUPA.replace("EPISODE 4", "EPISODE 5").replace(
-    "Dona Sônia exactly as in her sheet PE19",
-    "Marta her grey knitted cardigan over a navy top and a brown skirt; Dona Sônia exactly as in her sheet PE19")
+from guarda_roupa import bloco  # 14/12/2026, dono: cada episódio com roupa nova (antes copiava o Ep04)
+ep4.ROUPA = bloco(5)
 R, H_, SO, L, D, T, RG, RO, M = "Rosa", "Prof. Helena", "Dona Sônia", "Léo", "Davi", "Tomé", "Prof. Regina", "Rogério", "Marta"
 VAZ = {}
 def vazia(cod, desc, lugar, cam, luz, txt, mov):
