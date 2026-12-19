@@ -100,6 +100,9 @@ A estrutura não pode aparecer nem ser seguida à risca: ela é um esqueleto pre
 - **Variar o tom em ondas** como o ritmo das cenas: sussurro → tensão → silêncio → calor → alegria.
 
 ## 4. Checklist antes de mandar uma narração ao dono
+> **Onde o dono aprova (dono, 19/12/2026: "concentre as aprovações em um único lugar"):** a narração vai SEMPRE para o
+> "Para aprovar" do Estúdio RC — `POST /narracoes/automacao` {chave, titulo, versao, texto} — e o veredito é lido em
+> `GET /narracoes/automacao`. Nunca só arquivo no chat ou documento no Drive. Cena nenhuma é escrita antes do status "aprovado".
 - [ ] Começa no momento mais forte, em ação (sem "olá, pessoal").
 - [ ] Cada momento tem lugar + ação; os momentos-chave têm pensamento cru, corpo e fala exata.
 - [ ] Cada cena vira (+/−); há pelo menos uma brecha grande.
