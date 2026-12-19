@@ -24,9 +24,31 @@
 > - humor: o Léo se apresenta como "secretário da Rosa"; o Faísca carrega o chapéu da Lúcia; a Dona Sônia conta os guardanapos errado de propósito; o Rogério de graxa até o cotovelo cumprimentando de mão estendida;
 > - chamada para ação: pergunta para comentar depois da Lúcia no banco ("o que você diria para ela?") + "manda para uma mãe" no fim + o sistema na sala da Helena.
 >
+> **Storytelling (guia, seções 1–2b — dono, 19/12: "não estão seguindo storytelling, chamada para ação… neste novo não deixar de fora"):**
+> - **abertura fria** (A01–A02): começa no momento mais forte (a Lúcia chorando no banco) e volta no tempo — gancho nos primeiros 15 s;
+> - incidente: a Rosa vira o rosto para a mãe na plataforma · complicações: a prancha virada para baixo, os vizinhos e a mala ("veio buscar?") · crise: a Lúcia no banco, "onde foi que eu errei?" · clímax: a Rosa leva o prato da mãe para o lado dela e aponta "FICA" · resolução: a Lúcia fica e vai costurar os bancos do trem;
+> - **mistério:** quem desce do trem; o que diz o envelope novo · **suspense:** a mala (fica ou leva a Rosa?) · **ironia dramática:** a fita branca da trança foi presente da mãe — o público sabe, a Lúcia só descobre no "FICA";
+> - brecha: a Lúcia espera um abraço e recebe as costas; espera que a filha "não entenda nada" e descobre que ela entende tudo;
+> - Jornada: herói = a Lúcia · mentor = a Helena · guardião = a culpa · aliados = o Léo, a Sônia, o Rogério · elixir = "ninguém errou" + o que a filha faz bem.
+>
+> **Chamada para ação em 3 pontos (narração) + na tela (montagem):**
+> - começo (A03): "se inscreve e fica até o fim" com promessa (o almoço);
+> - ponto mais tenso (E031): pergunta para comentar — na montagem entra o cartão na tela "💬 O que você diria para a Lúcia?";
+> - fim (E076): o sistema (link na descrição) + "manda para uma mãe" + "se inscreve e ativa o sininho" — na montagem, cartões na tela "Manda para uma mãe" e "Inscreva-se 🔔" no segundo certo da fala (R68).
+>
 > **Marcas:** iguais às do Ep05 (`@` cenas, `N:` narrador, `P:Nome:` fala, `S:` som, `G:` pausa, `MUSICA`). Os códigos de cena são provisórios: saem certos no roteiro de cenas, depois da aprovação.
 
 ---
+
+@ A01
+S:apito:1.5
+N: [tense] Uma mulher sozinha no banco de uma estação vazia. Chorando sem barulho, só os ombros sacudindo. E uma pergunta que não sai da cabeça dela: "Onde foi que eu errei?"
+
+@ A02
+N: [mysterious] Ela atravessou a cidade inteira para ver a filha. E a filha virou o rosto. Para entender como ela foi parar naquele banco… a gente precisa voltar para aquela manhã de sábado.
+
+@ A03
+N: [warm] E se você é professor, professora, mãe ou pai de uma criança assim, se inscreve no canal e fica até o fim. O que a Rosa faz na hora do almoço… você vai querer mostrar para alguém.
 
 @ E001 E002
 S:apito:2.0
@@ -48,6 +70,9 @@ P:Lucia: [emotional] Rosa… minha filha.
 
 @ E009
 N: [sad] A Lúcia abriu os braços. E a Rosa… virou o rosto. Ficou olhando os trilhos. Como se a mãe fosse mais um passageiro.
+
+@ E009b
+N: [mysterious] O que a Lúcia não sabia… é que a fita branca na trança da Rosa, a que ela não tirava nem para dormir, tinha sido presente dela. Da mãe. No dia em que a Rosa entrou no trem.
 
 @ E010
 N: [softly] A Lúcia ficou com os braços abertos no ar. Depois foi baixando. Devagar. Tirou o chapéu de palha, pôs no banco e segurou a alça da mala com as duas mãos.
@@ -194,6 +219,7 @@ G:1.5
 
 @ E069
 N: [emotional] A Lúcia não conseguiu responder. Só fez que sim com a cabeça. Muitas vezes. E a Rosa encostou a cabeça no braço da mãe. Ficou ali. Quieta.
+N: [emotional] Foi aí que a Lúcia viu a fita branca na trança. A fita dela. Duas semanas sem tirar.
 
 @ E070 E071
 MUSICA
@@ -211,7 +237,7 @@ G:1.2
 
 @ E076
 N: [warm] E se você quer guardar tudo que seu aluno faz bem, cada atendimento, cada rastreio, cada passo pequeno, para mostrar para a família como a Helena mostrou para a Lúcia: o sistema que aparece aqui existe de verdade. Foi feito por um professor de AEE, para professores. O link está na descrição.
-N: [warm] E se essa história te lembrou de alguém, manda para uma mãe. Para uma professora. Para quem está carregando uma culpa que não é dela.
+N: [warm] E se essa história te lembrou de alguém, manda para uma mãe. Para uma professora. Para quem está carregando uma culpa que não é dela. E se você quer saber o que tem naquele envelope da Secretaria, se inscreve e ativa o sininho.
 
 @ E077 E078
 S:sino:1.5

@@ -107,6 +107,7 @@ A estrutura não pode aparecer nem ser seguida à risca: ela é um esqueleto pre
 - [ ] Há uma pergunta para comentar no ponto mais tenso.
 - [ ] (dono, 07/12/2026: "tem que ter humor, suspense, tristeza, sentimento, chamada para ação, etc. em todos os episódios") Os 5 ingredientes estão marcados no cabeçalho da narração: **humor** (3+), **suspense**, **tristeza**, **sentimento** e **chamada para ação** (pergunta para comentar no ponto tenso + "manda para um professor" no fim). Variar o fechamento da pergunta a cada episódio — nunca repetir "Eu leio todos" (dono, 07/12/2026: "está repetitivo").
 - [ ] O fim tem gancho para o próximo episódio.
+- [ ] (dono, 19/12/2026: "nos episódios percebi que você não está seguindo storytelling, chamada para ação… não deixar isso de fora") O cabeçalho tem o **mapa do storytelling** (abertura fria nos primeiros 15 s começando no momento mais forte; incidente, complicações, crise, clímax, resolução; mistério, suspense E ironia dramática com o trecho exato; a brecha) e a **chamada para ação em 3 pontos**: começo (inscrever + promessa do que vem), ponto mais tenso (pergunta para comentar) e fim (manda para alguém + inscreva-se/sininho + o sistema). Na montagem, cada chamada vira cartão na tela no segundo da fala (R68). Faltou um → a narração não vai para o dono.
 - [ ] A escola é uma escola para todos, com AEE no contraturno.
 - [ ] Os nomes e os cenários são do Kit do mundo.
 
