@@ -40,6 +40,13 @@ ROUPAS = {
         "Marta": "a rose-pink knitted cardigan over a navy top and a brown skirt",
         "Caio": "a teal knitted sweater and jeans",
         "Dona Sônia": "a mustard-yellow headscarf and a green knitted cardigan over a small-flowered dress"},
+    # 19/12/2026 — Ep06 "A mãe da Rosa": a mesma roupa o episódio inteiro (R67), do sábado da chegada ao sábado seguinte
+    6: {"Rosa": "a yellow knitted dress with a cream knitted cardigan, white socks and small brown shoes",
+        "Léo": "an orange knitted sweater and brown corduroy trousers",
+        "Prof. Helena": "a mustard-yellow knitted cardigan over a light-blue blouse and a long grey skirt",
+        "Dona Sônia": "a sky-blue headscarf and a brown knitted cardigan over a small-checked cream dress",
+        "Rogério": "dark-blue work overalls stained with black grease up to the elbows over a mustard-yellow shirt",
+        "Lúcia": "a wine-red knitted wool coat over a cream blouse, a long grey skirt and brown low boots"},
 }
 
 SEMPRE = {"Prof. Helena": "her teal scarf and round glasses", "Dona Sônia": "her yellow tape measure around her neck",
