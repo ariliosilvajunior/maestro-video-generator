@@ -48,7 +48,14 @@ ep = {
         'E023': 'crop=iw*0.4:ih*0.4:iw*0.6:ih*0.25',      # as janelas das vizinhas (rua vazia fora)
         'E044': 'crop=iw*0.7:ih*0.7:iw*0.15:ih*0.04',     # sem a manga vermelha
         'E065': 'crop=iw*0.4:ih*0.4:iw*0.12:ih*0.3',      # só a Dona Sônia sentada no chão
-        'E092': 'crop=iw*0.45:ih*0.45:iw*0.42:ih*0.05'},  # só o rosto da Sônia
+        'E092': 'crop=iw*0.6:ih*0.6:iw*0.35:ih*0.2',      # revisor 19/12: o rosto inteiro até o fim (nariz e boca)
+        'E033': 'crop=iw*0.72:ih*0.72:iw*0.28:ih*0.14',   # revisor 19/12: sem a Rosa contando (a revelação é no E035)
+        'E043': 'crop=iw*0.5:ih*0.5:iw*0.44:ih*0.12',     # revisor 19/12: só o cartão + Rosa (o menino não troca de lugar)
+        'E047': 'hflip',                                  # revisor 19/12: Helena à esquerda e Rosa à direita, como no E045/E048
+        'E060': 'crop=iw*0.3:ih*0.3:iw*0.64:ih*0.5',      # revisor 19/12: só as mãos, a prancha e o caderno
+        'E064': 'crop=iw*0.6:ih*0.6:iw*0.4:ih*0.12',      # revisor 19/12: Sônia + Rosa (a Helena saiu)
+        'E066': 'crop=iw*0.6:ih*0.6:iw*0.4:ih*0.28',      # revisor 19/12: Léo + Rosa (sem a porta vazia)
+        'E080': 'crop=iw*0.55:ih*0.55:iw*0.22:ih*0.38'},  # revisor 19/12: Rosa + prancha + frente da locomotiva
     'como_imagem': [],
     'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E012', 'E021', 'E035', 'E050', 'E068', 'E080', 'E092')},
     'abertura': {'depois_do_bloco': achar('E012') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
