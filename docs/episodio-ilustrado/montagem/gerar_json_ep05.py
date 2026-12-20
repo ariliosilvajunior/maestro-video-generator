@@ -41,28 +41,40 @@ ep = {
     'voz_narrador': ep1['voz_narrador'], 'sfx': sfx, 'blocos': blocos, 'musica': musica,
     'titulo_card': {'titulo': 'A Rua de Pedra', 'subtitulo': 'Episódio 5  ·  A mesa nova', 'dur': 3.7},
     'cartoes': {'nome_Helena': ['Helena', 'sala de recursos', 'Helena'], 'nome_Rogerio': ['Rogério', 'o mecânico do trem', 'Rogerio'],
-                'nome_Davi': ['Davi', 'o aluno da Helena', 'Davi']},
+                'nome_Davi': ['Davi', 'o aluno da Helena', 'Davi'], 'nome_Marta': ['Marta', 'a mãe do Davi', 'Marta']},
     'frases': {},
-    'recortes': {},
+    'descartados': {'E003': 'Helena de casaco azul (na cena seguinte está de cardigã laranja) — entrou o close do envelope',
+                    'E013': 'Léo e Rogério com roupas de outra cor que no resto do episódio — ficou a caixa no carrinho (E014)'},
+    'recortes': {  # revisor 20/12: tudo resolvido na montagem, sem refazer no Flow
+        'E002': 'crop=iw*0.6:ih*0.6:iw*0.29:ih*0.35',     # só o envelope e o caderno (entra no lugar da E003: casaco diferente)
+        'E009': 'crop=iw*0.65:ih*0.65:iw*0.35:0',         # meio-corpo da Helena: o Léo da E010 entra noutro ângulo
+        'E026': 'crop=iw*0.7:ih*0.7:iw*0.3:ih*0.3',       # sem a mesa nova (ainda não montada)
+        'E071': 'crop=iw*0.733:ih*0.733:0:ih*0.267',      # só as crianças acenando (Regina com a roupa da Helena fora)
+        'E081': 'crop=iw*0.68:ih*0.68:iw*0.16:0'},        # sem o rabisco comprido (a narração diz "nós")
     'como_imagem': [],
     'motion': [], 'luz': [], 'transicoes': {},
     'abertura': {'depois_do_bloco': achar('E013') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
     # 20/12: o Ep06 ainda não tem cenas prontas — o teaser entra numa remontagem quando tiver (montar_completo pula se vazio)
     'teaser_proximo': {'episodio': 'rp-ep06', 'prefixo': 'rp6-', 'cenas': ['E005', 'E009', 'E029', 'E063', 'E066'], 'pasta': '15JO01BnFO1UM9xHWY-rNOpYB4u0PdAJA'},
     'creditos': ['A RUA DE PEDRA', 'Episódio 5 — A mesa nova', '', 'Criado e narrado por', 'PROF. ARILIO', '', 'Uma produção', 'RECURSOS COGNITIVOS', '',
-                 'Personagens', 'Prof.ª Helena', 'Léo', 'Rogério', 'Davi', 'Rosa', 'Dona Sônia', 'Prof.ª Regina', 'Faísca',
+                 'Personagens', 'Prof.ª Helena', 'Léo', 'Rogério', 'Davi', 'Marta', 'Tomé', 'Rosa', 'Dona Sônia', 'Prof.ª Regina', 'Faísca',
                  '', 'Música original', 'Trilhas da Rua de Pedra', '', 'Imagens e animação',
                  'Bonecos de feltro em stop-motion digital', '', 'Montagem', 'Recursos Cognitivos', '', 'Até o próximo episódio.'],
 }
 ab = ep['abertura']['depois_do_bloco'] + 1
 ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.0},
-                 {'arquivo': 'nome_Helena', 'bloco': achar('E003'), 'pos': 0.1},
-                 {'arquivo': 'nome_Rogerio', 'bloco': achar('E013'), 'pos': 0.45},
+                 {'arquivo': 'nome_Helena', 'bloco': achar('E004'), 'pos': 0.1},
+                 {'arquivo': 'nome_Rogerio', 'bloco': achar('E015'), 'pos': 0.2},
+                 {'arquivo': 'nome_Marta', 'bloco': achar('E043'), 'pos': 0.1},
                  {'arquivo': 'nome_Davi', 'bloco': achar('E018'), 'pos': 0.2}]
 ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
 # 20/12/2026: trechos com uma cena só por tempo demais (a montagem trava). Sem refazer nada: só ajusto onde cada cena
 # entra (segundo da linha do tempo) e, no fim, uso a tela do gráfico (E034c) e o lanche do mutirão (E021k, imagem).
 blocos[79]['cenas'] = ['E089b', 'E034c']
+# revisor 20/12: E003 (Helena de casaco azul) e E013 (roupas de outra cor) saem; E032 (mesa vazia) antes da E031
+for b in blocos:
+    b['cenas'] = ['E001'] if b['cenas'] == ['E001', 'E002'] else ['E002'] if b['cenas'] == ['E003'] else b['cenas']
+    b['cenas'] = ['E014'] if b['cenas'] == ['E013', 'E014'] else ['E032', 'E031'] if b['cenas'] == ['E031', 'E032'] else b['cenas']
 blocos[80]['cenas'] = ['E021k']
 ep['cortes'] = {'E009': 51.0, 'E010': 60.3, 'E044': 352.0, 'E045': 363.5, 'E086': 596.0}
 json.dump(ep, open(os.path.join(AQ, 'rp-ep05.json'), 'w'), ensure_ascii=False, indent=1)

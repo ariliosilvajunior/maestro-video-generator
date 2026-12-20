@@ -147,22 +147,20 @@
   {
    "tipo": "S:sino:1.5",
    "cenas": [
-    "E001",
-    "E002"
+    "E001"
    ]
   },
   {
    "tipo": "N",
    "cenas": [
-    "E001",
-    "E002"
+    "E001"
    ],
    "texto": "[mysterious] No último episódio, chegou um envelope para a Helena. Da Secretaria de Educação. E ela ficou muito tempo sem abrir."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E003"
+    "E002"
    ],
    "texto": "[softly] A Helena conhecia aquele tipo de envelope. Às vezes era para fechar uma sala. Às vezes era para mudar a professora de escola."
   },
@@ -254,7 +252,6 @@
   {
    "tipo": "N",
    "cenas": [
-    "E013",
     "E014"
    ],
    "texto": "[cheerful] Na quarta-feira, a mesa chegou. Numa caixa enorme, chata, que o Rogério trouxe da estação no carrinho de mão, com o Léo ajudando."
@@ -435,8 +432,8 @@
   {
    "tipo": "N",
    "cenas": [
-    "E031",
-    "E032"
+    "E032",
+    "E031"
    ],
    "texto": "[warm] Em meia hora, a mesa estava de pé. Retangular, de madeira cor de mel, com uma tábua na frente que esconde as pernas da professora. Encostada na parede da esquerda: a cadeira da Helena do lado da parede, as gavetas do lado dela, e duas cadeiras do outro lado. Uma mesa de atendimento de verdade. E em cima dela, o computador novo."
   },
@@ -898,10 +895,25 @@
    "Davi",
    "o aluno da Helena",
    "Davi"
+  ],
+  "nome_Marta": [
+   "Marta",
+   "a mãe do Davi",
+   "Marta"
   ]
  },
  "frases": {},
- "recortes": {},
+ "descartados": {
+  "E003": "Helena de casaco azul (na cena seguinte está de cardigã laranja) — entrou o close do envelope",
+  "E013": "Léo e Rogério com roupas de outra cor que no resto do episódio — ficou a caixa no carrinho (E014)"
+ },
+ "recortes": {
+  "E002": "crop=iw*0.6:ih*0.6:iw*0.29:ih*0.35",
+  "E009": "crop=iw*0.65:ih*0.65:iw*0.35:0",
+  "E026": "crop=iw*0.7:ih*0.7:iw*0.3:ih*0.3",
+  "E071": "crop=iw*0.733:ih*0.733:0:ih*0.267",
+  "E081": "crop=iw*0.68:ih*0.68:iw*0.16:0"
+ },
  "como_imagem": [],
  "motion": [
   {
@@ -911,13 +923,18 @@
   },
   {
    "arquivo": "nome_Helena",
-   "bloco": 2,
+   "bloco": 3,
    "pos": 0.1
   },
   {
    "arquivo": "nome_Rogerio",
-   "bloco": 14,
-   "pos": 0.45
+   "bloco": 15,
+   "pos": 0.2
+  },
+  {
+   "arquivo": "nome_Marta",
+   "bloco": 42,
+   "pos": 0.1
   },
   {
    "arquivo": "nome_Davi",
@@ -983,6 +1000,8 @@
   "Léo",
   "Rogério",
   "Davi",
+  "Marta",
+  "Tomé",
   "Rosa",
   "Dona Sônia",
   "Prof.ª Regina",
