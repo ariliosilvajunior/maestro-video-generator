@@ -55,9 +55,12 @@ ep = {
         'E060': 'crop=iw*0.3:ih*0.3:iw*0.64:ih*0.5',      # revisor 19/12: só as mãos, a prancha e o caderno
         'E064': 'crop=iw*0.6:ih*0.6:iw*0.4:ih*0.12',      # revisor 19/12: Sônia + Rosa (a Helena saiu)
         'E066': 'crop=iw*0.6:ih*0.6:iw*0.4:ih*0.28',      # revisor 19/12: Léo + Rosa (sem a porta vazia)
-        'E080': 'crop=iw*0.55:ih*0.55:iw*0.22:ih*0.38'},  # revisor 19/12: Rosa + prancha + frente da locomotiva
+        'E080': 'crop=iw*0.55:ih*0.55:iw*0.22:ih*0.38',   # revisor 19/12: Rosa + prancha + frente da locomotiva
+        'E018': 'crop=iw*0.55:ih*0.55:iw*0.05:ih*0.3',    # revisor 20/12: Rosa e os carretéis (o sofá vazio fora)
+        'E082': 'crop=iw*0.6:ih*0.6:iw*0.1:ih*0.2',       # revisor 20/12: Rogério e Léo (a locomotiva diferente fora)
+        'E068': 'crop=iw*0.68:ih*0.68:iw*0.2:ih*0.12'},   # revisor 20/12: Helena e Rosa na mesa (a sala vazia fora)  # revisor 19/12: Rosa + prancha + frente da locomotiva
     'como_imagem': [],
-    'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E012', 'E021', 'E035', 'E050', 'E068', 'E080', 'E092')},
+    'motion': [], 'luz': [], 'transicoes': {c: 'fadeblack' for c in ('E012', 'E021', 'E035', 'E050', 'E068', 'E080')},  # 20/12: E092 sem preto (mesma conversa do E091)
     'abertura': {'depois_do_bloco': achar('E012') - 1, 'arquivo_drive': '1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC'},
     'teaser_proximo': {'episodio': 'rp-ep05', 'prefixo': 'rp5-', 'cenas': ['E002', 'E003', 'E013', 'E014', 'E058'], 'pasta': '1wvF151C_CV8GMTcd4rj2hO3E-HG8jA2k'},
     'creditos': ['A RUA DE PEDRA', 'Episódio 4 — A menina da mala', '', 'Criado e narrado por', 'PROF. ARILIO', '', 'Uma produção', 'RECURSOS COGNITIVOS', '',

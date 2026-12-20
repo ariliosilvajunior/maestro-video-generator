@@ -1011,7 +1011,10 @@
   "E060": "crop=iw*0.3:ih*0.3:iw*0.64:ih*0.5",
   "E064": "crop=iw*0.6:ih*0.6:iw*0.4:ih*0.12",
   "E066": "crop=iw*0.6:ih*0.6:iw*0.4:ih*0.28",
-  "E080": "crop=iw*0.55:ih*0.55:iw*0.22:ih*0.38"
+  "E080": "crop=iw*0.55:ih*0.55:iw*0.22:ih*0.38",
+  "E018": "crop=iw*0.55:ih*0.55:iw*0.05:ih*0.3",
+  "E082": "crop=iw*0.6:ih*0.6:iw*0.1:ih*0.2",
+  "E068": "crop=iw*0.68:ih*0.68:iw*0.2:ih*0.12"
  },
  "como_imagem": [],
  "motion": [
@@ -1077,8 +1080,7 @@
   "E035": "fadeblack",
   "E050": "fadeblack",
   "E068": "fadeblack",
-  "E080": "fadeblack",
-  "E092": "fadeblack"
+  "E080": "fadeblack"
  },
  "abertura": {
   "depois_do_bloco": 9,

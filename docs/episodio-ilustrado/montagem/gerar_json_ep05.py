@@ -60,6 +60,11 @@ ep['motion'] += [{'arquivo': 'titulo', 'bloco': ab, 'pos': 0.0},
                  {'arquivo': 'nome_Rogerio', 'bloco': achar('E013'), 'pos': 0.45},
                  {'arquivo': 'nome_Davi', 'bloco': achar('E018'), 'pos': 0.2}]
 ep['luz'] = [{'bloco': b, 'pos': 0.0} for b in range(ab, len(blocos), 12)]
+# 20/12/2026: trechos com uma cena só por tempo demais (a montagem trava). Sem refazer nada: só ajusto onde cada cena
+# entra (segundo da linha do tempo) e, no fim, uso a tela do gráfico (E034c) e o lanche do mutirão (E021k, imagem).
+blocos[79]['cenas'] = ['E089b', 'E034c']
+blocos[80]['cenas'] = ['E021k']
+ep['cortes'] = {'E009': 51.0, 'E010': 60.3, 'E044': 352.0, 'E045': 363.5, 'E086': 596.0}
 json.dump(ep, open(os.path.join(AQ, 'rp-ep05.json'), 'w'), ensure_ascii=False, indent=1)
 cen = [c for b in blocos for c in b['cenas']]
 print(len(blocos), 'blocos', len(dict.fromkeys(cen)), 'cenas | abertura depois do bloco', ep['abertura']['depois_do_bloco'],

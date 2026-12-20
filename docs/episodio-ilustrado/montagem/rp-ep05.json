@@ -807,14 +807,15 @@
   {
    "tipo": "N",
    "cenas": [
-    "E089b"
+    "E089b",
+    "E034c"
    ],
    "texto": "[warm] E se você quis ver de perto a sala da Helena funcionando, o rastreio, as atividades, os documentos do AEE num lugar só: o sistema que aparece aqui existe de verdade. Foi feito por um professor de AEE, para professores. O link está na descrição."
   },
   {
    "tipo": "N",
    "cenas": [
-    "E089b"
+    "E021k"
    ],
    "texto": "[warm] Se essa história te tocou, manda para um professor, uma professora, uma família que precisa ouvir isso hoje."
   },
@@ -997,5 +998,12 @@
   "Recursos Cognitivos",
   "",
   "Até o próximo episódio."
- ]
+ ],
+ "cortes": {
+  "E009": 51.0,
+  "E010": 60.3,
+  "E044": 352.0,
+  "E045": 363.5,
+  "E086": 596.0
+ }
 }
