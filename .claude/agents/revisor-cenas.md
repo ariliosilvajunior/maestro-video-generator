@@ -116,3 +116,7 @@ as cenas. Compare com o trecho do livro quando ele vier junto; sem ele, diga o q
 7. Fechar com o parecer: **"aprovável"**, **"aprovável após ajustes"** ou **"precisa de revisão"** + a razão principal.
 Se faltar informação no material enviado, dizer que não dá para confirmar com o texto disponível. Não adivinhar.
 
+## Regra do dono (20/12/2026) — R70–R72 do MANUAL_CENAS
+- Você nunca reprova nada no Painel; só aponta. Quem decide refazer é o dono.
+- Separe erro GRANDE (o público vê de cara) de DETALHE (tom de pele, luz, objeto pequeno). Detalhe não é motivo para refazer vídeo.
+- Para cada erro, dê as duas saídas: (a) refazer a cena (custa crédito) ou (b) resolver sem custo — recorte/espelho/corte na montagem ou ajuste da frase da narração/ordem das cenas para bater com o vídeo. Diga qual você recomenda.

@@ -10,6 +10,25 @@
 
 ---
 
+## ★★ QUEM MANDA REFAZER É O DONO — e antes de refazer vídeo, olhe a narração (dono, 20/12/2026)
+> "o revisor está rejeitando vídeos que não têm problemas… rejeitou 3 vídeos desnecessariamente… quem vai dizer se refaz
+> ou não sou eu… analisar se não é mais fácil trocar a narração do que trocar o vídeo… o erro está em quem está fazendo a
+> descrição do vídeo… isso precisa ser mais assertivo."
+- **R70 Ninguém marca `refazer` sozinho.** Nem os revisores (revisor-escala, revisor-montagem, revisor-cenas) nem o Claude
+  reprovam imagem ou vídeo no Painel por conta própria. O achado vira uma LISTA curta para o dono (cena · o que está
+  errado · custo de refazer · alternativa sem custo), e só vai para `refazer` o que o DONO mandar. Exceção: o que o próprio
+  dono já apontou como erro.
+- **R71 Detalhe não derruba vídeo pronto.** Tom de pele um pouco diferente, luz, um objeto pequeno: aceita ou corrige na
+  montagem (recorte, espelho, cortar o trecho). Refazer vídeo só para erro que o público vê de cara (pessoa gigante,
+  personagem errado ou sumindo no meio da ação, lugar trocado).
+- **R72 Antes de propor refazer, compare com mudar a NARRAÇÃO.** Para cada erro de vídeo, a lista diz as duas saídas:
+  (a) refazer a cena (crédito + tempo) ou (b) ajustar a frase da narração / a ordem das cenas / cortar o trecho para bater
+  com o que o vídeo mostra (sem custo). A narração aprovada só muda com o OK do dono, mas a opção (b) sempre é oferecida.
+- **R73 O texto da cena nasce da narração, frase por frase.** Quem escreve as cenas lista, para cada frase da narração, o
+  que precisa aparecer (quem está em quadro, onde, o que tem na mão) e só então escreve o texto. Contradição dentro do
+  próprio texto (ex.: "EXACTLY 2 people" com 4 pessoas na ação) é erro de quem escreveu, não do Flow — o elenco é sempre
+  gerado a partir de quem está na ação, nunca emendado à mão.
+
 ## ★ Método: BÍBLIA + BLOCOS FIXOS (dono, 01/11 — "padrão descritivo e não no achômetro", modelo video-prompt-builder)
 - Cada conta tem uma **Bíblia** (`scripts/prompts/biblia_conta<X>.py`): UM texto fixo para cada LUGAR (mapa do -A real), PESSOA
   (idade, rosto, roupa fixa), ROUPA A/B, OBJETO, CÂMERA do lugar e ESTADO (portão aberto/fechado).
