@@ -3,7 +3,9 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter
 FN='/home/user/maestro-video-generator/docs/episodio-ilustrado/montagem/fontes/Goodly-Bold.woff'
 f1=ImageFont.truetype(FN,26); f2=ImageFont.truetype(FN,24)
 BG=(243,242,238); FLOOR=700; DTOP=110; DH=FLOOR-DTOP
-porta=Image.open('PE15P.jpg').convert('RGB').crop((760,110,1007,701))
+# 20/12/2026 revisor: a porta é a de madeira inteira (a mesma das folhas refeitas), não a PE15P com vidro
+import os
+porta=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'porta_madeira.png')).convert('RGB')
 def recorte(path,box):
     im=Image.open(path).convert('RGB').crop(box); a=np.array(im).astype(int)
     m=(a.min(2)<215)|((a.max(2)-a.min(2))>28)

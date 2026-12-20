@@ -104,19 +104,20 @@ cena("E009", "Lúcia de braços abertos; a Rosa vira o rosto para os trilhos", "
      "On the platform: Rosa and Dona Sônia at camera-left; Lúcia at camera-right stands two steps away from Rosa with her arms opened wide at her sides, "
      "palms up, still wearing her round straw hat; a clear space stays between them. Rosa turns her face away, looking at the rails, her alphabet board "
      "under her arm. Lúcia's small brown cloth travel bag stands at her feet.",
-     "Rosa turns her head toward the rails; Lúcia keeps her arms open.")
+     "Rosa turns her head toward the rails; Lúcia stays still with her arms open.")
 cena("E009b", "Close: a fita branca na trança da Rosa", "CE40", "close", "est_manha", [R], False,
-     "Extreme close-up of one of Rosa's braids tied with a small white ribbon.", "the white ribbon stirs a little.")
+     "Extreme close-up of one of Rosa's braids tied with a small white ribbon.", "Rosa breathes in slowly; the braid rises a tiny bit with her breath.")
 cena("E010", "Close: Lúcia põe o chapéu no banco e segura a sacola", "CE40-B", "close", "est_manha", [LU], False,
      "Close-up of Lúcia by the nearest wooden bench of the platform: she has put her round straw hat on the bench and holds the handles of her small "
      "brown cloth travel bag with both hands.", "her hands tighten on the bag handles.")
 cena("E011", "Léo chega correndo, cadarço solto, Faísca atrás", "CE40", "patio", "est_manha", [L], True,
      "Medium shot framed on Léo and Faísca only: Léo runs along the platform from camera-right toward camera-left, one shoelace untied; Faísca runs "
      "right behind him in the same direction.", "Léo runs one step forward; the dog follows.")
-cena("E012", "Léo se apresenta para a Lúcia como 'secretário da Rosa'", "CE40", "media", "est_manha", [L, LU, R], True,
-     "On the platform Léo stands in front of Lúcia with one hand on his chest, talking proudly, a big grin with a missing tooth; Lúcia, bare-headed, "
-     "holds her cloth bag handles with both hands, surprised. Rosa stands beside Lúcia at camera-left, her alphabet board under her arm; "
-     "Faísca sits behind Léo. Medium shot: only these four are in frame.",
+cena("E012", "Léo se apresenta para a Lúcia como 'secretário da Rosa'", "CE40", "patio", "est_manha", [L, LU, R], True,
+     "Medium shot on the wooden platform framed tightly on four figures, nobody else visible: Rosa at the camera-left edge, one step away from "
+     "her mother, half turned away, her alphabet board under her arm; Lúcia, bare-headed, in the centre, holding the handles of her small brown "
+     "cloth travel bag with both hands, surprised; Léo at camera-right facing Lúcia in three-quarter view, one hand on his chest, a big grin with "
+     "a missing tooth; Faísca sits at Léo's feet.",
      "Léo nods proudly; Lúcia blinks.")
 cena("E013", "O Faísca desfila pela plataforma com o chapéu de palha na boca", "CE40-B", "close", "est_manha", [], True,
      "Low close-up at dog height: Faísca trots toward camera-left along the platform planks next to the empty wooden bench, Lúcia's round straw hat "
@@ -125,12 +126,12 @@ cena("E014", "Close: o canto da boca da Rosa treme — quase um sorriso", "CE40"
      "Close-up of Rosa watching something to the side, the corner of her mouth just starting to curl into a tiny smile.", "the corner of her mouth lifts a little.")
 
 # ---------------- 2 — a subida e a casa ----------------
-cena("E015", "Todos subindo a Rua de Pedra, o Faísca com o chapéu", "CE39", "geral", "rua_manha", [SO, R, LU], True,
-     "On the cobblestone street in front of Dona Sônia's house everybody walks toward camera-right, up the sloping street: Dona Sônia in front, "
-     "Rosa next to her aunt, and Lúcia, bare-headed, a few steps behind carrying her small brown cloth travel bag; Faísca carries "
-     "the round straw hat in his mouth.", "they walk one slow step up the street.")
+cena("E015", "Todos subindo a Rua de Pedra, o Faísca com o chapéu", "CE39", "geral", "rua_manha", [SO, R, L], True,
+     "On the cobblestone street in front of Dona Sônia's house Dona Sônia, Rosa and Léo walk toward camera-right, up the sloping street, faces in "
+     "three-quarter view toward the camera: Dona Sônia in front, Rosa next to her aunt holding her hand, her alphabet board under her other arm; "
+     "Léo beside them talking, one hand raised; Faísca trots behind them with the round straw hat in his mouth. Nobody walks toward the camera.", "they walk one slow step up the street.")
 cena("E016", "Rosa sempre do lado da tia, nunca da mãe", "CE39", "patio", "rua_manha", [R, SO, LU], False,
-     "Medium shot framed on Rosa holding Dona Sônia's hand, walking toward camera-right, and Lúcia, bare-headed, a few steps behind them carrying her "
+     "Medium shot framed on Rosa holding Dona Sônia's hand, her alphabet board under her other arm, walking toward camera-right, and Lúcia, bare-headed, a few steps behind them carrying her "
      "small brown cloth travel bag; nobody else is in frame.", "Rosa holds her aunt's hand tighter; Lúcia looks at them.")
 cena("E017", "Close: Lúcia subindo a rua com a sacola pesada", "CE39", "close", "rua_manha", [LU], False,
      "Close-up of Lúcia, bare-headed, walking toward camera-right up the street, the small brown cloth travel bag hanging heavy from one hand, almost "
@@ -157,7 +158,8 @@ cena("E024", "Close: Sônia — 'ela entende tudo. Sempre entendeu.'", "CE39-I",
      "Close-up of Dona Sônia speaking gently, a warm firm look.", "she nods slowly.")
 cena("E025", "Close: Lúcia põe a mão na boca", "CE39-I", "close", "manha", [LU], False,
      "Close-up of Lúcia with one hand over her mouth, her eyes filling with tears.", "she presses her hand to her mouth.")
-COLCHAO = "a thin mattress with a white sheet lies on the floor between the small stool and the bed, at camera-left of the door"
+COLCHAO = ("a thin mattress with a blue-and-white checked cover lies on the floor in the foreground, in front of the small stool and the bed, "
+           "exactly where it is in rp4-E024")
 cena("E026", "Lúcia na porta do quarto; Rosa no colchão", "CE39-Q", "media", "tarde", [LU, R], False,
      f"In Léo's bedroom {COLCHAO}. The navy-blue door at camera-right is half open, swung into the room; Lúcia stands in the doorway, knocking softly "
      "on the door frame, speaking quietly. Rosa sits on the mattress, her alphabet board on her lap.", "Lúcia's knuckles tap the door frame softly.")
@@ -175,11 +177,15 @@ cena("E029", "Close: Lúcia chorando sem barulho no banco", "CE40-B", "close", "
      "her shoulders shake; she does not make a sound.")
 cena("E030", "Close: Lúcia olhando os trilhos — 'onde foi que eu errei?'", "CE40-B", "close", "est_tarde", [LU], False,
      "Close-up of Lúcia on the bench staring at the empty rails, lost in thought.", "she stares at the rails, very still.")
-cena("E031", "Lúcia de costas no banco, ao pôr do sol, o lugar ao lado vazio — pergunta para comentar", "CE40-B", "media", "est_tarde", [LU], False,
-     f"{BANCO}, seen from behind in the sunset light; the camera-right half of the bench beside her is empty.", "the sunset light fades slowly; she stays still.")
+cena("E031", "Lúcia de costas no banco, ao pôr do sol, o lugar ao lado vazio — pergunta para comentar", "CE40-B", "patio", "est_tarde", [LU], False,
+     "Medium shot of Lúcia at the camera-left end of the nearest bench, seen three-quarter from the front, small in the frame, shoulders bent, "
+     "looking down at the rails; the camera-right half of the bench beside her is empty; her small brown cloth travel bag stands at her feet.",
+     "she lowers her head a little.")
 cena("E032", "Helena senta do lado da Lúcia, o caderno marrom debaixo do braço", "CE40-B", "media", "est_tarde", [H_, LU], False,
-     f"{BANCO}; Prof. Helena sits down at her camera-right, the brown notebook under her arm, not saying anything.",
+     f"{BANCO}; Prof. Helena sits down at her camera-right, the brown notebook under her arm, not saying anything. Lúcia's cloth travel bag "
+     "stays at her feet exactly as in rp6-E028.",
      "Helena settles on the bench; Lúcia wipes her eyes.")
+de("E032", "E028")   # revisor 20/12: a sacola fica aos pés dela, no mesmo ângulo
 cena("E033", "Close: Helena em silêncio, só sentada", "CE40-B", "close", "est_tarde", [H_], False,
      "Close-up of Prof. Helena sitting on the bench, quiet and calm, looking ahead; the brown notebook lies closed on her lap.", "she breathes in slowly.")
 cena("E034", "Close: Lúcia desabafa, chorando — 'eu fui embora'", "CE40-B", "close", "est_tarde", [LU], False,
@@ -207,9 +213,12 @@ cena("E041", "Close: Lúcia abre a boca e fecha — não sabe responder", "CE40-
 
 # ---------------- 4 — segunda, a sala de recursos ----------------
 vazia("E042", "Segunda de manhã: a escola (sem gente)", "CE01-R", "geral", "manha",
-      "The school building on Monday morning: the stone steps behind the open iron gate, nobody in front of the school.",
+      "The school building on Monday morning, exactly as in the attached place image but with NO people: the woman and the small boy standing "
+      "at camera-left in front of the low wall are removed and the cobblestones there are empty; the iron gate stays open, both leaves swung "
+      "inward. Soft cool morning light from camera-left.",
       "the morning light slowly grows warmer on the school front.")
-LADO = "Lúcia stands beside Prof. Helena's chair on the teacher's side of the attendance desk; Helena is seated"
+LADO = ("Helena sits on the single chair at the camera-left side of the attendance desk, facing camera-right toward the windows; Lúcia "
+        "stands beside Helena's chair on that same teacher's side of the desk")
 cena("E043", "Lúcia entra na sala de recursos reformada com a Helena", "CE08-R", "geral", "manha", [H_, LU], False,
      "In the renovated resource room Prof. Helena and Lúcia both stand just inside the doorway on the back wall, facing the camera, Lúcia looking "
      "around at the attendance desk and the desk lamp.", "Lúcia looks around the room slowly.")
@@ -219,7 +228,7 @@ cena("E044", "Helena mostra no computador o que a Rosa fez em duas semanas", "CE
 cena("E045", "Close: o dedo da Helena na folha de contas de hoje, todas certas", "CE08-R", "close", "manha", [H_], False,
      "Close-up of Prof. Helena's finger on a printed sheet of paper with rows of small sums, each one ticked (no readable numbers).", "her finger slides down the ticked sums.")
 cena("E046", "Léo espia na porta — 'mais rápido que a calculadora da cantina!'", "CE08-R", "media", "manha", [L, H_, LU], False,
-     f"At the open door of the resource room Léo leans in through the doorway, grinning, one hand raised; at the attendance desk {LADO}; both turn to look at him.",
+     f"The door is open, swung into the room on its camera-left hinge; behind Léo only the pale school corridor is seen. Léo leans in through the doorway, grinning, one hand raised; at the attendance desk {LADO}; both turn to look at him.",
      "Léo grins in the doorway; Helena and Lúcia turn their heads.")
 cena("E047", "Close: os desenhos de trem da Rosa nas mãos da Helena", "CE08-R", "close", "manha", [H_], False,
      "Close-up of Prof. Helena's hands holding a few pencil drawings of a steam locomotive, every wheel and bolt carefully drawn (no words).", "her hands turn to the next drawing.")
@@ -260,7 +269,7 @@ cena("E061", "Lúcia comemora sacudindo as mãos no ar, como o Léo ensinou", "C
      f"{MESA} Medium shot: Lúcia celebrates by shaking both hands in the air above her head, the way Léo shows her beside her; Rosa puts down a plate.",
      "Lúcia and Léo shake their hands in the air; Rosa sets the plate down.")
 cena("E062", "Rogério chega de graxa até o cotovelo, estende a mão e recolhe; Lúcia ri", "CE39", "patio", "rua_tarde", [RO, LU], False,
-     f"{MESA} Medium shot by the table: Rogério, with black grease up to his elbows, holds out his hand to Lúcia, then looks at it and pulls it back; Lúcia laughs.",
+     f"{MESA} Medium shot by the table: Rogério, with black grease up to his elbows, holds out his greasy hand toward Lúcia and looks down at it, surprised; Lúcia laughs.",
      "Rogério pulls his greasy hand back; Lúcia laughs.")
 cena("E063a", "A mesa quase pronta: Sônia, Léo, Rogério e Helena já sentados (base da E063)", "CE39", "geral", "rua_tarde", [SO, L, RO, H_], False,
      f"{MESA} Seated on the far side of the table, from camera-left to camera-right: Dona Sônia, Léo, Rogério and Prof. Helena. Three chairs are "
@@ -274,7 +283,7 @@ cena("E063", "Todos sentados; Lúcia na ponta da esquerda, a cadeira do lado da 
      "Rosa turns her head a little toward the far camera-left end where Lúcia sits.")
 de("E063", "E063a")
 vazia("E064", "Close: a cadeira vazia do lado da Rosa (sem gente)", "CE39", "close", "rua_tarde",
-      "Close-up of the empty wooden chair at the camera-right end of the long table with the checked tablecloth, no plate in front of it.",
+      "Close-up of the empty wooden chair at the camera-right end of the long table, the SAME wooden chair and red-and-cream checked tablecloth as OB26, no plate in front of it.",
       "the warm light slides slowly over the empty chair.")
 cena("E065", "Rosa leva o prato da mãe até a cadeira vazia do lado dela", "CE39", "geral", "rua_tarde", [LU, R], False,
      "Keep this image EXACTLY (the same table, the same people in the same seats, the same camera); change only: Rosa stands at the near side of the "
@@ -282,7 +291,7 @@ cena("E065", "Rosa leva o prato da mãe até a cadeira vazia do lado dela", "CE3
      "Rosa carries the plate one step toward camera-right.")
 de("E065", "E063")
 cena("E066a", "Close: a mão da Rosa bate duas vezes na cadeira", "CE39", "close", "rua_tarde", [R], False,
-     "Close-up of Rosa's hand patting the seat of the camera-right end chair, with Lúcia's plate, glass and napkin now in front of it.", "her hand pats the chair twice.")
+     "Close-up of Rosa's hand patting the seat of the camera-right end chair (the SAME wooden chair and red-and-cream checked tablecloth as OB26), with Lúcia's plate, glass and napkin now in front of it.", "her hand pats the chair twice.")
 cena("E066", "Lúcia senta do lado da filha", "CE39", "geral", "rua_tarde", [LU, R], False,
      "Keep this image EXACTLY (the same table, the same people in the same seats, the same camera); change only: Rosa sits again in her own chair and "
      "Lúcia now sits on the camera-right end chair beside Rosa; the camera-left end chair is EMPTY, with no plate.",
@@ -297,7 +306,7 @@ cena("E068", "A mesa inteira em silêncio, até o Faísca", "CE39", "geral", "ru
 de("E068", "E066")
 cena("E069", "Close: Rosa encosta a cabeça no braço da mãe", "CE39", "close", "rua_tarde", [R, LU], False,
      "Close-up of Rosa leaning her head against her mother's arm; Lúcia nods again and again, tears on her cheeks, her hands resting in her own lap. "
-     "Rosa's braid with its white ribbon is clearly visible.", "Lúcia nods; Rosa keeps her head on her mother's arm.")
+     "Rosa's braid with its white ribbon is clearly visible.", "Lúcia nods slowly once; Rosa stays still, her head resting on her mother's arm.")
 cena("E069b", "Close: Lúcia vê a fita branca na trança", "CE39", "close", "rua_tarde", [LU, R], False,
      "Close-up: Rosa's braid with the small white ribbon sharp in the foreground; behind it, slightly out of focus, Lúcia's face looking at the ribbon, "
      "eyes wet, her hands together at her own chest.", "Lúcia's eyes fill with tears.")
@@ -344,9 +353,26 @@ NOTAS = ("A RUA DE PEDRA · Episódio 06 — A mãe da Rosa. Narração APROVADA
          "ser aprovada. Abertura fria A01/A02 reaproveita E029/E009 na montagem. Roupa: guarda_roupa.bloco(6), a mesma o episódio inteiro (R67).")
 
 
+# ---------------- correções da 2ª revisão (revisor-cenas 20/12) ----------------
+MANTEM = {"E063": 4, "E065": 4, "E066": 4, "E068": 4}
+FIGURANTES = {"E004": "Plus the TWO generic passengers described above (an elderly man with a small birdcage and a young woman carrying a baby), "
+                      "seen from behind, with no character sheet."}
+SEM_PLANTA = {"E012"}
+COM_OB26 = {"E054", "E064", "E066a", "E067"}
+_L = {"costura": "soft cool morning daylight through the open window on the back wall, behind the sewing table",
+      "quarto": "warm golden afternoon light through the open window at camera-left",
+      "escola": "soft cool morning daylight from the tall windows on the right wall (camera-right)",
+      "escola_tarde": "warm golden late-afternoon light from the tall windows at camera-right",
+      "oficina": "warm beams through the dusty windows on the back wall at camera-left, plus an oil lamp"}
+LUZ_CENA = {**{f"E0{n}": _L["costura"] for n in range(20, 26)}, "E026": _L["quarto"], "E027": _L["quarto"],
+            **{f"E0{n}": _L["escola"] for n in list(range(43, 52)) + [77, 78, 79]},
+            "E073": _L["escola_tarde"], "E074": _L["escola_tarde"], "E076": _L["escola_tarde"], "E070": _L["oficina"], "E071": _L["oficina"]}
+
+
 def montar():
     cs = ep4.montar()
     lugar = {s["cod"]: s["lugar"] for s in ep4.S}
+    luz_de = {s["cod"]: s["luz"] for s in ep4.S}
     for c in cs:
         c["obs"] = c["obs"].replace("rp4-", "rp6-")
         if c["codigo"] in VAZ:
@@ -363,9 +389,30 @@ def montar():
             m = re.search(r"ANEXAR (.*?) · salvar", c["obs"])
             fica = m.group(1).split(" + ")  # conferidor exige ficha + folha de altura de cada um
             c["obs"] = c["obs"].replace(m.group(1), " + ".join(fica))
+        if c["codigo"] in SEM_PLANTA:
+            pl = None
         if pl:
             c["obs"] = c["obs"].replace(" · salvar como", f" + {pl} · salvar como")
             c["imagem"] = c["imagem"].rstrip() + FRASE_PLANTA
+        # revisor 20/12: quem já está sentado na imagem aberta conta no elenco (senão o Flow apaga os outros)
+        if c["codigo"] in MANTEM:
+            n = MANTEM[c["codigo"]]
+            m = re.search(r"CAST \(most important\): EXACTLY (\d+) (?:person|people) in this image, all of them our existing puppets — ", c["imagem"])
+            k = int(m.group(1))
+            c["imagem"] = c["imagem"].replace(m.group(0), f"CAST (most important): EXACTLY {k + n} people in this image: the {n} people already "
+                                              "seated in the opened image stay exactly as they are (same faces, clothes and chairs), plus "
+                                              f"these {k} puppets — ")
+        if c["codigo"] in FIGURANTES:
+            m = re.search(r"CAST \(most important\): EXACTLY (\d+) (?:person|people) in this image, all of them our existing puppets — ", c["imagem"])
+            c["imagem"] = c["imagem"].replace(m.group(0), f"CAST (most important): EXACTLY {m.group(1)} named puppets — ")
+            c["imagem"] = c["imagem"].replace("Never invent anyone else,", FIGURANTES[c["codigo"]] + " Never invent anyone else beyond them,")
+        if c["codigo"] in COM_OB26 and "OB26" not in c["obs"]:
+            c["obs"] = c["obs"].replace(" · salvar como", " + OB26 · salvar como")
+        # OB26 por aprovar no Kit: o robô já segura sozinho as cenas que anexam peça do Kit pendente (_kit_pendente)
+        if c["codigo"] in LUZ_CENA:
+            velha = _ep3.LUZ[luz_de[c["codigo"]]]
+            assert velha in c["imagem"], c["codigo"]
+            c["imagem"] = c["imagem"].replace(velha, LUZ_CENA[c["codigo"]])
     return cs
 
 
