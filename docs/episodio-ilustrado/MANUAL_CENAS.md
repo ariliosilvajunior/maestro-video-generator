@@ -29,6 +29,13 @@
   próprio texto (ex.: "EXACTLY 2 people" com 4 pessoas na ação) é erro de quem escreveu, não do Flow — o elenco é sempre
   gerado a partir de quem está na ação, nunca emendado à mão.
 
+- **R74 Kit limpo, sempre (dono, 20/12/2026 — autorização permanente).** Peça do Kit que está ERRADA, ANTIGA (substituída
+  por outra) ou DUPLICADA (dois arquivos com o mesmo código) vai para a lixeira do Drive NA HORA, sem perguntar — "se não
+  usamos, ou é antiga ou está errada, era para você entender e deletar para não voltar a acontecer". Nunca renomear e
+  deixar lá. Antes de apagar, ABRA as duas imagens e confira qual é a certa contra a planta (PLxx) — em 20/12 a CE08 certa
+  era a MAIS ANTIGA (porta no fundo) e a mais nova estava errada (porta na parede lateral). O robô do Flow, ao achar dois
+  arquivos com o mesmo código, para a cena e avisa no Painel.
+
 ## ★ Método: BÍBLIA + BLOCOS FIXOS (dono, 01/11 — "padrão descritivo e não no achômetro", modelo video-prompt-builder)
 - Cada conta tem uma **Bíblia** (`scripts/prompts/biblia_conta<X>.py`): UM texto fixo para cada LUGAR (mapa do -A real), PESSOA
   (idade, rosto, roupa fixa), ROUPA A/B, OBJETO, CÂMERA do lugar e ESTADO (portão aberto/fechado).
