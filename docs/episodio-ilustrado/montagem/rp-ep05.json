@@ -1,0 +1,1001 @@
+{
+ "chave": "rp-ep05",
+ "titulo": "A Rua de Pedra — Episódio 5: A mesa nova",
+ "prefixo": "rp5-",
+ "pasta_cenas": "1wvF151C_CV8GMTcd4rj2hO3E-HG8jA2k",
+ "pasta_entrega": "1RSVVty1BcW70fsiUkYlMzu3KvrSQJ6Cj",
+ "voz_narrador": "7E34QW8YpZNX1CILBhmz",
+ "sfx": {
+  "festa": {
+   "texto": "Muffled lively Brazilian family birthday party inside a small house: many relatives chatting and laughing, music playing, plates and pot lids clinking",
+   "seg": 6
+  },
+  "sino": {
+   "texto": "Small town morning: a distant church bell rings twice, birds chirping, calm",
+   "seg": 4
+  },
+  "carrinhos": {
+   "texto": "Small toy cars rolling on a wooden floor and clicking as a child lines them up",
+   "seg": 3
+  },
+  "relogio": {
+   "texto": "Quiet old office: a wall clock ticking slowly, distant street sounds through a window",
+   "seg": 6
+  },
+  "oculos": {
+   "texto": "Taking off small metal eyeglasses and rubbing the lenses with a cloth, close and quiet",
+   "seg": 2
+  },
+  "caneta": {
+   "texto": "Old pen scribbling quickly on a small paper notepad, then a page being torn off",
+   "seg": 3
+  },
+  "onibus": {
+   "texto": "Old diesel intercity bus engine starting and driving away on a countryside road at dawn",
+   "seg": 5
+  },
+  "aplausos": {
+   "texto": "Passengers inside a bus cheering and applauding happily, laughter",
+   "seg": 3
+  },
+  "noite": {
+   "texto": "Quiet small town night, crickets, a distant dog",
+   "seg": 2.0
+  },
+  "pincel": {
+   "texto": "A paint brush slowly painting a wooden door, soft strokes, quiet school corridor",
+   "seg": 3
+  },
+  "recreio": {
+   "texto": "School playground at recess heard from a distance: children shouting and laughing, a ball bouncing",
+   "seg": 5
+  },
+  "colher": {
+   "texto": "A teaspoon stirring sugar in a ceramic coffee cup, clinking slowly and repeatedly, quiet room",
+   "seg": 4
+  },
+  "geladeira": {
+   "texto": "An old refrigerator door opening at night, the motor humming, silence around",
+   "seg": 3
+  },
+  "carro": {
+   "texto": "A small old car engine turning off, keys, then quiet night street with distant dog",
+   "seg": 3
+  },
+  "praca": {
+   "texto": "Small town square in the afternoon: birds singing, leaves rustling in the wind, calm",
+   "seg": 5
+  },
+  "porta": {
+   "texto": "An old wooden door creaking open in an empty school corridor, footsteps",
+   "seg": 2
+  },
+  "criancas": {
+   "texto": "A group of happy children arriving at a house, laughing and talking, a gate opening",
+   "seg": 4
+  },
+  "festa_criancas": {
+   "texto": "Children birthday party in a backyard: many kids laughing and playing, balloons, happy",
+   "seg": 5
+  },
+  "parabens": {
+   "texto": "Muffled group of people singing happy birthday in Portuguese style and clapping, heard from outside",
+   "seg": 4
+  },
+  "noite_rua": {
+   "texto": "Quiet cobblestone street at night: crickets, a distant dog, soft wind",
+   "seg": 4
+  },
+  "choro_crianca": {
+   "texto": "A small child crying loudly and sobbing, muffled in a small room",
+   "seg": 3
+  },
+  "coracao": {
+   "texto": "Slow heavy heartbeat, tense, close and muffled",
+   "seg": 3
+  },
+  "suspiro": {
+   "texto": "A tired woman sighs deeply, soft and close",
+   "seg": 1.6
+  },
+  "risada_onibus": {
+   "texto": "Several adults laughing warmly inside a moving old bus",
+   "seg": 3
+  },
+  "grilos": {
+   "texto": "Night crickets outside a small house window, very calm",
+   "seg": 6
+  },
+  "risada_mulher": {
+   "texto": "A woman laughs softly with relief, warm",
+   "seg": 2
+  },
+  "portao": {
+   "texto": "An old iron school gate closing with a metallic clank",
+   "seg": 2
+  },
+  "tictac": {
+   "texto": "A kitchen wall clock ticking slowly in total silence",
+   "seg": 4
+  },
+  "motor": {
+   "texto": "A small old car engine turning off, then silence",
+   "seg": 2.5
+  },
+  "choro_contido": {
+   "texto": "A woman holding back tears, a soft trembling breath",
+   "seg": 2.5
+  },
+  "risada_casal": {
+   "texto": "A man and a woman laughing together on a park bench, birds",
+   "seg": 3
+  },
+  "criancas_correndo": {
+   "texto": "Kids running and laughing in a house, footsteps on wooden floor",
+   "seg": 4
+  },
+  "trem": {
+   "texto": "An old steam train arriving at a small station, hissing steam, bell",
+   "seg": 2.0
+  },
+  "apito": {
+   "texto": "A loud old steam train whistle blowing twice, small town",
+   "seg": 1.6
+  }
+ },
+ "blocos": [
+  {
+   "tipo": "S:sino:1.5",
+   "cenas": [
+    "E001",
+    "E002"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E001",
+    "E002"
+   ],
+   "texto": "[mysterious] No último episódio, chegou um envelope para a Helena. Da Secretaria de Educação. E ela ficou muito tempo sem abrir."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E003"
+   ],
+   "texto": "[softly] A Helena conhecia aquele tipo de envelope. Às vezes era para fechar uma sala. Às vezes era para mudar a professora de escola."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E004",
+    "E005"
+   ],
+   "texto": "[amused] O Léo, que passava pelo corredor, pegou o envelope e pôs contra a luz da janela."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E004",
+    "E005"
+   ],
+   "texto": "[curious] — Professora, aqui dentro tem uma folha. Uma só. Deve ser coisa curta… tipo \"tchau\"."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E004",
+    "E005"
+   ],
+   "texto": "[amused] A Helena tomou o envelope da mão dele. Com toda a calma do mundo."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E006",
+    "E007"
+   ],
+   "texto": "[amused] E abriu. De olho fechado."
+  },
+  {
+   "tipo": "G:0.8",
+   "cenas": [
+    "E006",
+    "E007"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E008"
+   ],
+   "texto": "[softly] Abriu um olho. Depois o outro."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E009",
+    "E010"
+   ],
+   "texto": "[surprised] Não era para fechar a sala. A Secretaria tinha aprovado um pedido que a Helena fez três anos atrás… e que ela nem lembrava mais: uma mesa nova. Uma mesa de atendimento de verdade. E, de quebra… uma reforma na sala. E um computador."
+  },
+  {
+   "tipo": "P:Helena",
+   "cenas": [
+    "E009",
+    "E010"
+   ],
+   "texto": "[laughs] Uma mesa! Uma reforma! E um computador! Três anos esperando… e eu com medo de abrir!"
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E011",
+    "E012"
+   ],
+   "texto": "[tense] Mas a carta tinha uma segunda parte. \"Até sexta-feira, mande um relatório: o que a sala de recursos fez este ano.\""
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E011",
+    "E012"
+   ],
+   "texto": "[thoughtful] A Helena olhou a sala. Como é que se coloca num papel o que uma criança aprendeu?"
+  },
+  {
+   "tipo": "G:1.0",
+   "cenas": [
+    "E011",
+    "E012"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E013",
+    "E014"
+   ],
+   "texto": "[cheerful] Na quarta-feira, a mesa chegou. Numa caixa enorme, chata, que o Rogério trouxe da estação no carrinho de mão, com o Léo ajudando."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E015",
+    "E016"
+   ],
+   "texto": "[amused] Só tinha um problema. A caixa não passava na porta azul."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E015",
+    "E016"
+   ],
+   "texto": "[amused] Tentaram de pé. Tentaram deitada. Tentaram de lado."
+  },
+  {
+   "tipo": "P:Rogerio",
+   "cenas": [
+    "E017"
+   ],
+   "texto": "[strained] Gira! Gira pro outro lado, Léo!"
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E017"
+   ],
+   "texto": "[amused] O Léo girou. Para o lado errado."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E018",
+    "E019"
+   ],
+   "texto": "[amused] Quem resolveu foi o Davi. Ele olhou a porta, olhou a caixa… e apontou: na diagonal. Passou raspando."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E020",
+    "E021",
+    "E021b",
+    "E021h",
+    "E021c",
+    "E021i",
+    "E021d",
+    "E021j",
+    "E021k",
+    "E021e",
+    "E021f",
+    "E021g"
+   ],
+   "texto": "[warm] Lá dentro, a reforma já tinha começado. A mesa velha foi saindo. A mesa de madeira gasta, das pernas soltas, que tinha mudado de lugar umas mil vezes."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E020",
+    "E021",
+    "E021b",
+    "E021h",
+    "E021c",
+    "E021i",
+    "E021d",
+    "E021j",
+    "E021k",
+    "E021e",
+    "E021f",
+    "E021g"
+   ],
+   "texto": "[amused] A sala tinha até uma segunda porta, emperrada, que ninguém usava fazia anos. O Rogério fechou de vez e a Helena pendurou um quadro no lugar. Ficou uma porta só: a azul, no fundo."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E020",
+    "E021",
+    "E021b",
+    "E021h",
+    "E021c",
+    "E021i",
+    "E021d",
+    "E021j",
+    "E021k",
+    "E021e",
+    "E021f",
+    "E021g"
+   ],
+   "texto": "[warm] O assoalho velho, que rangia e tinha tábua solta, deu lugar a um piso novo, liso, de madeira clara. As paredes descascadas ganharam tinta nova: verde-água bem clarinho, com uma faixa azul."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E020",
+    "E021",
+    "E021b",
+    "E021h",
+    "E021c",
+    "E021i",
+    "E021d",
+    "E021j",
+    "E021k",
+    "E021e",
+    "E021f",
+    "E021g"
+   ],
+   "texto": "[warm] E no fundo, no lugar das prateleiras tortas, entrou uma estante nova, inteira, com caixas coloridas. Uma cor para cada coisa que se trabalha com o aluno: atenção, memória, linguagem, coordenação. Os jogos de encaixe, os quebra-cabeças, o jogo da memória, as letras de madeira… cada um na sua caixa, cada caixa no seu lugar."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E020",
+    "E021",
+    "E021b",
+    "E021h",
+    "E021c",
+    "E021i",
+    "E021d",
+    "E021j",
+    "E021k",
+    "E021e",
+    "E021f",
+    "E021g"
+   ],
+   "texto": "[warm] A mesinha redonda foi para perto das janelas, em cima do tapete. E o lado esquerdo ficou vazio, esperando a mesa nova."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E022"
+   ],
+   "texto": "[warm] O Rogério disse que ela ia para a oficina do trem. Mesa velha também merece um segundo trabalho."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E023",
+    "E024"
+   ],
+   "texto": "[amused] Aí veio a montagem. O Rogério abriu o manual. Letrinha miúda, página atrás de página. Ele virou a folha… e virou de novo. Estava de cabeça para baixo."
+  },
+  {
+   "tipo": "P:Rogerio",
+   "cenas": [
+    "E025"
+   ],
+   "texto": "[confused] Perna A no encaixe B… qual é a perna A?"
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E026",
+    "E027"
+   ],
+   "texto": "[thoughtful] O Davi não olhou para o manual. Olhou para o desenho na caixa. Uma vez só. Um tempão."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E028",
+    "E029"
+   ],
+   "texto": "[warm] E começou a entregar as peças para o pai. Na ordem certa. Uma perna. A outra. A tábua da frente. As gavetas."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E030"
+   ],
+   "texto": "[softly] O Rogério parou de ler e começou a obedecer o filho."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E031",
+    "E032"
+   ],
+   "texto": "[warm] Em meia hora, a mesa estava de pé. Retangular, de madeira cor de mel, com uma tábua na frente que esconde as pernas da professora. Encostada na parede da esquerda: a cadeira da Helena do lado da parede, as gavetas do lado dela, e duas cadeiras do outro lado. Uma mesa de atendimento de verdade. E em cima dela, o computador novo."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E033",
+    "E034",
+    "E034b",
+    "E034c",
+    "E034d"
+   ],
+   "texto": "[thoughtful] E a Helena anotou no caderno marrom uma coisa que ela já desconfiava: o Davi não pensa em palavras. Ele pensa em figuras. As palavras do manual não entravam. O desenho da caixa entrou inteirinho."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E033",
+    "E034",
+    "E034b",
+    "E034c",
+    "E034d"
+   ],
+   "texto": "[warm] Aí ela ligou o computador novo e passou para o sistema o rastreio que tinha feito com o Davi no papel, no começo do ano. Na hora, o gráfico apareceu, em cores, dizendo a mesma coisa: habilidades visuais lá em cima. Linguagem oral pedindo ajuda."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E033",
+    "E034",
+    "E034b",
+    "E034c",
+    "E034d"
+   ],
+   "texto": "[amused] Antes, isso era uma pilha de papel na gaveta. Agora estava ali, numa tela só. A Helena riu sozinha: o computador concordava com o caderno marrom."
+  },
+  {
+   "tipo": "G:1.2",
+   "cenas": [
+    "E033",
+    "E034",
+    "E034b",
+    "E034c",
+    "E034d"
+   ]
+  },
+  {
+   "tipo": "S:sino:1.5",
+   "cenas": [
+    "E035",
+    "E036"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E035",
+    "E036"
+   ],
+   "texto": "[softly] Na quinta-feira de manhã, o Davi entrou na sala de recursos, como entrava toda semana."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E037"
+   ],
+   "texto": "[tense] E parou na porta."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E038",
+    "E039"
+   ],
+   "texto": "[tense] A sala inteira estava diferente. Até o chão era outro. A cor da parede era outra. A mesa velha não estava mais lá. As estantes tinham mudado de parede. A porta do canto tinha sumido. E a cadeira dele não estava onde sempre esteve."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E040",
+    "E041"
+   ],
+   "texto": "[sad] O Davi tampou os ouvidos com as duas mãos. Foi para o canto, debaixo da janela. E começou a balançar, para a frente e para trás."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E042"
+   ],
+   "texto": "[sad] Ontem ele montou aquela mesa. Hoje ele não conseguia nem olhar para ela."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E043",
+    "E044"
+   ],
+   "texto": "[sad] Quem não conhece pensa que é birra. Não é. Para o Davi, a sala tinha mudado sem ninguém avisar. E quando o mundo muda sem aviso, o chão some."
+  },
+  {
+   "tipo": "G:1.2",
+   "cenas": [
+    "E043",
+    "E044"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E045"
+   ],
+   "texto": "[warmly] E agora eu quero saber de você. Me conta aqui nos comentários: [curious] qual mudança pequena desmonta o dia de uma criança que você conhece? Pode ser a cadeira, o caminho, a ordem das coisas. A sua resposta pode ajudar outra professora a entender o que está acontecendo."
+  },
+  {
+   "tipo": "G:1.0",
+   "cenas": [
+    "E045"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E046",
+    "E047"
+   ],
+   "texto": "[softly] A Helena não puxou o Davi. Sentou no chão, longe, e esperou."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E048",
+    "E049"
+   ],
+   "texto": "[warm] Depois pegou dois cartões. No primeiro, desenhou a sala de antes. No segundo, a sala reformada. E escreveu embaixo só duas palavras: \"antes\" e \"agora\"."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E050"
+   ],
+   "texto": "[softly] O Davi olhou os cartões. Muito tempo."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E051",
+    "E052"
+   ],
+   "texto": "[warm] Aí ele pegou o lápis. E desenhou a sala inteira, vista de cima. A porta azul, no fundo. As estantes, no fundo também. As janelas e a mesinha redonda, do lado direito. E a mesa nova, encostada na parede da esquerda."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E053"
+   ],
+   "texto": "[warm] E fez um X embaixo de cada perna."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E054",
+    "E055"
+   ],
+   "texto": "[amused] A Helena entendeu o recado. Pegou uma fita crepe e marcou no chão os quatro pés da mesa, exatamente nos X do desenho."
+  },
+  {
+   "tipo": "P:Helena",
+   "cenas": [
+    "E054",
+    "E055"
+   ],
+   "texto": "[laughs] Pronto. Essa mesa NUNCA mais sai do lugar."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E056",
+    "E057"
+   ],
+   "texto": "[warm] O Davi sentou na cadeira dele. Do lado de lá da mesa nova. Pôs a mão em cima da madeira. E deixou ficar."
+  },
+  {
+   "tipo": "G:1.2",
+   "cenas": [
+    "E056",
+    "E057"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E058",
+    "E059"
+   ],
+   "texto": "[cheerful] Na sexta, o Rogério levou o Davi para buscar o carrinho de mão na estação. Desceram a Rua de Pedra inteira. Uma vez só."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E060",
+    "E061"
+   ],
+   "texto": "[thoughtful] O Davi não falou nada no caminho. Só olhava. As janelas. Os telhados. As antenas. As cortinas de renda das vizinhas."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E062",
+    "E063"
+   ],
+   "texto": "[softly] Na volta, na sala da professora Regina, enquanto a turma copiava do quadro, o Davi desenhava."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E064"
+   ],
+   "texto": "[sighs] — Davi, de novo desenhando? Copia o quadro, querido."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E065",
+    "E066"
+   ],
+   "texto": "[surprised] Mas a Regina chegou perto. E parou."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E067",
+    "E068"
+   ],
+   "texto": "[warm] Era a Rua de Pedra. Inteira. Da casa do Léo lá em cima até a estação lá embaixo. Cada casa no lugar. Cada janela. A máquina de costura da Dona Sônia na janela. Até a fita branca na trança da Rosa, pequenininha, na calçada."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E069"
+   ],
+   "texto": "[amused] A Regina contou as janelas da casa do Léo no desenho. Depois foi até a janela da sala e contou as de verdade. Iguais."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E070",
+    "E071"
+   ],
+   "texto": "[warm] O Tomé fez o sinal de \"lindo\": a mão abrindo na frente do rosto. A turma inteira copiou. A Rosa também, sacudindo as mãos."
+  },
+  {
+   "tipo": "G:1.0",
+   "cenas": [
+    "E070",
+    "E071"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E072",
+    "E073"
+   ],
+   "texto": "[thoughtful] O menino que \"não sabia ler direito\" lia o mundo de outro jeito. Em figuras. Com detalhe que ninguém mais via."
+  },
+  {
+   "tipo": "S:noite:2.0",
+   "cenas": [
+    "E074",
+    "E075"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E074",
+    "E075"
+   ],
+   "texto": "[softly] Na sexta à noite, a Helena estava sozinha na sala de recursos, debaixo do abajur, na mesa nova. Os números ela já tinha passado para o computador na semana: cada atendimento, cada rastreio, cada aluno, tudo organizado. Mas a primeira folha do relatório continuava em branco."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E076"
+   ],
+   "texto": "[thoughtful] Ela escreveu uma linha. Apagou. Escreveu outra. Apagou."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E077",
+    "E078"
+   ],
+   "texto": "[warm] Aí ela abriu o caderno marrom. E lá dentro estava uma folha que ela não tinha posto ali."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E079",
+    "E080"
+   ],
+   "texto": "[warm] Era um desenho do Davi. A sala de recursos, vista de cima. A mesa nova no lugar dos X. E em volta dela, todo mundo: a Helena. O Davi. O Tomé com as mãos no ar. A Rosa com a prancha de letras. O Léo de boca aberta, falando."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E081"
+   ],
+   "texto": "[softly] Embaixo, em letra torta, uma palavra só: \"nós\"."
+  },
+  {
+   "tipo": "G:1.4",
+   "cenas": [
+    "E081"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E082",
+    "E083"
+   ],
+   "texto": "[warm] A Helena não escreveu mais nada. Pôs o desenho dentro do envelope. Isso era o que a sala de recursos tinha feito naquele ano."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E084",
+    "E085"
+   ],
+   "texto": "[warm] Sabe, professor, professora… tem criança que não entende a explicação comprida, mas entende o desenho na primeira olhada. Não é preguiça. É outro caminho até o mesmo lugar."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E086"
+   ],
+   "texto": "[warm] E quando precisar mudar alguma coisa na vida dela, avise antes. Com uma figura. Um \"antes\" e um \"agora\". Às vezes é isso que devolve o chão."
+  },
+  {
+   "tipo": "G:1.2",
+   "cenas": [
+    "E086"
+   ]
+  },
+  {
+   "tipo": "S:apito:1.5",
+   "cenas": [
+    "E087",
+    "E088"
+   ]
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E087",
+    "E088"
+   ],
+   "texto": "[softly] No sábado de manhã, a Maria-Fumaça apitou lá embaixo. A Rosa já estava na plataforma, de mãos dadas com a Dona Sônia, a prancha de letras debaixo do braço."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E089"
+   ],
+   "texto": "[mysterious] Ela apontou na prancha, letra por letra: \"Mãe. Hoje.\""
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E089b"
+   ],
+   "texto": "[warm] E se você quis ver de perto a sala da Helena funcionando, o rastreio, as atividades, os documentos do AEE num lugar só: o sistema que aparece aqui existe de verdade. Foi feito por um professor de AEE, para professores. O link está na descrição."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E089b"
+   ],
+   "texto": "[warm] Se essa história te tocou, manda para um professor, uma professora, uma família que precisa ouvir isso hoje."
+  },
+  {
+   "tipo": "N",
+   "cenas": [
+    "E090"
+   ],
+   "texto": "[mysterious] Quem desceu daquele trem… isso fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá."
+  }
+ ],
+ "musica": [
+  {
+   "arquivo": "mus:M8.wav",
+   "de": {
+    "bloco": 0,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 14,
+    "pos": 0.0
+   },
+   "vol": 0.22,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M2.wav",
+   "de": {
+    "bloco": 14,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 55,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M7.wav",
+   "de": {
+    "bloco": 55,
+    "pos": 0.0
+   },
+   "ate": {
+    "bloco": 73,
+    "pos": 0.0
+   },
+   "vol": 0.24,
+   "cama_fundo": true
+  },
+  {
+   "arquivo": "mus:M6.wav",
+   "de": {
+    "bloco": 73,
+    "pos": 0.0
+   },
+   "ate": "fim",
+   "vol": 0.24,
+   "cama_fundo": true
+  }
+ ],
+ "titulo_card": {
+  "titulo": "A Rua de Pedra",
+  "subtitulo": "Episódio 5  ·  A mesa nova",
+  "dur": 3.7
+ },
+ "cartoes": {
+  "nome_Helena": [
+   "Helena",
+   "sala de recursos",
+   "Helena"
+  ],
+  "nome_Rogerio": [
+   "Rogério",
+   "o mecânico do trem",
+   "Rogerio"
+  ],
+  "nome_Davi": [
+   "Davi",
+   "o aluno da Helena",
+   "Davi"
+  ]
+ },
+ "frases": {},
+ "recortes": {},
+ "como_imagem": [],
+ "motion": [
+  {
+   "arquivo": "titulo",
+   "bloco": 14,
+   "pos": 0.0
+  },
+  {
+   "arquivo": "nome_Helena",
+   "bloco": 2,
+   "pos": 0.1
+  },
+  {
+   "arquivo": "nome_Rogerio",
+   "bloco": 14,
+   "pos": 0.45
+  },
+  {
+   "arquivo": "nome_Davi",
+   "bloco": 19,
+   "pos": 0.2
+  }
+ ],
+ "luz": [
+  {
+   "bloco": 14,
+   "pos": 0.0
+  },
+  {
+   "bloco": 26,
+   "pos": 0.0
+  },
+  {
+   "bloco": 38,
+   "pos": 0.0
+  },
+  {
+   "bloco": 50,
+   "pos": 0.0
+  },
+  {
+   "bloco": 62,
+   "pos": 0.0
+  },
+  {
+   "bloco": 74,
+   "pos": 0.0
+  }
+ ],
+ "transicoes": {},
+ "abertura": {
+  "depois_do_bloco": 13,
+  "arquivo_drive": "1czfpunTmrrMm5vtdvkOYE1yr7XNc9WmC"
+ },
+ "teaser_proximo": {
+  "episodio": "rp-ep06",
+  "prefixo": "rp6-",
+  "cenas": [
+   "E005",
+   "E009",
+   "E029",
+   "E063",
+   "E066"
+  ],
+  "pasta": "15JO01BnFO1UM9xHWY-rNOpYB4u0PdAJA"
+ },
+ "creditos": [
+  "A RUA DE PEDRA",
+  "Episódio 5 — A mesa nova",
+  "",
+  "Criado e narrado por",
+  "PROF. ARILIO",
+  "",
+  "Uma produção",
+  "RECURSOS COGNITIVOS",
+  "",
+  "Personagens",
+  "Prof.ª Helena",
+  "Léo",
+  "Rogério",
+  "Davi",
+  "Rosa",
+  "Dona Sônia",
+  "Prof.ª Regina",
+  "Faísca",
+  "",
+  "Música original",
+  "Trilhas da Rua de Pedra",
+  "",
+  "Imagens e animação",
+  "Bonecos de feltro em stop-motion digital",
+  "",
+  "Montagem",
+  "Recursos Cognitivos",
+  "",
+  "Até o próximo episódio."
+ ]
+}

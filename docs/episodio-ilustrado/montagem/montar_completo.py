@@ -85,6 +85,8 @@ def teaser(out):
         else:
             run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf', f'scale={M.W}:{M.H},fps={M.FPS},setpts=1.3*PTS,trim=0:2.6,setpts=PTS-STARTPTS,format=yuv420p', '-an', '-c:v', 'libx264', '-crf', '20', s])
         partes.append(s)
+    if not partes:  # próximo episódio ainda sem cenas: monta sem teaser (entra depois)
+        print('teaser: próximo episódio sem cenas — pulei'); return False
     lst = D + 'teaser.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p in partes))
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-vf',
          f"drawbox=y=ih-110:w=iw:h=110:color=black@0.45:t=fill,fade=t=in:d=0.6,fade=t=out:st={2.6*len(partes)-0.8:.2f}:d=0.8",
@@ -161,8 +163,9 @@ def juntar(final):
     m1 = os.path.join(M.AQUI, 'musica', 'M1.mp3'); dc = dur(D + 'cred_v.mp4')
     run(['ffmpeg', '-v', 'error', '-y', '-i', D + 'cred_v.mp4', '-i', m1, '-filter_complex', f'[1:a]atrim=0:{dc:.2f},afade=t=in:d=1.5,afade=t=out:st={dc-2:.2f}:d=2,volume=0.7[a]',
          '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-ac', '2', D + 'j_cred.mp4'])
-    teaser(D + 'j_teaser0.mp4'); norm(D + 'j_teaser0.mp4', D + 'j_teaser.mp4')
-    partes = [D + 'j1.mp4', D + 'j_ab.mp4', D + 'j2.mp4', D + 'j_cred.mp4', D + 'j_teaser.mp4']
+    partes = [D + 'j1.mp4', D + 'j_ab.mp4', D + 'j2.mp4', D + 'j_cred.mp4']
+    if teaser(D + 'j_teaser0.mp4') is not False:
+        norm(D + 'j_teaser0.mp4', D + 'j_teaser.mp4'); partes.append(D + 'j_teaser.mp4')
     lst = D + 'juntar.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p in partes))
     out = D + EP['titulo'].replace(':', ' -').replace('—', '-') + ' (720p).mp4'
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])
