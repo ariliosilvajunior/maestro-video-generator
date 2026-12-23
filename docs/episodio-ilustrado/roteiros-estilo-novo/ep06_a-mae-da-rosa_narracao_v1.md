@@ -20,7 +20,7 @@
 > - suspense: quem desce do trem; a mala da Lúcia ("veio buscar a Rosa?"); a prancha que a Rosa não usa com a mãe;
 > - tristeza: a Rosa vira o rosto para a mãe; a Lúcia chorando no banco da estação;
 > - sentimento: a Rosa leva o prato da mãe para o lado dela; "FICA";
-> - figurantes da estação (senhor com gaiola, moça com bebê) são genéricos, sem ficha; a Lúcia (PE nova) e o chapéu de palha (OB novo) precisam de ficha antes das cenas; o almoço é na calçada da CE39 (sem lugar novo); a cena dos 48 bancos é por fora do vagão (não há interior no Kit).
+> - figurantes da estação (senhor com gaiola, moça com bebê) são genéricos, sem ficha; a Lúcia (PE nova) e o chapéu de palha (OB novo) precisam de ficha antes das cenas; o almoço é na igrejinha da comunidade, debaixo da figueira (CE41 — dono, 23/12/2026); a cena dos 48 bancos é por fora do vagão (não há interior no Kit).
 > - humor: o Léo se apresenta como "secretário da Rosa"; o Faísca carrega o chapéu da Lúcia; a Dona Sônia conta os guardanapos errado de propósito; o Rogério de graxa até o cotovelo cumprimentando de mão estendida;
 > - chamada para ação: pergunta para comentar depois da Lúcia no banco ("o que você diria para ela?") + "manda para uma mãe" no fim + o sistema na sala da Helena.
 >
@@ -179,7 +179,7 @@ P:Helena: [warm] Não pede para ela falar com você. Pede para ela fazer uma coi
 
 @ E052 E053
 S:rua:1.5
-N: [cheerful] Naquela sexta, a Dona Sônia resolveu fazer um almoço. Mesa comprida na calçada, na frente da casa. Chamou o Léo, o Rogério, a Helena. E a Lúcia teve a ideia de pedir para a Rosa pôr a mesa.
+N: [cheerful] Naquela sexta, a Dona Sônia resolveu fazer um almoço. Mesa comprida lá em cima, debaixo da figueira da igrejinha do Padre Antônio, onde a comunidade se reúne. Chamou o Léo, o Rogério, a Helena. E a Lúcia teve a ideia de pedir para a Rosa pôr a mesa.
 
 @ E054
 N: [softly] A Rosa olhou a pilha de pratos. Olhou a mãe. Ficou parada.
