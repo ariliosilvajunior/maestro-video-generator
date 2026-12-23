@@ -244,4 +244,36 @@ S:sino:1.5
 N: [mysterious] Na segunda-feira de manhã, a Helena chegou na sala de recursos e encontrou um envelope novo debaixo da porta. Da Secretaria. A resposta ao relatório.
 
 @ E079
-N: [mysterious] Dessa vez ela abriu de olho aberto. Leu a primeira linha. E sentou. O que estava escrito ali… fica para o próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá.
+N: [mysterious] Dessa vez ela abriu de olho aberto. Leu a primeira linha. E sentou. O que estava escrito ali… a Helena resolveu guardar para depois das festas.
+
+<!-- EPÍLOGO DE NATAL E ANO NOVO — aprovado pelo dono em 22/12/2026 (cenas rp6-E080…E083e, cenário CE41-N, PE25 Bento) -->
+
+@ E080 E080b
+S:sino:1.5
+N: [warm] E o ano foi terminando assim, devagar, como tudo na Rua de Pedra. Na noite de Natal, a comunidade subiu o morro até a igrejinha do Padre Antônio.
+
+@ E080c E080d
+N: [warm] Cada família trouxe um prato. A Rosa arrumou os guardanapos — em fila, claro.
+
+@ E080e
+N: [warm] A Dona Benedita trouxe o bolo, e o Tomé carregou a faca como quem carrega um tesouro.
+
+@ E081 E081b
+N: [playful] O Padre abençoou a ceia… e o Faísca abençoou uma rabanada, que ninguém viu sumir.
+
+@ E081c E081d
+N: [soft] Só o Ícaro estava quieto. Lá da ponta da mesa, ele olhava a estradinha escura lá embaixo, segurando um caminhãozinho de madeira que já tinha perdido a tinta.
+G:1.0
+
+@ E082 E082b
+N: [warm] Na virada do ano, os fogos estouraram em cima da cidade. O Davi tampou os ouvidos, e a Helena mostrou o cartão: fogos, barulho… já passa. E passou.
+
+@ E083 E083b
+N: [mysterious] Foi aí que, lá embaixo, um caminhão velho parou. Um homem subiu o morro com uma mala amarrada por um cinto. Parou na beira da luz. Tirou o boné.
+
+@ E083c E083d
+N: [soft] E o Ícaro, que esperava aquilo havia tanto tempo, só conseguiu dizer uma palavra: — Pai?
+G:1.2
+
+@ E083e
+N: [mysterious] Mas essa… é a história do próximo episódio da Rua de Pedra. Meu nome é Arílio. Até lá.
