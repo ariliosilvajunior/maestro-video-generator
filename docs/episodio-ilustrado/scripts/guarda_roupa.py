@@ -47,9 +47,26 @@ ROUPAS = {
         "Dona Sônia": "a sky-blue headscarf and a brown knitted cardigan over a small-checked cream dress",
         "Rogério": "dark-blue work overalls stained with black grease up to the elbows over a mustard-yellow shirt",
         "Lúcia": "a wine-red knitted wool coat over a cream blouse, a long grey skirt and brown low boots"},
+    # 25/12/2026 — Ep07 "Os sete degraus": do 1º dia do ano ao domingo de Reis (a noite da virada, E001–E016, continua com a roupa
+    # do Ep06 — é a mesma festa). Bento, Neide e o Padre usam a roupa da própria ficha.
+    7: {"Ícaro": "a mustard-yellow knitted polo shirt and grey corduroy trousers",
+        "Léo": "a yellow-and-navy knitted football-style jersey and navy shorts",
+        "Caio": "a red knitted sweater and jeans",
+        "Davi": "a green-and-white striped knitted t-shirt and brown shorts",
+        "Rosa": "a pale-pink knitted dress with a white knitted cardigan, white socks and small brown shoes",
+        "Alice": "a lilac knitted sweater and a grey skirt", "Kenji": "a navy-and-white striped knitted sweater and khaki trousers",
+        "Clara": "a red knitted cardigan over a white dress", "Téo": "a green knitted t-shirt and brown shorts",
+        "Prof. Helena": "a plum-purple knitted cardigan over a cream blouse and a long brown skirt",
+        "Prof. Marcos": "a brown knitted cardigan over a white shirt and grey trousers",
+        "Rogério": "dark-blue work overalls stained with black grease over a light-blue shirt (away from the workshop: the light-blue shirt with brown trousers)",
+        "Marta": "a mustard-yellow knitted cardigan over a cream top and a brown skirt",
+        "Dona Sônia": "a green headscarf and a lilac knitted cardigan over a striped dress",
+        "Lúcia": "a dark-green knitted cardigan over a cream blouse and a long grey skirt",
+        "Tomé": "a brown knitted sweater and grey shorts", "Dona Benedita": "a lavender knitted shawl over a dark-grey dress"},
 }
 
 SEMPRE = {"Prof. Helena": "her teal scarf and round glasses", "Dona Sônia": "her yellow tape measure around her neck",
+          "Alice": "her pink headband and round glasses", "Clara": "her hair clip", "Prof. Marcos": "his rectangular glasses and lanyard",
           "Prof. Regina": "her bead necklace", "Rosa": "her two braids tied with white ribbons"}
 
 
